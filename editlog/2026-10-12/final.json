@@ -1,0 +1,409 @@
+{
+  "commit": "15603511a05500f099982a106d82de2c8b7b3f84",
+  "date": "2026-10-16T13:07:10-04:00",
+  "path": "app/beverly/digest/2026-10-12/page.tsx",
+  "number": 5,
+  "lede": "A quieter week, with no Council meeting until October 19. Lynch Park won a state grant for most of the cost of its seawall permits, and two state laws Beverly asked for were signed. The data center pause has a hearing date, and here is how it fits with the governor's new order and Salem's new ban. National Grid plans its Cabot Street electric work for after New Year's. And before the deficit committee presents on October 20, a short guide to who controls the city budget.",
+  "videos": {
+    "CC05": "pW5B7LiTPtM"
+  },
+  "stories": [
+    {
+      "id": "lynchpark",
+      "eyebrow": "01 · Parks",
+      "headline": "Lynch Park gets a state grant for most of its seawall permits",
+      "dek": "The Council accepted a $430,456 state grant toward the design and permits for repairing Lynch Park's seawalls, about 80% of the cost, after earlier state applications fell short.",
+      "from": "City Council · Monday, October 5 · Order #252, submitted by the Mayor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Council accepted a $430,456 grant from the state's Seaport Economic Council toward the design and permits for repairing Lynch Park's seawalls, the last steps before construction can be put out to bid.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 4267
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What it pays for. The project still needs permits from the city's Conservation Commission, from the state (a waterfront license and a water quality certification) and from the U.S. Army Corps of Engineers, and plans detailed enough to build from. The grant covers 80% of that work. The city plans to ask the Community Preservation Committee for the other 20%, and the committee has Lynch Park on its agenda October 15.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 3492
+            },
+            {
+              "src": "CC05",
+              "s": 3533
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why the seawalls. The project, the Lynch Park Resilient Seawall Restoration, has been in state environmental review since May. The December 2022 nor'easter flooded the park, and the city says a January 2024 storm damaged park infrastructure. The Carriage House basement floods in heavy rain, and its foundation is part of the seawall. No construction cost has been published.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why it took this long. City records show a 2024 state coastal grant application was not funded, and that a state seawall repair program was not a fit because it ranks projects by risk to people. On October 5 the Mayor said the city had applied two years in a row to the state's main grant program and was turned down for two reasons: no homes flood when Lynch Park floods, unlike projects elsewhere, and the state weighs how much a community has to work with. He said he then called Lieutenant Governor Kim Driscoll, a former Salem mayor, and the money came through the Seaport Economic Council instead.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 3636
+            },
+            {
+              "src": "CC05",
+              "s": 3678
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The money so far. A $325,375 state coastal grant in 2023 for the flood study and early designs; $179,385 in Community Preservation funds in 2024 for design and permits; a request in June for $45,000 of the city's free cash, its surplus from past years, to keep the permitting going over the summer; and now this grant. After the permits, the plans go to the Conservation Commission for review.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "datacenters",
+      "eyebrow": "02 · Follow-up",
+      "headline": "Data centers: Beverly's pause, the state's new rule and Salem's ban",
+      "dek": "Beverly's proposed pause on data centers has a November 9 hearing. The governor's new order covers only the largest projects and works through state permits; Beverly and Salem are using zoning, and Salem has adopted a permanent ban.",
+      "from": "City Council · Monday, October 5 · Order #250",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The pause would stop the city from accepting or approving an application for any data center, of any size, until the Council writes zoning rules for them or through November 30, 2027..",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two hearings, then a vote. Because the pause is a change to zoning, state law requires two public hearings, and at each, interested residents must be given a chance to be heard. The Planning Board holds one and then sends the Council its recommendation. The Council holds the other, set for its November 9 meeting at 7:30pm. The Planning Board picked its hearing date on October 6, but the date has not been posted yet; we will list it when it is. After both hearings, adopting the pause takes a two-thirds vote of the Council, six of nine.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 4089
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the governor's order does. A large data center needs state permits, such as environmental review. On September 8, Governor Healey signed Executive Order 658, which holds those permits until two things happen: the developer signs a community benefits agreement, which the governor's office describes as an agreement with the host city or town, and shows it will meet the state's expectations on energy. A state office checks the agreement. The order covers only the biggest projects, those drawing more than 25 megawatts of power at peak, and it does not change local zoning. Cities and towns still decide what is allowed where.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What Beverly and Salem are doing. Both are using zoning, which reaches projects of any size. Beverly's proposal is a pause: no data center applications while the city writes rules, at most until November 30, 2027. Salem went straight to a permanent ban in every part of the city, and its City Council gave it final approval on October 8. Beverly's pause is meant to give the city time to decide what its rules should be.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Salem has had an actual proposal. A developer planned a 6-megawatt facility at the Shetland complex that the city treated as a data center; the city revoked its permit, and its Zoning Board upheld that in September, finding the project was not the office use the permit allowed. The developer calls it a “low-latency inference point,” servers placed close to customers to cut delays, and says it is not a data center. Salem's special counsel said the governor's order “doesn't have any impact” on the ban, because the order is aimed at much larger facilities. Beverly's proposal does not mention any pending project.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Elsewhere, Lowell and Westfield adopted one-year pauses this year, and Peabody is discussing rules; its community development director said no projects are proposed there.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "cabot",
+      "eyebrow": "03 · Downtown",
+      "headline": "Cabot Street electric work, planned for after New Year's",
+      "dek": "National Grid plans new underground electric lines on Cabot Street after New Year's, for up to three months, with detours while it digs across the street.",
+      "from": "City Council public hearing · Monday, October 5 · Order #219, a National Grid petition",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "National Grid wants to lay new underground electric lines along Cabot, Bow, Abbott and Wallis Streets, which its representative said is to improve reliability and reduce outages. The Mayor said downtown has had a number of outages in recent years, and that the city met with the company about timing.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 1854
+            },
+            {
+              "src": "CC05",
+              "s": 2090
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What to expect, as described at the hearing",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "When. After New Year's, weather permitting. The city asked for January and February because the businesses on that stretch have been through a lot, with new sidewalks and new utilities.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2052
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "How long. Up to three months.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2126
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Crossing Cabot. Four trenches will cross the street. Three will be dug at the same time by separate crews, with detours; the fourth, near Ellis Square, will be done separately, with detours from as far as Dane Street.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2164
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Depth. Up to 12 feet in places. Crews may hit old trolley rails and cobblestones.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2206
+            },
+            {
+              "src": "CC05",
+              "s": 2273
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Nights. The goal is no night work; there are apartments above some of the buildings.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2401
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Sidewalks. Blocked while conduit goes in, then covered with steel plates or patched so people can walk over them at the end of each day.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 1922
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "School bus stops. Two stops, at Cabot and Abbott and at Cabot and Bow, will have to move while the crossings are dug. The Mayor said the city will set a plan with the schools' transportation department before work starts.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2340
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "No one from the public spoke at the hearing. The petition goes back to the Council's Public Services committee, then to a Council vote.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2464
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "decided",
+      "eyebrow": "04 · Decided",
+      "headline": "Also decided: shrubs and trees, a quorum fix, and grants",
+      "dek": "The ordinance on private trees and shrubs that block sidewalks passed its final vote, the Human Rights Committee can now meet with open seats, and the Council accepted several grants.",
+      "from": "City Council · Monday, October 5",
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "Overgrown trees and shrubs. The ordinance passed its final vote. Owners whose trees or shrubs block a street or sidewalk can be warned, fined, and billed if the city trims them, with a lien if the bill goes unpaid for 60 days. Asked how it will be enforced, the city solicitor said mostly on complaints, with the building inspector or tree warden sometimes going street by street..",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2575
+            },
+            {
+              "src": "CC05",
+              "s": 2622
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Human Rights Committee quorum. Also passed: the committee can now count its quorum from the members it has rather than its eleven seats, so open seats no longer count against it. Councilor Houseman's request for $20,000 for the committee stayed in the Finance and Property committee.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 2662
+            },
+            {
+              "src": "CC05",
+              "s": 2834
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Grants. The Council accepted $2,143,333 in federal money for Massachusetts Task Force 1, the urban search and rescue team based in Beverly, about $600,000 more than last year, the city's grants director said. Also: exhaust systems for all three fire stations, new motors for the fire department's rescue and dive boat, the police department's yearly traffic safety grant, and $25,300 for Beverly's local cultural council, which passes it on as small arts grants.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 3077
+            },
+            {
+              "src": "CC05",
+              "s": 4201
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Where the Council meets now. With City Hall closed for its renovation, and no room for Council meetings in the temporary City Hall next door, the Council meets in the Beverly Middle School library, 502 Cabot St, until further notice.",
+          "moments": [
+            {
+              "src": "CC05",
+              "s": 4519
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "statehouse",
+      "eyebrow": "05 · From the State House",
+      "headline": "Two Beverly laws signed",
+      "dek": "Two state laws Beverly asked for were signed: one moves fire alarm operators hired by 2006 into a different retirement group, and one lets the police chief serve until 70.",
+      "from": "Massachusetts Legislature · home rule petitions, filed with the approval of the Mayor and City Council",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Some changes the city wants need a state law. Beverly asks for one with a home rule petition, approved by the Mayor and Council and filed by its legislators. Governor Healey signed two in the past three weeks.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Fire alarm operators' retirement (Chapter 233, signed October 5). Fire alarm operators hired by the city on or before January 26, 2006, including those who later moved to joint civilian dispatcher, are now classified in Group 2 for retirement. For employees hired before 2012, Group 2 reaches the maximum pension rate at age 60 rather than 65. Filed by Senator Joan Lovely.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The police chief (Chapter 218, signed September 22). Police Chief John LeLacheur may serve past 65, the usual mandatory retirement age, until he turns 70, unless he retires or the Mayor relieves him first. Filed by Representative Hannah Bowen and Senator Lovely. The digest missed this one when it was signed; it now checks the Legislature each week.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "eyebrow": "06 · How it works",
+      "headline": "Who controls the city budget",
+      "dek": "How the city charter and state law split budget power: the Mayor writes the budget, and the Council can cut it but not add to it. Plus the calendar, from fall ideas to the June vote.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Deficit Reduction Committee presents its first ideas on October 20. The committee advises; any idea that changes spending reaches the budget through the Mayor and the Council. Here is how the city charter and state law split that work, simplified.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The School Committee goes first. It holds a public hearing, votes its budget request and sends it to the Mayor at least 21 days before the city budget is due. How school money is spent is the School Committee's decision; the Council votes only the total.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The Mayor writes the budget. The Mayor submits the whole operating budget to the Council, with a budget message, and publishes a summary.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The Council can cut, not add. After its own public hearing, the Council can approve, reduce or reject any amount. It cannot raise an amount or add a new item unless the Mayor recommends it, and it cannot cut debt service or spending the law requires, including the state's minimum for schools.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The clock. Any amount the Council has not acted on within 45 days takes effect as the Mayor proposed it.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "During the year. Moving money from one department to another takes a written request from the Mayor and a Council vote, after two readings and a public hearing. Moving money between lines inside one department needs only the Mayor's approval.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "In short, the Mayor's budget is the ceiling. The Council can approve it or go lower, line by line, but it cannot go higher or move money between departments on its own. Taxes and borrowing work differently: each year the Council, with the Mayor's approval, decides how the tax is split between homes and businesses, and borrowing takes a two-thirds Council vote.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The calendar, using this year's budget as the guide",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "City charter, Article 6 State law, c. 44 §32 School budgets, c. 71 §34 School minimum, c. 70 §6 Tax split, c. 40 §56 Borrowing, c. 44 §7",
+          "moments": [],
+          "documents": 6
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through November 9",
+      "dek": null,
+      "from": null,
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "deficit": [
+    {
+      "number": "$4.16 million",
+      "formula": "$2,407,096 + $1,750,711",
+      "why": "Total of the two FY2027 budget decisions Perry listed."
+    },
+    {
+      "number": "$2.18 million",
+      "formula": "$1,480,060 + $700,000",
+      "why": "Total of the two revenue items Perry listed."
+    },
+    {
+      "number": "$860,000",
+      "formula": "$1,628,672 - ($7,107,323 - $2,407,096 - $1,750,711 - $1,480,060 - $700,000)",
+      "inputs": { "$7,107,323": "Dec 2025 forecast, p. 11 (the chart's starting bar)" },
+      "why": "What is left to reach Perry's $1,628,672 total once his other changes are taken out of last December's forecast."
+    }
+  ]
+}

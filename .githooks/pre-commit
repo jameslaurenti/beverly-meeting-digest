@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks a commit that would add a key, token or assessor owner data. Turn it on once per clone:
+#   git config core.hooksPath .githooks
+exec node tools/check_secrets.mjs --staged

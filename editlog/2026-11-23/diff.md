@@ -1,0 +1,59 @@
+# Edits to issue 11 (2026-11-23)
+
+Draft 0d19675 (2026-11-20) to published 0f98fbe (2026-11-22).
+
+- 92.6% of the draft's words survive; 8.0% of the published words are new. The issue went from 2707 to 2724 words (edit distance 362, 13.4% of the draft).
+- Paragraphs: 25 kept, 15 rewritten, 2 cut, 2 added, 0 moved.
+- Stories cut: none. Added: none. Moved: none.
+- Top summary rewritten.
+
+## deficit: 86.5% of the draft kept, 6.5% new
+
+7 kept, 9 rewritten, 1 cut, 0 added, 0 moved. Headline changed. Summary line changed.
+
+- Headline was: Next year's budget gap: $1.63 million, down from last year's $7.1 million forecast
+- Headline now: The FY2028 budget gap: $1.63 million, down from last December's $7.1 million forecast
+- Rewritten (40 words changed): How the budget year works. Beverly's budget year, or fiscal year, runs from July 1 to June 30 and takes the name …
+- Rewritten (2 words changed): The new estimate. That gap is now $1,628,672, the Council's budget analyst, Gerry Perry, told the committee. It is up from the …
+- Rewritten (14 words changed): Why it isn't $7.1 million. Last December's forecast put the FY2028 gap at $7.1 million (p. 11). That forecast stacks each year's …
+- Rewritten (4 words changed): Perry then walked through what has changed for FY2028 since last December, about $5.5 million in all. He measures each change by …
+- Rewritten (2 words changed): Decisions in the FY2027 budget (about $4.16 million): The trash fee increase as proposed by the Mayor and modified by the Council …
+- Rewritten (1 words changed): Revenue that beat last December's estimates (about $2.18 million): State aid came in $1,480,060 above projections, and new growth (taxes from new …
+- Rewritten (23 words changed): Perry said $1.63 million is about 16 or 17 employees at about $100,000 each with benefits, and it “does not restore any …
+- Rewritten (1 words changed): What the number leaves out. New union contracts: the city's agreements end June 30, 2027, and the forecast assumes 3% raises. It …
+- Rewritten (9 words changed): If the city loses, Perry said the money must come from one of two reserves: free cash (money left over when a …
+- Cut: The analyst is changing, too. On October 27 the Council voted 9-0 to offer the budget analyst job to Catherine Foster, subject …
+
+## standley: 99.2% of the draft kept, 7.4% new
+
+7 kept, 1 rewritten, 0 cut, 1 added, 0 moved.
+
+- Rewritten (4 words changed): Two board members of Historic Beverly, speaking for themselves, showed an alternative that keeps the house while still creating four lots to …
+- Added: The house on November 22, and its porch end with the large chimney. Waring's engineer described a core from about 1700 to …
+
+## schools: 97.5% of the draft kept, 2.5% new
+
+3 kept, 3 rewritten, 0 cut, 0 added, 0 moved. Summary line changed.
+
+- Rewritten (2 words changed): Not something to count on. The amount depends on what the Legislature puts into the program each year. For FY2027, lawmakers added …
+- Rewritten (4 words changed): What it's for. The money stays in a special education account. Beverly has used each year's reimbursement toward the following year's special …
+- Rewritten (4 words changed): Going the other way: electricity. Solar credits that used to cover part of the high school's electric bills ended, so that line …
+
+## ebikes: 94.5% of the draft kept, 0.0% new
+
+6 kept, 1 rewritten, 0 cut, 0 added, 0 moved.
+
+- Rewritten (18 words changed): The draft treats every device the same. As written, the policy bars electric or motorized bikes, scooters, skateboards, hoverboards and similar devices …
+
+## enon: 89.5% of the draft kept, 37.8% new
+
+1 kept, 1 rewritten, 1 cut, 1 added, 0 moved. Summary line changed.
+
+- Rewritten (20 words changed): The Planning Board closed its public hearing on the plan for 179 apartments at 37 Enon St, the Stop & Shop site, …
+- Cut: What's new. The Design Review Board and the Parking and Traffic Commission both recommended the project unanimously, with conditions.
+- Added: What's new. Both advisory boards recommended approval. The Parking and Traffic Commission voted 6-0 with 10 conditions, among them new traffic counts …
+
+## After publication
+
+98 words changed after publishing (3.6%), in: deficit, standley, ebikes. These are corrections and late additions; see diff.json for each paragraph.
+

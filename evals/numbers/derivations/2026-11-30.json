@@ -1,0 +1,169 @@
+{
+  "taxbill": [
+    {
+      "number": "$960",
+      "formula": "$817,185 / 1,000 * ($11.99 - $10.81)",
+      "inputs": {
+        "$817,185": "DLS Average Single Family Tax Bill, Beverly FY2026 (shown in the story's bill table)",
+        "$11.99": "Chief assessor's single rate, Dec 1, 2025 hearing at 35:57 (shown in the chart)",
+        "$10.81": "DLS Tax Rates by Class, Beverly FY2026 residential (shown in the chart)"
+      },
+      "why": "What last year's split saved the average single-family home against one rate for everyone. Labeled in its paragraph as the digest's arithmetic."
+    },
+    {
+      "number": "-2.1%",
+      "formula": "$10.99 / $11.23 - 1 = -2.14%",
+      "why": "FY2025 home rate change from FY2024, bill table. Labeled in the table's note."
+    },
+    {
+      "number": "+6.4%",
+      "formula": "$766,766 / $720,562 - 1 = +6.41%",
+      "why": "FY2025 average single-family value change, bill table."
+    },
+    {
+      "number": "+4.1%",
+      "formula": "$8,427 / $8,092 - 1 = +4.14%",
+      "why": "FY2025 average single-family bill change, bill table."
+    },
+    {
+      "number": "-1.6%",
+      "formula": "$10.81 / $10.99 - 1 = -1.64%",
+      "why": "FY2026 home rate change from FY2025, bill table."
+    },
+    {
+      "number": "+6.6%",
+      "formula": "$817,185 / $766,766 - 1 = +6.58%",
+      "why": "FY2026 average single-family value change, bill table."
+    },
+    {
+      "number": "+4.8%",
+      "formula": "$8,834 / $8,427 - 1 = +4.83%",
+      "why": "FY2026 average single-family bill change, bill table. Matches the 4.83% a councilor read from the assessors' memo at the Dec 1, 2025 hearing (57:40)."
+    },
+    {
+      "number": "$119.7 million",
+      "formula": "$135,398,112 - $15,672,876 = $119,725,236",
+      "inputs": {
+        "$135,398,112": "DLS Tax Levies by Class, Beverly FY2026 total (shown rounded in the chart title)",
+        "$15,672,876": "Business property's levy at one rate, chief assessor, Dec 1, 2025 at 38:35 (shown rounded in the chart)"
+      },
+      "why": "Homes' share of the total at one rate, in the chart. Subtraction of two numbers the chart shows."
+    },
+    {
+      "number": "$108.0 million",
+      "formula": "$107,964,564 + $9,282 = $107,973,846",
+      "inputs": {
+        "$107,964,564": "DLS Tax Levies by Class, Beverly FY2026 residential",
+        "$9,282": "DLS Tax Levies by Class, Beverly FY2026 open space"
+      },
+      "why": "Homes in the chart are the residential class plus open space (the state's RO column, 79.75%)."
+    },
+    {
+      "number": "$27.4 million",
+      "formula": "$16,002,545 + $5,057,803 + $6,363,917 = $27,424,265",
+      "inputs": {
+        "$16,002,545": "DLS Tax Levies by Class, Beverly FY2026 commercial",
+        "$5,057,803": "same, industrial",
+        "$6,363,917": "same, personal property"
+      },
+      "why": "Business property in the chart. Matches the chief assessor's $27,424,265 (Dec 1, 2025 at 38:52)."
+    },
+    {
+      "number": "$1.18",
+      "formula": "$11.99 - $10.81",
+      "why": "Per $1,000 of value, what the split took off the home rate. Subtraction of two numbers the story shows; cross-check: $11,751,389 / homes' FY2026 value $9,988,329,917 x 1,000 = $1.18."
+    },
+    {
+      "number": "$140.8 million",
+      "formula": "$135,423,575 * 1.025 + $1,951,613",
+      "inputs": {
+        "$135,423,575": "DLS New Growth Analysis, Beverly FY2027 (data current 11/28/2026): prior year's levy limit $135,423,575; new growth applied to the limit $1,951,613",
+        "$1,951,613": "DLS New Growth Analysis, Beverly FY2027 (data current 11/28/2026): prior year's levy limit $135,423,575; new growth applied to the limit $1,951,613"
+      },
+      "why": "FY2027 levy limit, the most Prop 2½ allows; the city's forecast planned to tax to the limit. No excluded debt: FY2026 levy $135,398,112 sat under the limit. The FY2027 budget book's taxes line, $140,259,164, is this less about $500,000. Labeled in step 1."
+    },
+    {
+      "number": "$852,165",
+      "formula": "$7,298,795,700 / 8,565",
+      "inputs": {
+        "$7,298,795,700": "DLS LA4 Parcel Counts and Values, Beverly FY2027: single family 101, 8,565 parcels, $7,298,795,700",
+        "8,565": "DLS LA4 Parcel Counts and Values, Beverly FY2027: single family 101, 8,565 parcels, $7,298,795,700"
+      },
+      "why": "FY2027 average single-family value. The state's average-bill report is blank until rates are set, so this is the digest's arithmetic. Labeled in step 2, the box and the table note."
+    },
+    {
+      "number": "4.3 percent",
+      "formula": "($7,298,795,700 / 8,565 / $817,185 - 1) * 100",
+      "inputs": {
+        "$817,185": "DLS Average Single Family Tax Bill, FY2026 (in the bill table)"
+      },
+      "why": "FY2027 change in the average single-family value; also the table's +4.3%."
+    },
+    {
+      "number": "+4.3%",
+      "formula": "$7,298,795,700 / 8,565 / $817,185 - 1",
+      "why": "Bill table, FY2027 value change."
+    },
+    {
+      "number": "$10.80",
+      "formula": "($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000",
+      "inputs": {
+        "$135,423,575": "DLS New Growth Analysis, Beverly FY2027 (data current 11/28/2026): prior year's levy limit $135,423,575; new growth applied to the limit $1,951,613",
+        "$1,951,613": "DLS New Growth Analysis, Beverly FY2027 (data current 11/28/2026): prior year's levy limit $135,423,575; new growth applied to the limit $1,951,613",
+        "$1,350,167,685": "DLS Assessed Values by Class, Beverly FY2027 (data current 11/28/2026): residential $10,420,055,813 + open space $908,025; commercial $760,121,175 + industrial $243,995,940 + personal property $346,050,570; total $11,771,131,523",
+        "$11,771,131,523": "DLS Assessed Values by Class, Beverly FY2027 (data current 11/28/2026): residential $10,420,055,813 + open space $908,025; commercial $760,121,175 + industrial $243,995,940 + personal property $346,050,570; total $11,771,131,523",
+        "$10,420,963,838": "DLS Assessed Values by Class, Beverly FY2027 (data current 11/28/2026): residential $10,420,055,813 + open space $908,025; commercial $760,121,175 + industrial $243,995,940 + personal property $346,050,570; total $11,771,131,523",
+        "1.75": "Maximum shift, chief assessor Dec 1, 2025 at 36:00; used every year since 2021"
+      },
+      "why": "Estimated FY2027 home rate if the split stays at 1.75 and the city taxes to the limit (10.796). Labeled in the box and the table note."
+    },
+    {
+      "number": "-0.1%",
+      "formula": "($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000 / $10.81 - 1",
+      "why": "Bill table, FY2027 estimated rate change (-0.13%)."
+    },
+    {
+      "number": "$9,200",
+      "formula": "$7,298,795,700 / 8,565 / 1,000 * ($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000",
+      "why": "Estimated FY2027 average single-family tax at the same split ($9,200, rounded). Labeled in the box and the table note."
+    },
+    {
+      "number": "+4.1%",
+      "formula": "($7,298,795,700 / 8,565 / 1,000 * ($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000) / $8,834 - 1",
+      "why": "Bill table, FY2027 estimated bill change (+4.14%)."
+    },
+    {
+      "number": "$370",
+      "formula": "$7,298,795,700 / 8,565 / 1,000 * ($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000 - $8,834",
+      "why": "Estimated FY2027 change in the average single-family tax ($366, written as about $370)."
+    },
+    {
+      "number": "$11.96",
+      "formula": "($135,423,575 * 1.025 + $1,951,613) / $11,771,131,523 * 1,000",
+      "inputs": {
+        "$11,771,131,523": "DLS Assessed Values by Class, Beverly FY2027 (data current 11/28/2026): residential $10,420,055,813 + open space $908,025; commercial $760,121,175 + industrial $243,995,940 + personal property $346,050,570; total $11,771,131,523"
+      },
+      "why": "Estimated FY2027 single rate for all property (11.958). Labeled in the box."
+    },
+    {
+      "number": "$116",
+      "formula": "(($135,423,575 * 1.025 + $1,951,613) / $11,771,131,523 * 1,000 - ($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000) * 100",
+      "why": "What one rate for everyone would add per $100,000 of value in FY2027 (116.2). Labeled in the box."
+    },
+    {
+      "number": "$990",
+      "formula": "$7,298,795,700 / 8,565 / 1,000 * (($135,423,575 * 1.025 + $1,951,613) / $11,771,131,523 * 1,000 - ($135,423,575 * 1.025 + $1,951,613) * (1 - 1.75 * ($1,350,167,685 / $11,771,131,523)) / $10,420,963,838 * 1,000)",
+      "why": "One rate's added tax on the FY2027 average single-family home ($990). Labeled in the box."
+    },
+    {
+      "number": "$10,190",
+      "formula": "$7,298,795,700 / 8,565 / 1,000 * ($135,423,575 * 1.025 + $1,951,613) / $11,771,131,523 * 1,000",
+      "why": "FY2027 tax on the average single-family home at one rate for everyone ($10,190.3), the same-split $9,200 plus the $990 (round 10). Labeled in the box."
+    },
+    {
+      "number": "$12.1 million",
+      "formula": "($135,423,575 * 1.025 + $1,951,613) * 0.75 * ($1,350,167,685 / $11,771,131,523)",
+      "why": "What the 1.75 split would move off homes in FY2027 ($12,109,115): homes' share falls from their share of value to 1 - 1.75 x business share. Labeled in the chart's closing line."
+    }
+  ]
+}

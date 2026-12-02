@@ -1,0 +1,191 @@
+{
+  "commit": "c967120802c1f026699b417378d6662a6ae6d152",
+  "date": "2026-11-27T09:21:50-05:00",
+  "path": "app/experiments/beverly-digest-2026-11-30/page.tsx",
+  "number": 12,
+  "lede": "On December 7 the City Council decides how this year's property taxes are split between homes and businesses, and the next day the city plans to send its tax rate to the state. Here is what is already settled, what is left to decide, and how to read the bill due February 1. Also from the Council: the data center pause passed its final vote, the Mayor gave an update on the FEMA appeal, and the city's share of the Lynch Park seawall design was approved.",
+  "videos": {
+    "COUNCIL1123": "8UNrJ6qQFcY",
+    "COUNCIL1201_2025": "2rfObRriL0c"
+  },
+  "stories": [
+    {
+      "id": "taxbill",
+      "eyebrow": "01 · Property taxes",
+      "headline": "Your tax bill gets decided in the next nine days",
+      "dek": "On December 7 the City Council decides how this year's property taxes are split between homes and businesses, and the next day the city plans to send its tax rate to the state; the total was set with the budget in June. Last year homes paid $10.81 per $1,000 of value and business property $20.98, the largest split state law allows Beverly.",
+      "from": "The assessors' request for a December 7 hearing · Last year's hearing, December 1, 2025 · The state's tax data",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On Monday, December 7, the City Council holds its yearly hearing on how the city's property taxes are divided between homes and businesses, then votes on it, at the assessors' request (p. 57). The next day, the city plans to send its tax rate to the state for approval (p. 47).",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "What's already settled. The total. The budget the Council passed in June set how much the city collects in property taxes, within the limit set by the state law known as Proposition 2½, which caps the total, not any one bill. Your property's value is settled too: it is the assessors' estimate of what it would sell for, and the state approves the city's values before the hearing (state guide). “All you're doing is shifting the money,” the Council's budget analyst, Gerry Perry, told councilors at last year's hearing.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What's left: the split. Homes and business property can be taxed at different rates. Last year, homes paid $10.81 for every $1,000 of value, and business property (commercial and industrial buildings, and business equipment such as utility lines) paid $20.98 (state data). One rate for everyone would have been about $11.99. The split moved about $11.75 million of the total off residential property and onto business property, the city's chief assessor, Francis Golden, said at last year's hearing.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 2336
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "How far it can go. State law caps the split. Beverly's cap lets business property carry up to 1.75 times the share it would carry under one rate. The city has used the full 1.75 every year since 2021, Golden said, and the Mayor recommended it again last year.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 2157
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The Council approved it 8-0. A smaller split would lower the business rate and raise the rate for homes.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 3907
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why a lower rate can still mean a higher bill. Your bill is your property's value, divided by 1,000, times the rate. For last year's average single-family home: $817,185 &divide; 1,000 × $10.81 = $8,834. The rate for homes has gone down three years running, but home values went up faster, so the average bill rose. Home values are also rising faster than business values, which leaves homes with more of the total each year. “It's the residential driving the bus,” Golden said.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 3083
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "When you'll see it. The August and November bills were estimates based on last year. The bill due February 1 is the first at the new rate, and any change from last year shows up in that bill and the one due May 1, Golden said. Bills are mailed about 30 days before they are due (Collector of Taxes).",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 3511
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Three optional discounts. State law offers three more choices (state guide). A residential exemption lowers the taxable value of owner-occupied homes, which shifts more of the total onto rentals and higher-value homes. A small business exemption shifts taxes within the business class, from small businesses to larger ones. An open space discount shifts taxes from open land onto homes. Beverly has never granted any of them. The first two can come up only if the Mayor recommends them, and last year the Mayor did not, Golden said.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 1979
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "If you think your value is wrong. You can ask the assessors for an abatement, a reduction. The deadline is the due date of the first bill at the new rate. Last year it was February 2, according to the city's form (p. 1).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "How to take part. The hearing is Monday, December 7, at 7:15pm in the Beverly Middle School library, 502 Cabot St, and anyone can speak. The assessors present this year's figures that night.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "eyebrow": "02 · City Council",
+      "headline": "The data center pause is final, and the Mayor's update on the FEMA appeal",
+      "dek": "The City Council gave the data center pause its final vote, 8-0, and approved $107,614 for the city's share of the Lynch Park seawall design, 8-0. The Mayor said about $1.2 million in COVID-era costs is still in dispute with FEMA, with a ruling that could come at any time. Catherine Foster starts as the Council's budget analyst on November 30.",
+      "from": "City Council · Monday, November 23 · Special meeting and regular meeting",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The data center pause. The Council gave the pause its final vote, 8-0, with no discussion. It bars applications for data centers until the Council adopts zoning rules for them, or through November 30, 2027, whichever comes first, according to the order (p. 139).",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 7936
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The FEMA appeal. About $1.2 million in COVID-era costs is still in dispute with FEMA, the Mayor said, after an appeal hearing in August. The ruling “may come tomorrow, it may come a month from now, two months from now.”",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 3928
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "If the city loses. The state Department of Revenue first wanted the disputed amount dealt with in this year's tax rate, the Mayor said, then agreed to wait, after the Mayor promised in writing to ask the Council to cover any shortfall from the stabilization fund, a city reserve fund. “It doesn't commit you to voting for it,” the Mayor told councilors.",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 3874
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Lynch Park. The Council approved $107,614 from the city's Community Preservation fund, 8-0. It is the city's share of finishing the design and permits for the Lynch Park seawall; a $430,456 state grant pays the rest (p. 33).",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 9239
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The budget analyst. At a special meeting before the regular one, councilors set November 30 as Catherine Foster's first day as the Council's budget analyst and December 31 as Gerry Perry's last, 6-0. Without a vote, they agreed to ask Perry to see the Financial Forecast Committee through its last meeting on December 10, and to be available as needed after that, as a contractor.",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 1101
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 21",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Forecast Committee notice, Nov 30 (p. 1) Parking and Traffic agenda, Dec 1 (p. 1) Parks and Recreation agenda, Dec 3 (p. 1) Legal Affairs agenda, Dec 7 (p. 1) School policy subcommittee agenda, Dec 7 (p. 1) Planning Board notice, 37 Enon St Planning Board notice, 38 Standley St Agendas",
+          "moments": [],
+          "documents": 8
+        }
+      ]
+    }
+  ]
+}

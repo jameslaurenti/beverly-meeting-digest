@@ -1,0 +1,522 @@
+{
+  "slug": "2026-09-28",
+  "draftToPublished": null,
+  "publishedToFinal": {
+    "ledeChanged": false,
+    "wordsBefore": 2160,
+    "wordsAfter": 2194,
+    "wordsChanged": 51,
+    "changeRate": 0.024,
+    "draftKept": 0.993,
+    "publishedNew": 0.023,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 34,
+      "rewritten": 2,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "crypto",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 177,
+        "wordsAfter": 177,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 4,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "sidewalks",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 132,
+        "wordsAfter": 132,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "address",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 186,
+        "wordsAfter": 186,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "humanrights",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 286,
+        "wordsAfter": 313,
+        "wordsChanged": 39,
+        "changeRate": 0.136,
+        "draftKept": 0.962,
+        "publishedNew": 0.121,
+        "counts": {
+          "kept": 3,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.756,
+            "moved": false,
+            "wordsChanged": 39
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "cpa",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 449,
+        "wordsAfter": 449,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 6,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "playgrounds",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 306,
+        "wordsAfter": 306,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 5,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "enon",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 148,
+        "wordsAfter": 155,
+        "wordsChanged": 12,
+        "changeRate": 0.081,
+        "draftKept": 0.966,
+        "publishedNew": 0.077,
+        "counts": {
+          "kept": 1,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.833,
+            "moved": false,
+            "wordsChanged": 12
+          }
+        ]
+      },
+      {
+        "id": "streets",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 219,
+        "wordsAfter": 219,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 6,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "tonight",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 166,
+        "wordsAfter": 166,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 5,
+        "wordsAfter": 5,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 0,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": []
+      }
+    ]
+  }
+}

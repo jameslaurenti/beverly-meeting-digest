@@ -1,0 +1,389 @@
+{
+  "commit": "6dd718d5d422c9418594879474000427c4708ff5",
+  "date": "2026-11-06T12:10:00-05:00",
+  "path": "app/experiments/beverly-digest-2026-11-09/page.tsx",
+  "number": 9,
+  "lede": "The developer behind the Boulder Lane proposal showed residents a 200-unit plan, and its slides list the approvals it would need, starting with a zoning variance. Beverly voted with the state on eight of nine ballot questions, with starter homes still uncalled. The finance director leaves for Ipswich, and the Council holds its data center hearing tonight.",
+  "videos": {
+    "DRC0914": "O8Kxggwls3A"
+  },
+  "stories": [
+    {
+      "id": "boulder",
+      "eyebrow": "01 · Housing",
+      "headline": "Boulder Lane: the developer's plan is 200 units, and it would need a use variance",
+      "dek": "Waverly Development's slides for the November 5 community meeting show 200 units off Boulder Lane: 40 townhomes for buyers 55 and older and a 160-unit assisted living and memory care building. They list four approvals it would need, starting with a Zoning Board use variance. Nothing has been filed.",
+      "from": "Mayor's community meeting · Thursday, November 5 · Centerville Elementary. Not recorded; from the developer's slides and reports.",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The developer behind the 55-and-older proposal off Boulder Lane in Centerville, in Ward 6, is Waverly Development. Its slides for the Mayor's November 5 community meeting show 200 units on the 26-acre Beverly parcel at 128 Boulder Lane. Issue 8 reported 250 to 300, the figure the Mayor's office gave before the meeting.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "40 townhomes for buyers 55 and older, 2½ stories and up to 32 feet tall, on the side of the site nearest the Kennel Hill Drive neighborhood.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A 160-unit assisted living and memory care building, four stories, at the Route 128 end of the site.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "268 parking spaces, and a driveway from Boulder Lane at the Route 128 end. The site plan in the slides shows no road to Kennel Hill Drive.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The wetlands and woods. The plan keeps the wetlands and 75% of the wooded area, the slides say. A map in the slides puts the closest buildable point 300 feet or more from the nearest houses.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "An earlier version. A January plan had two five-story buildings with 205 units for residents 55 and older, sited closer to the neighborhood. The slides say that plan fit the uses and building dimensions the zoning allows, and that the October plan was redesigned “based on feedback from the City” and needs zoning relief.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The slides list four approvals, each from a city board after a public hearing:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A use variance from the Zoning Board of Appeals for the assisted living building. The land is in the IR district, meant mainly for offices, research and light industry, and assisted living is not a use it allows.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A special permit from the Zoning Board for the townhomes, as what the zoning calls “subsidized elderly housing,” the one 55-and-older housing use the district allows. The zoning's definition requires at least 15% of those units to be permanently affordable. The slides say “a share of homes” would be.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "An order of conditions from the Conservation Commission, setting the terms for any work near the wetlands.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Site plan review by the Planning Board, with the Design Review Board, including the permit the water supply protection district requires.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "None of the four is a City Council vote. Beverly's zoning lets the Zoning Board grant a use variance outside residential districts, but only if it finds conditions peculiar to the land, such as its shape or topography, that would otherwise deprive the owner of a reasonable use, and that the variance is the minimum needed and will not harm the neighborhood (zoning § 300-92). Four of the board's five members must agree. More in How it works, below.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Nothing has been filed with the city. Residents at the meeting opposed the project, The Salem News reported. Ward 6 Councilor Matt St. Hilaire, who posted the slides, wrote on Facebook the next day that “no project has been officially filed, and serious challenges exist with building on this site,” and that a filing would bring a public process before the Planning Board and the Conservation Commission. The Mayor's office called the meeting; it was not a board meeting, so there is no recording or official record of it.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "election",
+      "eyebrow": "02 · Election",
+      "headline": "How Beverly voted on the nine ballot questions, next to the state",
+      "dek": "Beverly voted on the same side as the state on eight of the nine ballot questions, mostly within about 3 points. Question 7, on smaller lots for single-family homes, passed in Beverly and was trailing statewide, uncalled, with 99% counted. About 19,200 residents voted, 62% of those registered.",
+      "from": "Not from a meeting: the city's unofficial results and the Associated Press count",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "About 19,200 Beverly residents voted on November 3, 62% of those registered, according to the city's unofficial results. That is the most ballots in a midterm election here since at least 2010: about 1,300 more than in 2022 and about 200 more than in 2018.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The ballot carried nine statewide questions, the most since 1994. Beverly landed on the same side as the state on eight, in most cases within about 3 points. From 2018 to 2024 it was on the same side on all 13 statewide questions, by an average of under 3 points, according to the state's certified results.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Question 7, single-family homes on smaller lots: not called. Beverly voted yes, 52.5%. Statewide, No led 50.7% to 49.3% with 99% of the expected vote counted Thursday evening, and the Associated Press had not called it, NBC Boston reported. If passed, it would bar local zoning from prohibiting a single-family home on a lot of at least 5,000 square feet with 50 feet of frontage and public water and sewer, while letting cities keep reasonable rules on setbacks, height and size (state voter guide). If No holds, it is the one question this year where Beverly and the state landed on opposite sides.",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "li",
+          "text": "Question 8, marijuana: retail sales continue. Beverly voted no on the repeal, 78.5%, compared with about 75.6% statewide. Retail sales stay legal, and so does the city's local tax on them, which Finance Director Bryant Ayles told the Deficit Reduction Committee in September is 3%.",
+          "moments": [
+            {
+              "src": "DRC0914",
+              "s": 3261
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Question 4, Election Day registration: passed. Beverly 59.1% yes, the state 56.4%. Starting in 2028, voters can register at their polling place on Election Day, with proof of residency.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Question 6, Nature for All Fund: passed. Beverly 65.0% yes, the state 60.9%. From July 2027, part of the state sales tax on sporting goods, recreational vehicles and golf courses goes to a fund for conservation and parks, subject to the Legislature's yearly budget. Cities and towns can apply for the money.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Question 5, state revenue limit: failed. Beverly 44.8% yes, the state 47.9%. Nothing changes, including local aid to cities and towns.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On the other four, Beverly voted with the state. The widest gap of the nine was on Question 9, keeping the 2024 gun law: 75% yes in Beverly, 67% statewide. Wenham and Salem were similarly above the state.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Question",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Beverly yes",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "State yes",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Gap",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Result",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": ".",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "%",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "%",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Yes as a share of yes and no votes, with blank ballots left out. Gap is Beverly minus the state, in percentage points. State figures are the Associated Press count on November 4, at about 91% of the expected vote, except Question 7, at 99% on November 5. All figures are unofficial.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Every figure here is unofficial. The City Clerk's post-election tabulation is November 16, and the state certifies results in early December.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ayles",
+      "eyebrow": "03 · City Hall",
+      "headline": "The city's finance director leaves for Ipswich",
+      "dek": "Bryant Ayles, Beverly's finance director and treasurer since 2014, starts November 16 as Ipswich's deputy town manager and finance director. The Council takes up a resolution honoring him tonight, and the city has posted the job.",
+      "from": "Not from a meeting: The Local News, and tonight's Council agenda · Order #283",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Bryant Ayles, Beverly's Finance Director and Treasurer since January 2014, starts November 16 as Ipswich's first deputy town manager and finance director, The Local News reported, citing a release from Ipswich Town Manager Brendan Sweeney, a former Beverly city councilor.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The Council takes up a resolution honoring him tonight, filed by Councilors Houseman, Rotondo and Spang. It credits him with the borrowing plan that paid for the Middle School, the police station, City Hall and the McPherson Youth Center, and with two increases in the city's bond rating. Before Beverly he was a budget supervisor at the state Department of Revenue (Council agenda).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "This year he walked the Deficit Reduction Committee through the city's pension payments and health insurance costs.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Next. The city has posted the job, as Director of Municipal Finance, at $160,000 to $180,000 a year, reporting to the Mayor (job posting). The Deficit Reduction Committee's November 12 agenda includes a city finance and forecast update.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "eyebrow": "04 · City Council",
+      "headline": "Tonight at the Council: the data center hearing, a recycling drop-off, Lynch Park",
+      "dek": "The Council holds its hearing on the data center pause tonight at 7:30pm. Also on the agenda: a $100,000 state grant to turn the city's yard waste site into a drop-off for hard-to-recycle items, the Community Preservation Committee's Lynch Park recommendation, and an update on the Varian site cleanup.",
+      "from": "City Council · Monday, November 9 · 7:00pm · Middle School library",
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "The data center pause, 7:30pm. The public hearing on the Mayor's proposed pause on data center applications (Order #250), which the Planning Board recommended 7-0. Adopting it takes six of the nine councilors.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A drop-off for hard-to-recycle items. The Mayor asks the Council to accept a $100,000 state grant (Order #286) to turn the city's yard waste site at 16 Standley St into a staffed drop-off open to all residents at least three days a week. The plan lists materials such as textiles, scrap metal, bulky plastics, Styrofoam, books, small electronics and mercury-containing items, plus a yearly shredding day. The Mayor's letter gives no opening date (p. 21).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Lynch Park. The Community Preservation Committee recommends $107,614, the city's share of the seawall design and permits (Order #290). The Council sets a date for a public hearing.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The Varian site cleanup. The cleanup contractor's November update (Order #300) says heating the ground under Building 3 had removed more than 12,000 pounds of volatile compounds by the end of October, with the next round of treatment in the bedrock expected early in 2027 (p. 84). The cleanup's site",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "li",
+          "text": "To speak. Register with the City Clerk by 9:30am. Up to five speakers, three minutes each.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "eyebrow": "05 · Harbor",
+      "headline": "Divers start clearing lost lobster traps from the harbor",
+      "dek": "The Harbormaster's office began a grant-funded effort on Halloween to find and remove lost lobster traps from Beverly Harbor, with volunteer divers pulling 15 the first morning and monthly dives planned through April, The Beverly Beat reported.",
+      "from": "Not from a meeting: The Beverly Beat",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Harbormaster's office started a project on Halloween morning to find and remove lost lobster traps from the harbor, paid for with a $124,700 grant. Eight volunteer divers pulled 15 traps off Glover Wharf the first morning. State Police, Fire Department and Environmental Police divers were set to join, with monthly dives planned through April, The Beverly Beat reported.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "zba",
+      "eyebrow": "06 · How it works",
+      "headline": "Special permits and variances",
+      "dek": "The Zoning Board of Appeals says yes to a project in two main ways. A special permit allows a use the zoning lists for that district, if the board finds it fits. A variance relaxes the rules where something about the land itself makes them a hardship. Both take four of five votes and can be appealed to court.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Boulder Lane slides ask the Zoning Board of Appeals for one of each. They are different tests.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A special permit is for a use the zoning already lists for that district, but only case by case. The board grants it after a public hearing if it finds, among other things, that the site suits the use, that it will not cause undue traffic or a nuisance, and that city services are adequate. It can attach conditions (§ 300-91).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "A variance relaxes a rule, such as a height limit or a setback, where something peculiar to the land, such as its shape or slopes, makes the rule a hardship. The board grants only the minimum needed, and only if it will not harm the neighborhood (§ 300-92).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "A use variance allows a use the district does not list at all. State law allows these only where a city's zoning says so (c. 40A § 10). Beverly's has since 1992, in every district except residential ones.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Votes and appeals. On a five-member board, a special permit or a variance takes four votes (c. 40A § 15). A neighbor or anyone else harmed by a decision can appeal it to court within 20 days of its filing with the City Clerk (§ 17).",
+          "moments": [],
+          "documents": 2
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through November 23",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Leaf and yard waste pickup",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On your regular trash day the weeks of November 16 and November 30. Paper bags or open barrels, at the curb by 7:00am. The yard waste site at 16 Standley St is open Mondays, Thursdays and Saturdays, 7:00am to 3:30pm, through December 19. The city's pickup calendar",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Airport Commission notice (p. 1) Deficit committee notice (p. 1) Parks and Recreation notice (p. 1) Tabulation notice (p. 1) Community Preservation notice (p. 1) Agendas",
+          "moments": [],
+          "documents": 6
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "eyebrow": null,
+      "headline": "Correction",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "Issue 8 gave the location of the November 4 Parking and Traffic Commission meeting as 195 Cabot St. The commission's amended agenda puts the temporary City Hall at 175 Cabot St.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    }
+  ]
+}

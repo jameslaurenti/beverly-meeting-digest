@@ -1,0 +1,460 @@
+{
+  "commit": "156aed7da12efbbb3421be3eb0d89bffbb7cd633",
+  "date": "2026-10-30T07:49:05-04:00",
+  "path": "app/experiments/beverly-digest-2026-11-02/page.tsx",
+  "number": 8,
+  "lede": "This week: the plan for 179 apartments at the Stop & Shop site on Enon Street gets its first Planning Board hearing, and comes back November 17 for traffic. The Mayor's office calls a community meeting Thursday on a 55-and-older proposal off Boulder Lane. The Planning Board backs the data center pause, a Beverly Airport noise bill passes the House, and the elementary MCAS drops the essay. Tomorrow is Election Day.",
+  "videos": {
+    "PB1027": "v40O_MuSb1A",
+    "SC1028": "a_gkI2P7gwo"
+  },
+  "stories": [
+    {
+      "id": "enon",
+      "eyebrow": "01 · Housing",
+      "headline": "Apartments at the Stop & Shop site: a first hearing, and a return November 17",
+      "dek": "The plan to replace the Stop & Shop on Enon Street with 179 apartments had its first Planning Board hearing. About a dozen residents spoke, most about traffic. The board continued the hearing to November 17, when the applicant's traffic consultant presents.",
+      "from": "Planning Board · Tuesday, October 27 · Middle School library",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The owner of the Stop & Shop property at 37 Enon St wants to replace the store with one building of 179 apartments and about 2,600 square feet of shops. On Tuesday the Planning Board opened its hearing on the plan, heard from about a dozen residents, and voted 7-0 to continue it to November 17, when the applicant's traffic consultant is due to present.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1115
+            },
+            {
+              "src": "PB1027",
+              "s": 2148
+            },
+            {
+              "src": "PB1027",
+              "s": 6728
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "179 apartments, 60% one-bedroom and 40% two-bedroom. Twenty-two of them, or 12%, would be affordable to households earning up to 60% of the area median income.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1115
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Set back from the neighbors. The building would sit more than 100 feet from the rear property line, where the store is now 20 feet away, and paving and roofs would cover just under 75% of the site, down from about 90%, the applicant said.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1539
+            },
+            {
+              "src": "PB1027",
+              "s": 2482
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Fewer parking spaces than zoning requires: 281, where 367 are required. That takes a special permit from the board.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 2309
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Height already allowed. In September the Zoning Board of Appeals voted 5-0 to allow a sloped roof up to 46 feet 6 inches, where zoning allows 35 feet, according to its decision (p. 4).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "The store's lease. Stop & Shop has an option to extend its lease, and whether it will use it is not known. The owner is seeking permits in case it does not.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1353
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The applicant's engineer gave the traffic study's figures, based on driveway counts taken at the store this summer. In the weekday evening peak hour, the study counts 190 cars at the store today and estimates 68 for the new building. The study's author was not at the meeting, and the board held its traffic questions for November 17.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 2148
+            },
+            {
+              "src": "PB1027",
+              "s": 2586
+            },
+            {
+              "src": "PB1027",
+              "s": 4327
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Residents who opposed the plan or raised concerns named traffic on Enon Street and Route 1A and left turns out of the site, school buses and class sizes, unsafe crossings near the tracks, lights and noise behind the building, and where guests would park.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 3949
+            },
+            {
+              "src": "PB1027",
+              "s": 4222
+            },
+            {
+              "src": "PB1027",
+              "s": 4461
+            },
+            {
+              "src": "PB1027",
+              "s": 4720
+            },
+            {
+              "src": "PB1027",
+              "s": 4765
+            },
+            {
+              "src": "PB1027",
+              "s": 5549
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Supporters said a site next to the North Beverly train station suits housing for people who drive less, and backed the lower parking count. One supporter who lives across the street asked for lights shielded from the neighbors and good walking routes.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 3714
+            },
+            {
+              "src": "PB1027",
+              "s": 5071
+            },
+            {
+              "src": "PB1027",
+              "s": 5256
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A letter read into the record said redevelopment along this stretch should aim for a denser, walkable, village-like neighborhood, and that it was short-sighted not to consider the ideas the city's planning consultant put forward for it.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 5606
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The chair laid out the three decisions in front of the board. Site plan review “cannot be denied except under extraordinary circumstances,” though the board can set conditions. The parking special permit is the board's judgment call. The affordable units are required by the city's housing ordinance, and the board checks that the plan complies.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1228
+            },
+            {
+              "src": "PB1027",
+              "s": 1263
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Next. Before November 17, the plan goes back to the Parking and Traffic Commission and to the Design Review Board, which has it on Thursday's agenda. The board also voted 6-1 to ask the city's Clean Energy Advisory Committee to review the plan against the city's climate plan. That committee next meets November 18, the day after the hearing; the chair said its review would not stop the board from acting.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 1492
+            },
+            {
+              "src": "PB1027",
+              "s": 6403
+            },
+            {
+              "src": "PB1027",
+              "s": 6627
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "boulder",
+      "eyebrow": "02 · Housing",
+      "headline": "Senior housing proposed off Boulder Lane, and a community meeting Thursday",
+      "dek": "A developer has proposed 250 to 300 units of 55-and-older housing, including assisted living, off Boulder Lane in Centerville, according to the Mayor's office. Nothing has been filed. The Mayor's office has called a community meeting for Thursday at Centerville Elementary.",
+      "from": "Not from a meeting: the Mayor's office, as reported by The Beverly Beat, and city records",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A developer has proposed a 55-and-older development off Boulder Lane in Centerville: a multi-story assisted-living building and a series of smaller two-story apartment buildings, 250 to 300 units in all, according to the Mayor's office, as The Beverly Beat reported. The Mayor's office has called a community meeting at Centerville Elementary School for Thursday, November 5, moved from October 27. No time has been posted. The developer has not been named, and no plans or applications have been filed with a city board.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The land. The property, 128 Boulder Lane, is 26 acres on the Beverly side, city records show; the sale listing says it continues into Wenham and shows it under agreement at $5.9 million. The Beat describes it as woods and wetlands. Other parcels on Boulder Lane include city land, conservation land and land held by the Essex County Greenbelt Association.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The zoning. City records place it in the IR district, for offices, research and light industry. There, the only housing-type uses the zoning ordinance lists are subsidized elderly housing and a state-licensed skilled nursing facility, each by special permit from the Zoning Board of Appeals. With no plan filed, it is not yet known what approvals the developer would seek.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "An earlier plan. In 2025 the owner, Oak Forest Farm LLC, asked the Zoning Board of Appeals for a variance to build an outdoor golf driving range on the site. The applicant asked to delay the hearing to talk with neighbors who had raised concerns, and the board instead let it withdraw the application, with the right to refile. Thirty-six people signed a sheet opposing it, the board's minutes (p. 5) show.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Ward 6 Councilor Matt St. Hilaire told The Beverly Beat he had not seen plans, and named traffic, schools, and police and fire services as his concerns. The Beat said it had asked the Mayor about the proposal and had not heard back.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "datacenters",
+      "eyebrow": "03 · Follow-up",
+      "headline": "The Planning Board backs the data center pause, 7-0",
+      "dek": "The Planning Board voted 7-0 to recommend that the Council adopt the proposed pause on data center applications, which would run through November 30, 2027, or end sooner if the city writes rules for them. The Council's hearing is November 9.",
+      "from": "Planning Board · Tuesday, October 27 · Order #250",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Planning Board voted 7-0 to recommend that the Council adopt the proposed pause on data center applications. The pause would run through November 30, 2027, or end sooner if the city adopts zoning rules for data centers, and it gives the city its first definition of one. Planning Director Darlene Wynne said she knows of no data center project proposed in Beverly.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 7243
+            },
+            {
+              "src": "PB1027",
+              "s": 547
+            },
+            {
+              "src": "PB1027",
+              "s": 413
+            },
+            {
+              "src": "PB1027",
+              "s": 689
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The Council holds its own hearing November 9 at 7:30pm in the Middle School library. Adopting the pause takes a two-thirds vote of the Council, six of nine. A resident at Tuesday's hearing asked the city to publicize that date widely.",
+          "moments": [
+            {
+              "src": "PB1027",
+              "s": 916
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "airport",
+      "eyebrow": "04 · State House",
+      "headline": "A Beverly Airport noise bill passes the House",
+      "dek": "The state House passed a bill that would have the state post every noise complaint made to Beverly Regional Airport from April to October, and monthly counts of practice landings. It is now in the Senate.",
+      "from": "Not from a city meeting: the Legislature's record · House bill 5708",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The state House passed a bill on October 26 that would have the state publish noise complaints about Beverly Regional Airport and counts of training flights. The Senate sent it to its Rules Committee on October 29. If it becomes law, it takes effect January 1, 2027. What it would do:",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "The state's aeronautics division would collect every noise complaint made to the airport from April 1 to October 1, whether by website, phone, email, letter or in person, and post them monthly with the day and hour of each.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "It would also post monthly counts and times of “touch and go” flights, the practice landings in which a plane touches down and takes off again without stopping.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "At the request of two airport commissioners, the commission would hold a public meeting on noise reports, where the commissioners and the airport manager would take questions.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The state would give the airport yearly guidance on a “Good Neighbor” policy for pilots and flight schools. The airport would post the policy and give a copy to every pilot, student pilot and badge applicant.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Representative Sally Kerans and Senator Joan Lovely filed the original bill in 2025. The Transportation Committee rewrote it in March, and the House passed a further version offered by Representative Thomas Walsh of Peabody.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "eyebrow": "05 · School Committee",
+      "headline": "No essay on the elementary MCAS, and a rule for e-bikes on school grounds",
+      "dek": "Students in grades 3 to 5 will no longer write an essay on the state's English test this spring, and no grade will be tested on narrative writing. A proposed policy on powered e-bikes and scooters on school grounds comes up for a vote November 18.",
+      "from": "School Committee: curriculum and student life subcommittee, and Committee of the Whole · Wednesday, October 28",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A shorter writing test. Students in grades 3 to 5 will no longer write an essay on the state's English test this spring. They will write shorter and longer responses instead, and no grade will be tested on narrative writing, district staff told the committee. The state's education department confirms the change for the tests given in spring 2027. Principals also presented last spring's results school by school, and Cove Elementary's principal said the state named it a “school of recognition.”",
+          "moments": [
+            {
+              "src": "SC1028",
+              "s": 2870
+            },
+            {
+              "src": "SC1028",
+              "s": 1635
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "E-bikes and scooters. A proposed policy on powered bikes, scooters, skateboards, hoverboards and similar devices would apply across school grounds, including athletic fields and tracks. Wheelchairs and other devices used by people with disabilities are excluded. Any discipline would need a separate change to the discipline code, staff said. One member asked for room for students who rely on a scooter to get to school. The subcommittee voted 7-0, with one abstention, to move it forward, and the full committee takes it up for a vote November 18, along with a policy for school trips abroad.",
+          "moments": [
+            {
+              "src": "SC1028",
+              "s": 3621
+            },
+            {
+              "src": "SC1028",
+              "s": 3674
+            },
+            {
+              "src": "SC1028",
+              "s": 3770
+            },
+            {
+              "src": "SC1028",
+              "s": 3896
+            },
+            {
+              "src": "SC1028",
+              "s": 4003
+            },
+            {
+              "src": "SC1028",
+              "s": 8175
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "eyebrow": "06 · Housing",
+      "headline": "Nine affordable condos for buyers 55 and older on Balch Street",
+      "dek": "Beverly Landing, a new condominium building for buyers 55 and older at 50 Balch St, is taking applications for nine affordable units, first come, first served, for households earning up to 80% of the Boston-area median.",
+      "from": "Not from a meeting: the city's affordable housing page",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly Landing, a new 60-unit condominium building for buyers 55 and older at 50 Balch St, is taking applications for its nine affordable units: one one-bedroom at $333,400 and eight two-bedrooms at $375,900. They go to the first eligible households to apply with a mortgage pre-approval. Household income can be at most 80% of the Boston-area median, assets at most $275,000, and at least one member must be 55 or older. Limits on the resale price keep the units affordable for future buyers. An affiliate of Cummings Properties is building it, and the Regional Housing Services Office handles the applications, according to the application (p. 1).",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "lynch",
+      "eyebrow": "07 · Follow-up",
+      "headline": "Lynch Park: the city asks for its share of the seawall design",
+      "dek": "The city has applied to its Community Preservation Committee for $107,614, the city's 20% share of the cost to finish designing and permitting the Lynch Park seawall; a state grant covers the rest.",
+      "from": "Not from a meeting: the city's Community Preservation application",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The state's $430,456 grant for the Lynch Park seawall covers 80% of the cost to finish its design and permits. The city has now applied to its Community Preservation Committee for the other 20%, $107,614, for a total of $538,070. The work takes the design of 2,000 feet of seawall and revetment, the sloped stone along the shore, from 50% to 90% complete and secures the local, state and federal permits, through June 2028.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through November 23",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Tomorrow: the state election",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Tuesday, November 3, with polls open 7:00am to 8:00pm. Find your polling place The city's election page",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "Leaf and yard waste pickup",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On your regular trash day this week and the weeks of November 16 and November 30. Paper bags or open barrels, at the curb by 7:00am, no limit. The yard waste site at 16 Standley St is open Mondays, Thursdays and Saturdays, 7:00am to 3:30pm, through December 19. The city's pickup calendar",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Design Review Board notice (p. 1) Parks and Recreation notice (p. 1) Agendas",
+          "moments": [],
+          "documents": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Run state and caches: rebuilt by the scripts, large, and some hold packet text.
+.ingest/
+.digest-email/
+
+# Secrets. Keys live outside this folder (see CLAUDE.md); this is a backstop.
+.env
+.env.*
+*.key
+*-api-key.txt
+.claude/settings.local.json
+
+# Large source files stay on this computer (each README says how to fetch them again).
+*.pdf
+*.zip
+
+# Private folders that live only on the editor's computer. research/ is a separate private repo
+# (editorial notes, candidates files, drafts) checked out here. tools/check_secrets.mjs also
+# refuses both paths, so `git add -f` is caught too.
+research/
+handoff/
+
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Smoke check results
+.smoke/
+
+# Judge labeling sheets hold transcript text (residents at public comment): local only
+evals/judge/labeling/
+evals/judge/runs/*/traces/

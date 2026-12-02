@@ -1,0 +1,125 @@
+{
+  "_about": "James's answers, one per claim in sample.json. verdict (what the excerpt shows; this is what the judge is scored on): supported | partly | not supported | not in recording | skip. true (what James knows from anywhere): yes | no | unsure. source: where he knows it from, if not the excerpt. note: optional.",
+  "labels": {
+    "2026-09-28:cpa:4.4": {
+      "verdict": "not in recording",
+      "true": "yes",
+      "source": "I'm pretty sure this was stated in the same meeting at a different point in time than what the transcript picked up.",
+      "note": "the claim here is focused on how many rounds there have been and the round name, and this isn't anywhere in the transcript excerpt, though I vaguely remember this being said and is maybe in a different transcript elsewhere?"
+    },
+    "2026-10-05:deficit:14.2": {
+      "verdict": "partly",
+      "true": "yes",
+      "source": "",
+      "note": "the transcript doesn't capture the 2nd speaker (\"another mentioned research that he shared\").  I think on the live tape though another speaker kind of garbled something like this, but I don't see the text in the transcript to confirm."
+    },
+    "2026-10-12:cabot:7.2": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "the framing of \"the goal is no night work\" is a fair interpreation IMO of the hedging answer, \"so far we've said no to night work\" because their answer indicates trying to avoid it."
+    },
+    "2026-10-19:finance:2.3": {
+      "verdict": "partly",
+      "true": "unsure",
+      "source": "I don't know what \"actively recruiting\" would look like beyond a job description or where we could find evidence of that.  Maybe there is something elsewhere in the transcript that this snippet misses.",
+      "note": "leanings towards \"not supported\" because the main phrase I can't exactly back up is the \"actively recruiting\" part that the claim says is beyond the job description.  A lot of work was done to revise that job description and think hard about the role of this person, and there is reference to other community's job descriptions which suggests there is competition, but there isn't naything that suggests tactics beyond the job post"
+    },
+    "2026-10-26:council:1.2": {
+      "verdict": "not supported",
+      "true": "unsure",
+      "source": "I couldn't find clear evidence that the mayor submitted this initially in the transcript, and I'm not sure if that's true.  Also, I vaguely remember hearing that this was donated, but I don't see the evidence in this snippet of the transcript.  Possibly elsewhere in the transcript?",
+      "note": ""
+    },
+    "2026-11-02:datacenters:2.5": {
+      "verdict": "partly",
+      "true": "yes",
+      "source": "the details may be an inference, but this is basically what the moratorium does in practice.",
+      "note": "the transcript doesn't literally spell out the details that the claim has.  I'm not sure if there is another place in the transccript that spells those details explicitly."
+    },
+    "2026-11-16:datacenters:3.3": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": ""
+    },
+    "2026-11-23:standley:9.2": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "if I nitpick, technically the quote in the transcript to see the alternative plan, i think, is the engineer from Waring. So he's saying that he'll look at the alternative plan, and separately he'll send the contractor estimate to the Board.  But in practice, the alternative plan was sent to the Board, and there was deep disappointment that they \"hadn't received it\" yet.  So the upshot is both plans/estimates are to be shared."
+    },
+    "2026-09-28:humanrights:2.3": {
+      "verdict": "not supported",
+      "true": "unsure",
+      "source": "it's possible that this is totally accurate.  Details may be in another part of the transcript",
+      "note": "it feels like the transcript excerpt missed the discussion.  It's possible the vote at the start is in fact this first reading passing, but the context isn't clear.  There's also no mention of it coming back on October 5th,"
+    },
+    "2026-10-05:deficit:13.1": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "the part about  Bevcam carrying the meeting is a bit inferred as the transcript says they will need to give them an end date (i.e. they will be at the meeting and the transcript details are about the logistics related to the meeting)"
+    },
+    "2026-10-12:datacenters:2.5": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "the transcript shows there is definitely a planned hearing date and even suggests the time, but the date isn't explicitly stated.  The comment about it not being posted yet is probably also based on a separate check looking for evidence of it being scheduled on the city website.",
+      "note": "(or partially)"
+    },
+    "2026-10-19:deficit:14.2": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "us calling it \"two tracks\" is based on us flattening details, but this is very accurate IMO."
+    },
+    "2026-10-26:deficit:1.1": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": ""
+    },
+    "2026-11-02:enon:7.4": {
+      "verdict": "not in recording",
+      "true": "yes",
+      "source": "I know this was a detail from the meeting but it's not in this part of the transcript; maybe another part of the transcript?",
+      "note": "the transcript is a discussion of traffic, but there's no reference to the fact that they will continue the discussion later when the author of the study is present"
+    },
+    "2026-11-16:humanrights:17.1": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "the part where she stepped out of her chair to speak is slightly inferred.  It's something visually evident in the video and is part of the protocol for her to speak as council president.  The transcript does include a thank you from Flowers though that reinforces this on the transcript itself"
+    },
+    "2026-11-23:deficit:12.2": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "this is mostly supported.  The nitpick is the \"needing 6 of 9 votes\" piece, which I think was added based on understanding what thresholds of votes are needed for different things."
+    },
+    "2026-09-28:playgrounds:3.2": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": ""
+    },
+    "2026-10-05:deficit:10.1": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": "the \"claim\" here isn't reall a claim but a list of things that I know in context are about the items the deficit reduction committee are exploring.  The list is in the transcript in that context"
+    },
+    "2026-10-12:datacenters:2.6": {
+      "verdict": "not in recording",
+      "true": "yes",
+      "source": "I'm pretty sure this is true.  I don't know if it was stated as part of the transcript elsewhere or if this is just based on known rules with how votes work in council.",
+      "note": ""
+    },
+    "2026-10-19:fees:2.4": {
+      "verdict": "supported",
+      "true": "yes",
+      "source": "",
+      "note": ""
+    }
+  }
+}

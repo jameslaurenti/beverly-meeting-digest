@@ -1,0 +1,26 @@
+name: CI
+
+# Runs the offline smoke check on every pull request and on main: the secret scan and every unit
+# test, including the number check's tests. The live dry runs (BevCam feed, the site's feeds) and
+# the number check against real transcripts need James's computer and the vault, so they run
+# there, not here. See evals/README.md.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Smoke check (secret scan and unit tests)
+        run: node tools/smoke.mjs

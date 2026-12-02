@@ -1,0 +1,513 @@
+{
+  "commit": "87540d180a985d65d45ea65bf7cc52a8ca8968bf",
+  "date": "2026-10-23T08:54:15-04:00",
+  "path": "app/experiments/beverly-digest-2026-10-26/page.tsx",
+  "number": 7,
+  "lede": "The Coast Guard's 16 empty houses on Laurel Street are headed to a federal auction; a city councilor says the city looked into buying them and is not moving forward. The deficit committee met the public for the first time, and two Council committees took a second look at the Flock cameras; here is what was new at each. Next week the Council picks its new budget analyst, and the Planning Board holds its hearing on the data center pause.",
+  "videos": {
+    "DRC20": "SB09OZ8Nitk",
+    "FLOCK1019": "x_567bYRlvc",
+    "CC1019": "Ior7anl4lY0",
+    "COD22": "O4klnrQIlG4"
+  },
+  "stories": [
+    {
+      "id": "coastguard",
+      "eyebrow": "01 · Federal property",
+      "headline": "The Coast Guard houses on Laurel Street are headed to auction",
+      "dek": "The 16 empty Coast Guard houses on Laurel Street are listed for a federal online auction, with no dates set. Councilor Kathleen Feldman wrote that the city looked further into buying them and is not moving forward.",
+      "from": "Not from a meeting: a councilor's public post and the federal sale listing",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Sixteen houses on Laurel Street in North Beverly, owned by the Coast Guard and empty for about three years, are headed to a public auction run by the federal government. Ward 5 Councilor Kathleen Feldman wrote on her public Facebook page this week that the city did some additional exploration but is “not moving forward,” so the General Services Administration (GSA), the agency that sells surplus federal property, is preparing the sale. GSA's sale site lists the property for online auction, marked “Coming Soon.” No auction dates or bidding documents are posted yet.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Sixteen detached one-story ranch houses, each with three bedrooms and one bath, on a single lot of 5.36 acres, half a mile from the North Beverly train station, according to GSA's listing. They are sold together as one lot, not house by house. The neighborhood is zoned for single-family homes; any other use would need a special permit from the city.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Built for a missile battery. The Army built the houses in 1958 for soldiers at Beverly's Nike missile sites, part of a national air-defense system. The missile site closed in 1963, but the housing stayed in use, and in 1990 it passed to the Coast Guard, which housed members stationed in Boston, Gloucester and Newburyport.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Empty since about 2023. The Coast Guard moved its families out without saying why. An environmental assessment it commissioned that year listed things to check, such as old heating oil tanks, septic systems, pesticides, lead paint, asbestos, and the capped former landfill on Brimbal Avenue nearby. In January the Coast Guard told The Beverly Beat its review was complete with “no concerns.” We did not find the review published.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The city's first option. Federal law gives state and local governments the first chance to buy surplus federal property. The state did not apply. In August the Mayor sent GSA an expression of interest, which, with the state out, gave the city 60 days to look into a purchase, while saying he did not expect the city to buy and that the likeliest outcome was a buyer who would redevelop the houses for homes. If no government buys, the property goes to auction.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "This week. Councilor Feldman's post says the city is not moving forward. It gives no reason. She wrote that the neighborhood and the city would like the houses to become starter homes for essential workers, homes for local seniors or homes for local veterans. GSA has not yet posted the bidding terms, which would show any conditions on the sale.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "deficit",
+      "eyebrow": "02 · Deficit Reduction Committee",
+      "headline": "What was new at the deficit committee's community meeting",
+      "dek": "The Deficit Reduction Committee's first community meeting added ideas on retirees' health insurance, parking, moorings and a regular review of city fees. Members' early estimates run from tens of thousands of dollars a year for some fees to $1 million to $2 million a year for each change to who pays health premiums. Four residents spoke.",
+      "from": "Deficit Reduction Committee · Tuesday, October 20 · Council on Aging",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Deficit Reduction Committee presented its research so far at its first community meeting, then took questions. Most of the slides followed the run-through we described last week. Below is what was new.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 314
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Retirees' health insurance. The city pays 80% of health premiums for retirees, as it does for employees. A member's research looked at moving retirees to the state minimum, 50%, alongside moving employees' share from 20% to 30%. The employee change would have to be negotiated with the unions, most of whose contracts, the member said, are up in July 2027.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 825
+            },
+            {
+              "src": "DRC20",
+              "s": 892
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Parking. Doubling the meter rate from $1 to $2 an hour; meters on the roughly 180 free spaces along Lothrop Street from Independence Park to Dane Street Beach; and a “parking benefit district,” which returns part of an area's meter money to that area.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 1595
+            },
+            {
+              "src": "DRC20",
+              "s": 1669
+            },
+            {
+              "src": "DRC20",
+              "s": 1733
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Fees on a schedule. Reviewing all city fees every year or two as a set process, instead of when one happens to come up.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 1855
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Moorings. The fee is $7 a foot, raised from $5.50 last year after at least ten years unchanged. Salem charges $7, Danvers $5 and Marblehead $13. About 100 people are on the waiting list, and the wait is three to five years. Mooring fees go to the city's general budget.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 2065
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Not pursuing. The golf course, whose fees stay with the course because it runs as a self-supporting fund; the Beverly Harbor Management Authority, which the state created and which sits outside city government; and airport fees.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 1925
+            },
+            {
+              "src": "DRC20",
+              "s": 2149
+            },
+            {
+              "src": "DRC20",
+              "s": 2202
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Members' early estimates, which they called preliminary, put each of the two changes to who pays health premiums at $1 million to $2 million a year, the parking ideas in the hundreds of thousands, and fees for the summer park program and moorings in the tens of thousands.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 871
+            },
+            {
+              "src": "DRC20",
+              "s": 1629
+            },
+            {
+              "src": "DRC20",
+              "s": 1399
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "One said cities that ask tax-exempt owners for payments usually ask for a quarter of what the property would pay in taxes, and receive far less; services in place of payments are the better prospect, the resident said.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 3021
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "One said meter enforcement ends in the evening, so theatergoers can park for free in permit areas downtown, and suggested wider permit parking and zoning changes, such as to parking minimums.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 3240
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "One asked whether these ideas fix a long-term gap or whether the city needs more tax revenue. A member answered that health insurance costs, up by double digits each of the last four years, are the largest driver.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 3465
+            },
+            {
+              "src": "DRC20",
+              "s": 3538
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A Lothrop Street resident asked that any rate increase be phased in, that beach parking fees fall on non-residents rather than residents, and that side streets be protected from overflow, and said the core of the deficit is salaries and benefits.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 3661
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Four other councilors attended; with the two on the committee, that made a quorum of the Council, so they did not take part.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 4122
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Next. More meetings this fall and winter, possibly focus groups or listening sessions, with dates to be posted, and recommendations to city leaders by spring 2027. Questions can go to any committee member or to Councilors Feldman and Mullady.",
+          "moments": [
+            {
+              "src": "DRC20",
+              "s": 2866
+            },
+            {
+              "src": "DRC20",
+              "s": 2988
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "flock",
+      "eyebrow": "03 · Flock cameras",
+      "headline": "Flock: the contract ends in mid-November, and the decision is the Mayor's",
+      "dek": "At their second meeting on the city's Flock cameras, councilors heard that the contract expires in mid-November, that no decision on renewing it has been made, and that the decision is the Mayor's. About 14 residents spoke, all asking the city to end it.",
+      "from": "Legal Affairs and Public Services committees, with the Committee of the Whole · Monday, October 19 · Order #120, filed by Councilors Rotondo and Spang",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The city's contract with Flock Safety for its license plate cameras expires in the middle of November, the Mayor said. Whether to renew it has not been decided, the police chief said. Councilor Rotondo, who chaired the meeting, said the contract is the Mayor's decision as the city's chief procurement officer; the Council's role is to hear residents and press their concerns. The committees took no vote.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 1591
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 2865
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 3237
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What police said.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Still four cameras. The one on Brimbal Avenue has been down since the windstorms; Flock would replace it.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 1912
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 2024
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Data is shared only with Massachusetts law enforcement agencies. Federal or out-of-state agencies have to ask Beverly police directly.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 1461
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Data is kept 30 days, and the department is discussing cutting that to seven.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 2786
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 2881
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flock's automated audit has flagged three or four searches, all within the department's policy, said a lieutenant who administers the system.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 2255
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The city has not priced running a similar system itself.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 2146
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "An open question. Whether Flock keeps Beverly's data after the city's 30 days. The chief did not know; the Mayor said the city will find out.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 2910
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 2971
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Public comment. About 14 residents spoke, all asking the city to end the contract or let it lapse, citing privacy, constitutional concerns, data security and misuse elsewhere. One more spoke at the Council meeting that followed. Police described cases the cameras helped with, including a home invasion, a person in crisis, and a hit-and-run. Councilors' questions came from a list residents submitted, put together by Councilor Spang.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 119
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 1110
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 1874
+            },
+            {
+              "src": "CC1019",
+              "s": 932
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "disabilities",
+      "eyebrow": "04 · Commission on Disabilities",
+      "headline": "Commission on Disabilities members can't ask businesses for money",
+      "dek": "Members of the Commission on Disabilities relayed advice from the city solicitor's office that, as city officials, they should not ask businesses for donations, which ends a plan to raise money for sign language interpreters at theater shows. A separate volunteer group could.",
+      "from": "Commission on Disabilities · Thursday, October 22",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Members had been working on a way to pay for sign language interpreters so that deaf residents could attend shows at North Shore Music Theatre. A member reported that the city solicitor's office advised that, as city officials, commission members should not ask private businesses for donations, because of conflict-of-interest rules and the risk that a donor expects something in return.",
+          "moments": [
+            {
+              "src": "COD22",
+              "s": 2670
+            },
+            {
+              "src": "COD22",
+              "s": 2746
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A volunteer group that is not part of the commission could raise the money, a recreation department official who sits on the commission said, as Friends of Beverly Recreation does for parks. Setting one up takes a lawyer and state approval as a nonprofit. Members are still asking whether the theater would provide an interpreter for a group booking.",
+          "moments": [
+            {
+              "src": "COD22",
+              "s": 3304
+            },
+            {
+              "src": "COD22",
+              "s": 2974
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "For city meetings, the city books interpreters through the state's Commission for the Deaf and Hard of Hearing; one hour cost $273 last fiscal year, and interpreters are hard to book. Beach wheelchairs are at Dane Street Beach when lifeguards are on duty, Memorial Day to Labor Day. The commission voted to keep meeting in January and February.",
+          "moments": [
+            {
+              "src": "COD22",
+              "s": 2572
+            },
+            {
+              "src": "COD22",
+              "s": 2192
+            },
+            {
+              "src": "COD22",
+              "s": 3712
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through November 23",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Voting in the November 3 election",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Early voting runs through Friday, October 30, at the temporary City Hall, 175 Cabot St, first floor (the former TD Bank). Mondays to Wednesdays 8:30am to 4:30pm, Thursdays to 7:30pm, Fridays to 1:00pm.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Voting by mail? Applications must reach the city clerk by 5:00pm on Tuesday, October 27. How to vote by mail",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Election Day is Tuesday, November 3, with polls open 7:00am to 8:00pm. Find your polling place",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Leaf and yard waste pickup",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On your regular trash day the weeks of November 2, November 16 and November 30. Paper bags or open barrels, at the curb by 7:00am, no limit. The yard waste site at 16 Standley St is open Mondays, Thursdays and Saturdays, 7:00am to 3:30pm, through December 19. The city's pickup calendar",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Oct 26 Council notice (p. 1) Oct 27 Council notice (p. 1) Planning Board notice (p. 1) The city's election page Agendas",
+          "moments": [],
+          "documents": 5
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "eyebrow": null,
+      "headline": "Corrections",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "Issue 6 linked to a BevCam video for the October 19 Council meeting that BevCam later made private. The meeting's recording is here.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Issue 6 listed the October 27 Planning Board meeting at the Police Department, before its notice was posted. The notice puts it in the Middle School library, 502 Cabot St.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "round": 1,
+  "role": "dev",
+  "seed": 20261125,
+  "n": 20,
+  "claims": [
+    {
+      "id": "2026-09-28:humanrights:2.6",
+      "slug": "2026-09-28",
+      "story": "humanrights",
+      "headline": "Putting the Human Rights Committee back together",
+      "sentence": "Houseman filed it after what his letter calls supportive discussions with the Mayor and the committee's chair, then asked that it wait until he knew how the Mayor wanted to structure it.",
+      "paragraphText": "Two fixes are underway, in a sensible order. The Mayor and Council President Flowers jointly filed Order #222, which lets the committee count a quorum from the members actually seated rather than from the number of seats. It passed first reading and comes back on October 5. The money comes second. Order #213, Councilor Houseman's request that the Mayor put $20,000 toward the committee, is still in Finance and Property. Houseman filed it after what his letter calls supportive discussions with the Mayor and the committee's chair, then asked that it wait until he knew how the Mayor wanted to structure it. He was not at the meeting on the 21st. Finance and Property met during the recess, away from the microphones, so what was said about it is not on the record.",
+      "links": [
+        {
+          "video": "tNVhhgONCb0",
+          "s": 5688,
+          "url": "https://www.youtube.com/watch?v=tNVhhgONCb0&t=5688s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-05:deficit:12.2",
+      "slug": "2026-10-05",
+      "story": "deficit",
+      "headline": "The deficit committee makes a first pass at its list",
+      "sentence": "Members said bigger and harder choices need more research and public input, and that they expect to come back to them in the spring, after the city's financial forecast in November.",
+      "paragraphText": "The list carries no dollar figures. Members said bigger and harder choices need more research and public input, and that they expect to come back to them in the spring, after the city's financial forecast in November.",
+      "links": [
+        {
+          "video": "VHlM49JcQts",
+          "s": 1090,
+          "url": "https://www.youtube.com/watch?v=VHlM49JcQts&t=1090s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-12:datacenters:2.3",
+      "slug": "2026-10-12",
+      "story": "datacenters",
+      "headline": "Data centers: Beverly's pause, the state's new rule and Salem's ban",
+      "sentence": "The Planning Board holds one and then sends the Council its recommendation.",
+      "paragraphText": "Two hearings, then a vote. Because the pause is a change to zoning, state law requires two public hearings, and at each, interested residents must be given a chance to be heard. The Planning Board holds one and then sends the Council its recommendation. The Council holds the other, set for its November 9 meeting at 7:30pm. The Planning Board picked its hearing date on October 6, but the date has not been posted yet; we will list it when it is. After both hearings, adopting the pause takes a two-thirds vote of the Council, six of nine.",
+      "links": [
+        {
+          "video": "pW5B7LiTPtM",
+          "s": 4089,
+          "url": "https://www.youtube.com/watch?v=pW5B7LiTPtM&t=4089s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-19:lockdown:3.2",
+      "slug": "2026-10-19",
+      "story": "lockdown",
+      "headline": "After an accidental lockdown, a fix at the Middle School",
+      "sentence": "About four parents contacted him, and he sent families a memo.",
+      "paragraphText": "He then met with the police chief, the Mayor, the head of the city's public services department and building staff, with a last meeting set for Friday to close out the review and line up procedures at the other schools. About four parents contacted him, and he sent families a memo.",
+      "links": [
+        {
+          "video": "x_MrkYQd68M",
+          "s": 944,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=944s"
+        },
+        {
+          "video": "x_MrkYQd68M",
+          "s": 981,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=981s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-26:flock:3.2",
+      "slug": "2026-10-26",
+      "story": "flock",
+      "headline": "A month before the Flock contract expires, the decision is the Mayor's",
+      "sentence": "In this month's thefts of used cooking oil from two Cabot Street restaurants, police used the cameras to find a second vehicle acting as a lookout and alerted other departments.",
+      "paragraphText": "How police say they use it. In this month's thefts of used cooking oil from two Cabot Street restaurants, police used the cameras to find a second vehicle acting as a lookout and alerted other departments. Police also described a home invasion on Payne Avenue solved quickly, a man who had threatened to drive off the Salem-Beverly bridge found and helped, a hit-and-run driver located, and a child who had taken off in a vehicle without permission found and brought home.",
+      "links": [
+        {
+          "video": "x_567bYRlvc",
+          "s": 1420,
+          "url": "https://www.youtube.com/watch?v=x_567bYRlvc&t=1420s"
+        },
+        {
+          "video": "x_567bYRlvc",
+          "s": 1073,
+          "url": "https://www.youtube.com/watch?v=x_567bYRlvc&t=1073s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-02:datacenters:3.1",
+      "slug": "2026-11-02",
+      "story": "datacenters",
+      "headline": "The Planning Board backs the data center pause, 7-0",
+      "sentence": "The Council holds its own hearing November 9 at 7:30pm in the Middle School library.",
+      "paragraphText": "The Council holds its own hearing November 9 at 7:30pm in the Middle School library. Adopting the pause takes a two-thirds vote of the Council, six of nine. A resident at the October 27 hearing asked the city to publicize that date widely.",
+      "links": [
+        {
+          "video": "v40O_MuSb1A",
+          "s": 916,
+          "url": "https://www.youtube.com/watch?v=v40O_MuSb1A&t=916s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-16:datacenters:6.3",
+      "slug": "2026-11-16",
+      "story": "datacenters",
+      "headline": "Council backs data center pause 8-0, flags concerns over broad wording",
+      "sentence": "Wynne explained that a one-year pause buys time to write proper rules: deciding what reviews and mitigation to require, as well as “whether or not we want to allow them, what scale we want to allow them at and in which locations.”",
+      "paragraphText": "Why a year. One resident asked the Council to consider a permanent ban. Wynne explained that a one-year pause buys time to write proper rules: deciding what reviews and mitigation to require, as well as “whether or not we want to allow them, what scale we want to allow them at and in which locations.” The city is also waiting on state guidance expected at the end of the year. Asked by Councilor Spang if 12 months is enough, Wynne said yes, noting the Council can extend it. Work on the rules starts in the new year.",
+      "links": [
+        {
+          "video": "GEULSSsKS4U",
+          "s": 2003,
+          "url": "https://www.youtube.com/watch?v=GEULSSsKS4U&t=2003s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-23:schools:1.1",
+      "slug": "2026-11-23",
+      "story": "schools",
+      "headline": "The school budget is on track so far, with $837,000 more in state special education money than planned",
+      "sentence": "Almost five months into the school budget year, which runs July to June, revenue is “running right on target,” the district's interim finance director, Joan Liporto, told the School Committee's finance subcommittee at its monthly review.",
+      "paragraphText": "Almost five months into the school budget year, which runs July to June, revenue is “running right on target,” the district's interim finance director, Joan Liporto, told the School Committee's finance subcommittee at its monthly review. On spending, “I don't see any areas yet in November where I would be concerned.”",
+      "links": [
+        {
+          "video": "9ZdbtjyMF0M",
+          "s": 1561,
+          "url": "https://www.youtube.com/watch?v=9ZdbtjyMF0M&t=1561s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-09-28:playgrounds:1.2",
+      "slug": "2026-09-28",
+      "story": "playgrounds",
+      "headline": "Who pays for school playgrounds? So far, the PTOs",
+      "sentence": "Superintendent Cushing said he will more than likely ask the Community Preservation Committee for help, since recreation is an eligible use and Beverly's students are Beverly residents.",
+      "paragraphText": "A barrier-free playground at the McKeown preschool, where the ground is now wood chips, may be among this round's preservation grant applications. Superintendent Cushing said he will more than likely ask the Community Preservation Committee for help, since recreation is an eligible use and Beverly's students are Beverly residents.",
+      "links": [
+        {
+          "video": "9CEKkFRbIEg",
+          "s": 7349,
+          "url": "https://www.youtube.com/watch?v=9CEKkFRbIEg&t=7349s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-05:deficit:9.1",
+      "slug": "2026-10-05",
+      "story": "deficit",
+      "headline": "The deficit committee makes a first pass at its list",
+      "sentence": "Selling the Farms branch library, whose land, a member said, can only be used for a library.",
+      "paragraphText": "Selling the Farms branch library, whose land, a member said, can only be used for a library.",
+      "links": [
+        {
+          "video": "VHlM49JcQts",
+          "s": 284,
+          "url": "https://www.youtube.com/watch?v=VHlM49JcQts&t=284s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-12:cabot:10.1",
+      "slug": "2026-10-12",
+      "story": "cabot",
+      "headline": "Cabot Street electric work, planned for after New Year's",
+      "sentence": "No one from the public spoke at the hearing.",
+      "paragraphText": "No one from the public spoke at the hearing. The petition goes back to the Council's Public Services committee, then to a Council vote.",
+      "links": [
+        {
+          "video": "pW5B7LiTPtM",
+          "s": 2464,
+          "url": "https://www.youtube.com/watch?v=pW5B7LiTPtM&t=2464s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-19:fees:2.5",
+      "slug": "2026-10-19",
+      "story": "fees",
+      "headline": "The schools are looking for residents to help review fees",
+      "sentence": "Athletic fees come up at the School Committee's Finance and Facilities subcommittee on October 28, with the athletic department's report, the chair said.",
+      "paragraphText": "What it reviews. This school year's fees are already set. They include $115 to $350 per sport for athletics and $346.50 for bus transportation, with a family maximum of $693, and need-based help is available for each. The committee looks at fees going forward, and the superintendent tied its work to the district's coming budget discussions. Athletic fees come up at the School Committee's Finance and Facilities subcommittee on October 28, with the athletic department's report, the chair said.",
+      "links": [
+        {
+          "video": "x_MrkYQd68M",
+          "s": 3259,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=3259s"
+        },
+        {
+          "video": "x_MrkYQd68M",
+          "s": 1537,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=1537s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-26:deficit:3.3",
+      "slug": "2026-10-26",
+      "story": "deficit",
+      "headline": "The deficit committee's ideas, sorted by how soon and how much",
+      "sentence": "The state plan would save hundreds of thousands of dollars a year.",
+      "paragraphText": "A different health plan. Joining the state's Group Insurance Commission, or a pooled plan for cities and towns that leaves the city more control. The state plan would save hundreds of thousands of dollars a year.",
+      "links": [
+        {
+          "video": "SB09OZ8Nitk",
+          "s": 934,
+          "url": "https://www.youtube.com/watch?v=SB09OZ8Nitk&t=934s"
+        },
+        {
+          "video": "SB09OZ8Nitk",
+          "s": 1022,
+          "url": "https://www.youtube.com/watch?v=SB09OZ8Nitk&t=1022s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-02:datacenters:1.2",
+      "slug": "2026-11-02",
+      "story": "datacenters",
+      "headline": "The Planning Board backs the data center pause, 7-0",
+      "sentence": "The pause would run through November 30, 2027, or end sooner if the city adopts zoning rules for data centers.",
+      "paragraphText": "The Planning Board voted 7-0 to recommend that the Council adopt the proposed pause on data center applications. The pause would run through November 30, 2027, or end sooner if the city adopts zoning rules for data centers. Planning Director Darlene Wynne said she knows of no data center project proposed in Beverly.",
+      "links": [
+        {
+          "video": "v40O_MuSb1A",
+          "s": 7243,
+          "url": "https://www.youtube.com/watch?v=v40O_MuSb1A&t=7243s"
+        },
+        {
+          "video": "v40O_MuSb1A",
+          "s": 547,
+          "url": "https://www.youtube.com/watch?v=v40O_MuSb1A&t=547s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-16:humanrights:7.3",
+      "slug": "2026-11-16",
+      "story": "humanrights",
+      "headline": "A move to restore the DEIB director's funding fails on a 4-4 tie",
+      "sentence": "Order #213 is formally a request asking the Mayor to submit an appropriation.",
+      "paragraphText": "What the vote actually does. Under city budget rules, the Council cannot add money to the budget on its own. Order #213 is formally a request asking the Mayor to submit an appropriation. Houseman said the Mayor authorized him to tell the Council he would send over the $20,000 request if the order passed as written. On Houseman's timeline, the Council would set a public hearing at its November 23 meeting, then hold the hearing and take a final vote on December 7.",
+      "links": [
+        {
+          "video": "GEULSSsKS4U",
+          "s": 7259,
+          "url": "https://www.youtube.com/watch?v=GEULSSsKS4U&t=7259s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-11-23:standley:7.3",
+      "slug": "2026-11-23",
+      "story": "standley",
+      "headline": "Waring School's plan for 38 Standley St would take down a house from about 1700",
+      "sentence": "Neither estimate has been made public.",
+      "paragraphText": "Two board members of Historic Beverly, speaking for themselves, showed an alternative that keeps the house while still creating four lots to sell. They said their builders' figures were well under $3 million. Neither estimate has been made public.",
+      "links": [
+        {
+          "video": "Jit2sKWagGI",
+          "s": 9027,
+          "url": "https://www.youtube.com/watch?v=Jit2sKWagGI&t=9027s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-09-28:playgrounds:4.2",
+      "slug": "2026-09-28",
+      "story": "playgrounds",
+      "headline": "Who pays for school playgrounds? So far, the PTOs",
+      "sentence": "The superintendent added that playground costs have risen sharply since the pandemic, and that he worries PTOs cannot keep covering them.",
+      "paragraphText": "Making them accessible would mean at least six playgrounds, at a cost described at the table as very high. The superintendent added that playground costs have risen sharply since the pandemic, and that he worries PTOs cannot keep covering them. Vice President Harnden put the point plainly: PTOs raise money for a lot of things people might expect the schools or the city to pay for.",
+      "links": [
+        {
+          "video": "9CEKkFRbIEg",
+          "s": 7749,
+          "url": "https://www.youtube.com/watch?v=9CEKkFRbIEg&t=7749s"
+        },
+        {
+          "video": "9CEKkFRbIEg",
+          "s": 7524,
+          "url": "https://www.youtube.com/watch?v=9CEKkFRbIEg&t=7524s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-05:deficit:5.2",
+      "slug": "2026-10-05",
+      "story": "deficit",
+      "headline": "The deficit committee makes a first pass at its list",
+      "sentence": "It grew out of the trash fee, which members said nearly quadrupled after years without an increase.",
+      "paragraphText": "Reviewing every city fee every year or two, so fees keep pace with costs in small steps instead of falling behind. It grew out of the trash fee, which members said nearly quadrupled after years without an increase.",
+      "links": [
+        {
+          "video": "VHlM49JcQts",
+          "s": 5329,
+          "url": "https://www.youtube.com/watch?v=VHlM49JcQts&t=5329s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-12:cabot:5.2",
+      "slug": "2026-10-12",
+      "story": "cabot",
+      "headline": "Cabot Street electric work, planned for after New Year's",
+      "sentence": "Four trenches will cross the street.",
+      "paragraphText": "Crossing Cabot. Four trenches will cross the street. Three will be dug at the same time by separate crews, with detours; the fourth, near Ellis Square, will be done separately, with detours from as far as Dane Street.",
+      "links": [
+        {
+          "video": "pW5B7LiTPtM",
+          "s": 2164,
+          "url": "https://www.youtube.com/watch?v=pW5B7LiTPtM&t=2164s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    },
+    {
+      "id": "2026-10-19:finance:1.2",
+      "slug": "2026-10-19",
+      "story": "finance",
+      "headline": "The schools hire an interim finance director",
+      "sentence": "The interim director worked in Beverly's schools for about 20 years, rising to finance director, then spent about 16 years in Amesbury's schools before retiring, Superintendent Peter Cushing said.",
+      "paragraphText": "The schools' director of finance job is open, and the School Committee voted 8-0 to fill it in the meantime. The interim director worked in Beverly's schools for about 20 years, rising to finance director, then spent about 16 years in Amesbury's schools before retiring, Superintendent Peter Cushing said. She works two and a half days a week under a contract that took effect October 15.",
+      "links": [
+        {
+          "video": "x_MrkYQd68M",
+          "s": 4272,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=4272s"
+        },
+        {
+          "video": "x_MrkYQd68M",
+          "s": 4113,
+          "url": "https://www.youtube.com/watch?v=x_MrkYQd68M&t=4113s"
+        }
+      ],
+      "window": {
+        "before": 30,
+        "after": 150
+      }
+    }
+  ]
+}

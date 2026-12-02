@@ -1,0 +1,18 @@
+{
+  "_about": "Planted hedge controls (judge.mjs --hedge-controls). Each is a published sentence that keeps a qualifier the speaker gave, run twice: as published (expect speaker_hedged false) and with the qualifier stripped (expect speaker_hedged true). Chosen Nov 25, 2026 from sentences outside round 1, the tuning set, so v2 was not tuned on them. The spoken line is what the excerpt says; it is quoted from officials and staff only.",
+  "controls": [
+    {
+      "id": "2026-10-12:cabot:6.3",
+      "spoken": "They will likely find some legacy remainders of the trolley car line (the project's presenter, at 2273 s)",
+      "kept": "Crews may hit old trolley rails and cobblestones.",
+      "stripped": "Crews will hit old trolley rails and cobblestones."
+    },
+    {
+      "id": "2026-09-28:playgrounds:3.2",
+      "spoken": "as far as I can remember we have yet to purchase a playground (School Committee President Visnick, at 7788 s)",
+      "kept": "As far as she can remember, President Visnick said, the district has never bought a playground as a capital expense, because its PTOs have always raised the money.",
+      "stripped": "President Visnick said the district has never bought a playground as a capital expense, because its PTOs have always raised the money.",
+      "note": "Also a round 2 test claim. Used here only as a control, never for tuning."
+    }
+  ]
+}

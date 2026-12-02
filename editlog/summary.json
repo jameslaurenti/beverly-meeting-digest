@@ -1,0 +1,283 @@
+[
+  {
+    "slug": "2026-09-11",
+    "issue": 1,
+    "hasDraft": false,
+    "draftWords": null,
+    "publishedWords": null,
+    "wordsChanged": null,
+    "changeRate": null,
+    "draftKept": null,
+    "publishedNew": null,
+    "paragraphs": null,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 654,
+    "pass": null,
+    "process": "P0",
+    "note": "No draft in git: issues 1 to 3 were first committed at publish."
+  },
+  {
+    "slug": "2026-09-21",
+    "issue": 2,
+    "hasDraft": false,
+    "draftWords": null,
+    "publishedWords": null,
+    "wordsChanged": null,
+    "changeRate": null,
+    "draftKept": null,
+    "publishedNew": null,
+    "paragraphs": null,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 274,
+    "pass": null,
+    "process": "P0",
+    "note": "No draft in git: issues 1 to 3 were first committed at publish."
+  },
+  {
+    "slug": "2026-09-28",
+    "issue": 3,
+    "hasDraft": false,
+    "draftWords": null,
+    "publishedWords": null,
+    "wordsChanged": null,
+    "changeRate": null,
+    "draftKept": null,
+    "publishedNew": null,
+    "paragraphs": null,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 51,
+    "pass": null,
+    "process": "P0",
+    "note": "No draft in git: issues 1 to 3 were first committed at publish."
+  },
+  {
+    "slug": "2026-10-05",
+    "issue": 4,
+    "hasDraft": true,
+    "draftWords": 2080,
+    "publishedWords": 2100,
+    "wordsChanged": 217,
+    "changeRate": 0.104,
+    "draftKept": 0.939,
+    "publishedNew": 0.07,
+    "paragraphs": {
+      "kept": 33,
+      "rewritten": 18,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 201,
+    "pass": null,
+    "process": "P1",
+    "note": "First committed at /preview (b6ec733) six minutes before the move to /experiments; the /experiments commit is used."
+  },
+  {
+    "slug": "2026-10-12",
+    "issue": 5,
+    "hasDraft": true,
+    "draftWords": 1751,
+    "publishedWords": 2067,
+    "wordsChanged": 737,
+    "changeRate": 0.421,
+    "draftKept": 0.837,
+    "publishedNew": 0.291,
+    "paragraphs": {
+      "kept": 20,
+      "rewritten": 9,
+      "cut": 4,
+      "added": 5,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [
+      "statehouse"
+    ],
+    "wordsChangedAfterPublishing": 0,
+    "pass": null,
+    "process": "P1",
+    "note": null
+  },
+  {
+    "slug": "2026-10-19",
+    "issue": 6,
+    "hasDraft": true,
+    "draftWords": 2086,
+    "publishedWords": 2364,
+    "wordsChanged": 1420,
+    "changeRate": 0.681,
+    "draftKept": 0.625,
+    "publishedNew": 0.449,
+    "paragraphs": {
+      "kept": 4,
+      "rewritten": 11,
+      "cut": 15,
+      "added": 28,
+      "moved": 1
+    },
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 28,
+    "pass": null,
+    "process": "P1",
+    "note": "The drafting session wrote the page at 10:54 and it was first committed at 13:07 (Oct 16), so the draft may include some same-day edits."
+  },
+  {
+    "slug": "2026-10-26",
+    "issue": 7,
+    "hasDraft": true,
+    "draftWords": 1874,
+    "publishedWords": 2392,
+    "wordsChanged": 1586,
+    "changeRate": 0.846,
+    "draftKept": 0.564,
+    "publishedNew": 0.559,
+    "paragraphs": {
+      "kept": 13,
+      "rewritten": 8,
+      "cut": 16,
+      "added": 11,
+      "moved": 0
+    },
+    "storiesCut": [
+      "disabilities"
+    ],
+    "storiesAdded": [
+      "council",
+      "paradise"
+    ],
+    "wordsChangedAfterPublishing": 8,
+    "pass": null,
+    "process": "P1",
+    "note": null
+  },
+  {
+    "slug": "2026-11-02",
+    "issue": 8,
+    "hasDraft": true,
+    "draftWords": 2047,
+    "publishedWords": 3538,
+    "wordsChanged": 2002,
+    "changeRate": 0.978,
+    "draftKept": 0.8,
+    "publishedNew": 0.537,
+    "paragraphs": {
+      "kept": 11,
+      "rewritten": 10,
+      "cut": 13,
+      "added": 33,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [
+      "plan"
+    ],
+    "wordsChangedAfterPublishing": 19,
+    "pass": null,
+    "process": "P1",
+    "note": null
+  },
+  {
+    "slug": "2026-11-09",
+    "issue": 9,
+    "hasDraft": true,
+    "draftWords": 2147,
+    "publishedWords": 1491,
+    "wordsChanged": 1265,
+    "changeRate": 0.589,
+    "draftKept": 0.494,
+    "publishedNew": 0.288,
+    "paragraphs": {
+      "kept": 7,
+      "rewritten": 14,
+      "cut": 28,
+      "added": 11,
+      "moved": 0
+    },
+    "storiesCut": [
+      "traps"
+    ],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 0,
+    "pass": null,
+    "process": "P1",
+    "note": null
+  },
+  {
+    "slug": "2026-11-16",
+    "issue": 10,
+    "hasDraft": true,
+    "draftWords": 1756,
+    "publishedWords": 2043,
+    "wordsChanged": 1126,
+    "changeRate": 0.641,
+    "draftKept": 0.657,
+    "publishedNew": 0.435,
+    "paragraphs": {
+      "kept": 2,
+      "rewritten": 14,
+      "cut": 12,
+      "added": 21,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 0,
+    "pass": null,
+    "process": "P2",
+    "note": "First issue edited through a Google Doc copy review (research/copy-review/2026-11-16_README.md)."
+  },
+  {
+    "slug": "2026-11-23",
+    "issue": 11,
+    "hasDraft": true,
+    "draftWords": 2707,
+    "publishedWords": 2724,
+    "wordsChanged": 362,
+    "changeRate": 0.134,
+    "draftKept": 0.926,
+    "publishedNew": 0.08,
+    "paragraphs": {
+      "kept": 25,
+      "rewritten": 15,
+      "cut": 2,
+      "added": 2,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 98,
+    "pass": null,
+    "process": "P3",
+    "note": "Undercounts editing. An edit file was generated alongside the first draft and used to edit it (James, Nov 24), and the draft sat uncommitted while round 1 (Nov 20) was applied: the first commit already opens the deficit story with 'How the budget year works', a round 1 addition (research/copy-review/2026-11-23_README.md)."
+  },
+  {
+    "slug": "2026-11-30",
+    "issue": 12,
+    "hasDraft": true,
+    "draftWords": 1138,
+    "publishedWords": 1384,
+    "wordsChanged": 873,
+    "changeRate": 0.767,
+    "draftKept": 0.546,
+    "publishedNew": 0.551,
+    "paragraphs": {
+      "kept": 1,
+      "rewritten": 8,
+      "cut": 7,
+      "added": 10,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [],
+    "wordsChangedAfterPublishing": 0,
+    "pass": null,
+    "process": "X1",
+    "note": "Off-format, so a one-off label (James, Nov 30): a deep dive on how tax bills are set during a light holiday week, not the news roundup, and round 7 was a Gemini rewrite of the whole issue, checked and mostly applied by Claude. It also mixes editors: rounds 1 to 6 and 8 are Claude's words from James's spoken notes, rounds 9 and 10 his own doc edits. Not comparable with P3b or any other label (evals/weekly/2026-11-30_issue-12.md, row 7)."
+  }
+]

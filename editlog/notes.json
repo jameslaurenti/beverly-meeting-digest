@@ -1,0 +1,15 @@
+{
+  "_about": "Per issue: the process label (defined in PROCESS.md) and any caveat about the draft, shown in summary.md. Say what is known and how; leave the note out when nothing is known.",
+  "2026-09-11": { "process": "P0", "note": "No draft in git: issues 1 to 3 were first committed at publish." },
+  "2026-09-21": { "process": "P0", "note": "No draft in git: issues 1 to 3 were first committed at publish." },
+  "2026-09-28": { "process": "P0", "note": "No draft in git: issues 1 to 3 were first committed at publish." },
+  "2026-10-05": { "process": "P1", "note": "First committed at /preview (b6ec733) six minutes before the move to /experiments; the /experiments commit is used." },
+  "2026-10-12": { "process": "P1" },
+  "2026-10-19": { "process": "P1", "note": "The drafting session wrote the page at 10:54 and it was first committed at 13:07 (Oct 16), so the draft may include some same-day edits." },
+  "2026-10-26": { "process": "P1" },
+  "2026-11-02": { "process": "P1" },
+  "2026-11-09": { "process": "P1" },
+  "2026-11-16": { "process": "P2", "note": "First issue edited through a Google Doc copy review (research/copy-review/2026-11-16_README.md)." },
+  "2026-11-23": { "process": "P3", "note": "Undercounts editing. An edit file was generated alongside the first draft and used to edit it (James, Nov 24), and the draft sat uncommitted while round 1 (Nov 20) was applied: the first commit already opens the deficit story with 'How the budget year works', a round 1 addition (research/copy-review/2026-11-23_README.md)." },
+  "2026-11-30": { "process": "X1", "note": "Off-format, so a one-off label (James, Nov 30): a deep dive on how tax bills are set during a light holiday week, not the news roundup, and round 7 was a Gemini rewrite of the whole issue, checked and mostly applied by Claude. It also mixes editors: rounds 1 to 6 and 8 are Claude's words from James's spoken notes, rounds 9 and 10 his own doc edits. Not comparable with P3b or any other label (evals/weekly/2026-11-30_issue-12.md, row 7)." }
+}

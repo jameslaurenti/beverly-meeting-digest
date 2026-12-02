@@ -1,0 +1,204 @@
+{
+  "commit": "ce86b980a9ce251ab0c3e2dc8883c87c997cca3c",
+  "date": "2026-11-30T08:57:19-05:00",
+  "path": "app/beverly/digest/2026-11-30/page.tsx",
+  "number": 12,
+  "lede": "On Monday, December 7, the City Council makes the biggest remaining decision on your next two property tax bills (due February 1 and May 1): how to divide the city's property taxes between homes and businesses. Last year, that vote shifted about $11.75 million off homes and onto business property. Since it's a quiet holiday week, we're taking a closer look at how your tax bill is calculated, and what next week's vote can and can't change. Also inside: the data center pause is final. Next week, the digest is back to its usual news roundup.",
+  "videos": {
+    "COUNCIL1123": "8UNrJ6qQFcY",
+    "COUNCIL1201_2025": "2rfObRriL0c"
+  },
+  "stories": [
+    {
+      "id": "taxbill",
+      "eyebrow": "01 · Property taxes",
+      "headline": "Your tax bill gets decided next week",
+      "dek": "On Monday, December 7, the City Council votes on how property taxes are divided between homes and businesses, deciding the rates on bills due February 1 and May 1. Last year that split shifted about $11.75 million off homes and onto business property, the most state law allows Beverly.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A property tax bill is built in four steps. The first two are mostly settled. The third happens next Monday, December 7, when the City Council holds its yearly hearing and vote on how taxes are divided between homes and businesses. Here's how the four steps fit together, how the split works, and what the vote could mean for your bill.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "How the split works. State law lets the city tax business property (commercial and industrial land and buildings, plus taxable equipment like utility poles and wires) at a higher rate than homes, up to a limit. The split changes who pays, not the total (state guide). Last year the Mayor recommended going to the limit, and the Council has done so every year since 2021, Chief Assessor Francis Golden said.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 2157
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Business property makes up about 12 percent of the city's total property value (state data). Taxing it at $20.98 instead of $11.99 pushed its share of the total tax pie from 12 percent to 20 percent. That lowered the rate for homes by $1.18 per $1,000 of value, or about $960 on last year's average single-family home ($817,185). The $960 is the digest's arithmetic.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What next week's vote means for your bill",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Which bills change. The bills due February 1 and May 1 (Collector of Taxes) carry the new rates, with half of the year's change on each, the chief assessor said last year. Your August and November bills were estimates based on last year's tax.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 3511
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "If the Council keeps the split. The rate for homes would stay nearly flat, about $10.80 per $1,000 of value, compared with $10.81 last year (state data). Because single-family values rose 4.3 percent on average, the average single-family bill (on an $852,165 home) would still go up about $370, to about $9,200 for the year. These are the digest's estimates from the state's figures.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "If the Council moves toward one rate. Taxes shift back onto homes, starting with the February bill. One rate for everyone would cost about $116 more per $100,000 of home value than keeping the split: about $990 a year on the average single-family home ($852,165), to about $10,190. These figures are the digest's arithmetic.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 2264
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Estimate your own bill. Look up your value on the assessors' site. It still shows last year's value; this year's single-family values are up 4.3 percent on average. Divide by 1,000 and multiply by about $10.80 (split kept) or $11.96 (one rate), then add up to 1 percent for the Community Preservation surcharge. These rates are the digest's estimates; the assessors release the real ones on December 7.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Why a lower rate still meant a higher bill. Even though the residential tax rate dropped in each of the last two years, the average single-family bill still went up because home values rose faster than the rate fell.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Because the tax rate is the total divided by the value of all property, the rate comes down whenever property values rise faster than the total. State law caps the total's growth at 2.5 percent a year, plus taxes on new construction and other new property (state law). So your bill is driven by three things: the city's total, the share of it carried by homes, and how your home's value changed compared with others. Because home values are rising faster than business values, homes carry a growing share: they paid 78.1 percent of the total in FY2023 and 79.75 percent in FY2026 (state data). This year's values, already filed with the state, raise homes' share of the city's property value again, to 88.5 percent (state data). “It's the residential driving the bus,” Golden said. Our explainer, What sets your property taxes, walks through why.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 3083
+            }
+          ],
+          "documents": 3
+        },
+        {
+          "kind": "p",
+          "text": "State law offers three more choices (state guide). A residential exemption lowers the taxable value of owner-occupied homes, which shifts more of the total onto rentals and higher-value homes. A small business exemption lowers the taxable value of commercial properties worth under $1 million whose occupants have 10 or fewer employees, which shifts taxes onto other business property. An open space discount shifts taxes from open land onto homes. Beverly has never granted any of them. The first two can come up only if the Mayor recommends them, and last year the Mayor did not, Golden said.",
+          "moments": [
+            {
+              "src": "COUNCIL1201_2025",
+              "s": 1979
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "If you think your value is wrong. If your property is valued above what it would sell for, out of line with similar properties, or in the wrong class, you can ask the assessors for an abatement, a reduction (state law). The deadline is the due date of the first bill at the new rate, normally February 1. Last year it was February 2, according to the city's form (p. 1).",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "How to take part. The hearing is Monday, December 7, at 7:15pm in the Beverly Middle School library, 502 Cabot St, and anyone can speak. The assessors present the new figures that night.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "eyebrow": "02 · City Council",
+      "headline": "The data center pause is final, and the Mayor's update on the FEMA appeal",
+      "dek": "The City Council gave the data center pause final approval (8-0) and signed off on $107,614 for the city's share of the Lynch Park seawall design (8-0). Mayor Cahill also noted that roughly $1.2 million in COVID-era costs remains in dispute with FEMA, with a ruling that could come at any time. Councilors set November 30 as Katharine Foster's start date as their new budget analyst, if the date works for her.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The data center pause. The Council gave the pause final approval, 8-0, without debate. It blocks new data center applications (p. 138) until the city adopts zoning rules for them, or through November 30, 2027, whichever comes first (p. 139).",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 7936
+            }
+          ],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "The FEMA appeal. Roughly $1.2 million in COVID-era reimbursements remains in dispute with FEMA following an August appeal hearing, Mayor Cahill said. A ruling “may come tomorrow, it may come a month from now, two months from now.”",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 3928
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What happens if Beverly loses. The disputed amount doesn't have to be covered in this year's tax rate, the Mayor said. The state Department of Revenue initially wanted the city to account for it now, but agreed to wait after Cahill committed in writing to ask the Council to cover any shortfall from the city's stabilization fund, a reserve fund. “It doesn't commit you to voting for it,” Cahill told councilors.",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 3874
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Lynch Park. Councilors approved $107,614 from the Community Preservation fund, 8-0, to cover Beverly's share of remaining design and environmental permits for the Lynch Park seawall. A $430,456 state grant pays the rest (p. 33).",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 9239
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The budget analyst. In a special meeting beforehand, councilors voted 6-0 to set November 30 as Katharine Foster's first day as their budget analyst (if the date works for her) and December 31 as Gerry Perry's last. Councilors agreed Perry would see the Financial Forecast Committee through its final meeting on December 10, and the Council President said they would ask him to stay available as an as-needed contractor after December 31.",
+          "moments": [
+            {
+              "src": "COUNCIL1123",
+              "s": 1101
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 21",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Forecast Committee notice, Nov 30 (p. 1) Parking and Traffic agenda, Dec 1 (p. 1) Parks and Recreation agenda, Dec 3 (p. 1) Legal Affairs agenda, Dec 7 (p. 1) School policy subcommittee agenda, Dec 7 (p. 1) Planning Board notice, 37 Enon St Planning Board notice, 38 Standley St Agendas",
+          "moments": [],
+          "documents": 8
+        }
+      ]
+    }
+  ]
+}

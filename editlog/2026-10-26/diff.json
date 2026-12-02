@@ -1,0 +1,927 @@
+{
+  "slug": "2026-10-26",
+  "draftToPublished": {
+    "ledeChanged": true,
+    "wordsBefore": 1874,
+    "wordsAfter": 2392,
+    "wordsChanged": 1586,
+    "changeRate": 0.846,
+    "draftKept": 0.564,
+    "publishedNew": 0.559,
+    "storiesCut": [
+      "disabilities"
+    ],
+    "storiesAdded": [
+      "council",
+      "paradise"
+    ],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 13,
+      "rewritten": 8,
+      "cut": 16,
+      "added": 11,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "coastguard",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 470,
+        "wordsAfter": 544,
+        "wordsChanged": 353,
+        "changeRate": 0.751,
+        "draftKept": 0.594,
+        "publishedNew": 0.487,
+        "counts": {
+          "kept": 1,
+          "rewritten": 3,
+          "cut": 2,
+          "added": 3,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.734,
+            "moved": false,
+            "wordsChanged": 25
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.459,
+            "moved": false,
+            "wordsChanged": 33
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.518,
+            "moved": false,
+            "wordsChanged": 40
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 69
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 60
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 41
+          },
+          {
+            "op": "added",
+            "after": 5,
+            "words": 75
+          },
+          {
+            "op": "added",
+            "after": 6,
+            "words": 119
+          }
+        ]
+      },
+      {
+        "id": "deficit",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 570,
+        "wordsAfter": 636,
+        "wordsChanged": 449,
+        "changeRate": 0.788,
+        "draftKept": 0.502,
+        "publishedNew": 0.55,
+        "counts": {
+          "kept": 3,
+          "rewritten": 2,
+          "cut": 8,
+          "added": 6,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 3,
+            "similarity": 0.426,
+            "moved": false,
+            "wordsChanged": 35
+          },
+          {
+            "op": "kept",
+            "before": 7,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 8,
+            "after": 7,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 10,
+            "after": 8,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 12,
+            "after": 10,
+            "similarity": 0.796,
+            "moved": false,
+            "wordsChanged": 10
+          },
+          {
+            "op": "cut",
+            "before": 0,
+            "words": 33
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 60
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 24
+          },
+          {
+            "op": "cut",
+            "before": 4,
+            "words": 50
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 36
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 48
+          },
+          {
+            "op": "cut",
+            "before": 9,
+            "words": 38
+          },
+          {
+            "op": "cut",
+            "before": 11,
+            "words": 23
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 79
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 91
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 36
+          },
+          {
+            "op": "added",
+            "after": 4,
+            "words": 44
+          },
+          {
+            "op": "added",
+            "after": 5,
+            "words": 63
+          },
+          {
+            "op": "added",
+            "after": 9,
+            "words": 50
+          }
+        ]
+      },
+      {
+        "id": "flock",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 301,
+        "wordsAfter": 390,
+        "wordsChanged": 262,
+        "changeRate": 0.87,
+        "draftKept": 0.588,
+        "publishedNew": 0.546,
+        "counts": {
+          "kept": 0,
+          "rewritten": 3,
+          "cut": 6,
+          "added": 2,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.613,
+            "moved": false,
+            "wordsChanged": 31
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 1,
+            "similarity": 0.75,
+            "moved": false,
+            "wordsChanged": 6
+          },
+          {
+            "op": "rewritten",
+            "before": 8,
+            "after": 4,
+            "similarity": 0.407,
+            "moved": false,
+            "wordsChanged": 51
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 3
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 19
+          },
+          {
+            "op": "cut",
+            "before": 4,
+            "words": 14
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 21
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 10
+          },
+          {
+            "op": "cut",
+            "before": 7,
+            "words": 26
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 81
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 66
+          }
+        ]
+      },
+      {
+        "id": "disabilities",
+        "op": "cut",
+        "headline": "Commission on Disabilities members can't ask businesses for money",
+        "words": 230
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 169,
+        "wordsAfter": 169,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 7,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "corrections",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 54,
+        "wordsAfter": 54,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 2,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "added",
+        "headline": "Millbrook Road becomes a public street, and the Council next meets November 9",
+        "words": 198
+      },
+      {
+        "id": "paradise",
+        "op": "added",
+        "headline": "Camp Paradise: what the city plans for its 12 acres on Cole Street",
+        "words": 311
+      }
+    ]
+  },
+  "publishedToFinal": {
+    "ledeChanged": false,
+    "wordsBefore": 2392,
+    "wordsAfter": 2387,
+    "wordsChanged": 8,
+    "changeRate": 0.003,
+    "draftKept": 0.997,
+    "publishedNew": 0.001,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 38,
+      "rewritten": 0,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "coastguard",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 544,
+        "wordsAfter": 544,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 7,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "deficit",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 636,
+        "wordsAfter": 636,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 11,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 7,
+            "after": 7,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 8,
+            "after": 8,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 9,
+            "after": 9,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 10,
+            "after": 10,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "flock",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 390,
+        "wordsAfter": 390,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 5,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 198,
+        "wordsAfter": 198,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "paradise",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 311,
+        "wordsAfter": 306,
+        "wordsChanged": 8,
+        "changeRate": 0.026,
+        "draftKept": 0.974,
+        "publishedNew": 0.01,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 169,
+        "wordsAfter": 169,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 7,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "corrections",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 54,
+        "wordsAfter": 54,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 2,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  }
+}

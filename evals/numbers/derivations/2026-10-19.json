@@ -1,0 +1,10 @@
+{
+  "deficit": [
+    {
+      "number": "$700,000",
+      "formula": null,
+      "method": "James's estimate (Nov 24, 2026): the difference between the projected FY2027 pension payment rising 4.5% and the payment held flat. The base payment he started from isn't recorded.",
+      "why": "Backfilled from James's description; record the base figure to make the math checkable."
+    }
+  ]
+}

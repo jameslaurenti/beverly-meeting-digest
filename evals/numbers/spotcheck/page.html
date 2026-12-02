@@ -1,0 +1,413 @@
+<title>Number Spot-Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* One card per screen, thumb-first: the sentence up top, the video button in the middle, answers in reach. */
+:root {
+  --bg: #eef1ef;
+  --surface: #ffffff;
+  --fg: #18222c;
+  --muted: #5b6873;
+  --rule: #d3dad6;
+  --primary: #1d5c6e;
+  --on-primary: #ffffff;
+  --mark: #f6d65c;
+  --on-mark: #18222c;
+  --ok: #2f7d4f;
+  --bad: #b3412e;
+  --warn: #9a6a12;
+  --sel-ok: #e3f2e8;
+  --sel-bad: #f8e4df;
+  --sel-warn: #f6ecd7;
+  --sel-muted: #e6eaec;
+  --font-read: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11171c; --surface: #1a2229; --fg: #e5eaee; --muted: #9aa7b1; --rule: #2d3943;
+    --primary: #5fb0c6; --on-primary: #0d1418; --mark: #7a6318; --on-mark: #fff6d6;
+    --ok: #6cc18f; --bad: #ef8a76; --warn: #e0b45c;
+    --sel-ok: #1d3427; --sel-bad: #3a221d; --sel-warn: #382c15; --sel-muted: #26313a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11171c; --surface: #1a2229; --fg: #e5eaee; --muted: #9aa7b1; --rule: #2d3943;
+  --primary: #5fb0c6; --on-primary: #0d1418; --mark: #7a6318; --on-mark: #fff6d6;
+  --ok: #6cc18f; --bad: #ef8a76; --warn: #e0b45c;
+  --sel-ok: #1d3427; --sel-bad: #3a221d; --sel-warn: #382c15; --sel-muted: #26313a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.wrap > *, header > * { min-width: 0; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-ui); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 12px 40px;
+}
+.wrap { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+header { display: flex; flex-direction: column; gap: 8px; }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 1.05rem; font-weight: 600; margin: 0; letter-spacing: 0.01em; }
+.count { font-family: var(--font-data); font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--primary); transition: width .25s; }
+.strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.strip button {
+  flex: 0 0 auto; width: 34px; height: 34px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface);
+  color: var(--muted); font-family: var(--font-data); font-size: 0.75rem; cursor: pointer;
+}
+.strip button.done { background: var(--sel-muted); color: var(--fg); }
+.strip button.here { border: 2px solid var(--primary); color: var(--fg); }
+.note-bar { font-size: 0.9rem; color: var(--muted); }
+.status { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 16px; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.headline { font-weight: 600; font-size: 0.95rem; margin: 2px 0 0; text-wrap: balance; }
+.sentence { font-family: var(--font-read); font-size: 1.2rem; line-height: 1.55; margin: 0; }
+mark { background: var(--mark); color: var(--on-mark); padding: 0 3px; border-radius: 3px; font-weight: 600; }
+.tx summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.tx .hint { margin: 0 0 10px; }
+.txbody { position: relative; max-height: 55vh; overflow-y: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg); }
+.txbody ol { list-style: none; margin: 0; padding: 0; }
+.txbody li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; padding: 10px 12px; border-top: 1px solid var(--rule); }
+.txbody ol li:first-child { border-top: 0; }
+.txbody li.at { background: var(--sel-muted); }
+.txbody .grp { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); padding: 10px 12px 4px; border-top: 1px solid var(--rule); }
+.txbody .grp:first-child { border-top: 0; }
+.ts { font-family: var(--font-data); font-weight: 500; color: var(--primary); text-decoration: none; white-space: nowrap; padding-top: 2px; font-variant-numeric: tabular-nums; }
+a.ts { text-decoration: underline; text-underline-offset: 3px; }
+.tt { font-family: var(--font-read); font-size: 0.98rem; line-height: 1.5; overflow-wrap: anywhere; }
+.tt .tag { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-right: 6px; }
+mark.n { background: transparent; color: inherit; font-weight: 600; padding: 0; border-radius: 0; border-bottom: 3px solid var(--mark); }
+.listen { display: flex; flex-direction: column; gap: 8px; }
+.video {
+  display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 52px; border-radius: 10px;
+  background: var(--primary); color: var(--on-primary); text-decoration: none; font-weight: 600; font-size: 1rem;
+}
+.video .t { font-family: var(--font-data); font-weight: 500; }
+.hint { font-size: 0.85rem; color: var(--muted); margin: 0; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+.choice {
+  width: 100%; min-height: 52px; text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--rule);
+  background: var(--surface); color: var(--fg); font: inherit; font-size: 1rem; cursor: pointer; display: flex; align-items: center; gap: 10px;
+}
+.choice .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid currentColor; flex: 0 0 auto; }
+.choice[data-tone="ok"] .dot { color: var(--ok); }
+.choice[data-tone="bad"] .dot { color: var(--bad); }
+.choice[data-tone="warn"] .dot { color: var(--warn); }
+.choice[data-tone="muted"] .dot { color: var(--muted); }
+.choice[aria-pressed="true"] { border-width: 2px; font-weight: 600; }
+.choice[aria-pressed="true"] .dot { background: currentColor; }
+.choice[aria-pressed="true"][data-tone="ok"] { background: var(--sel-ok); border-color: var(--ok); }
+.choice[aria-pressed="true"][data-tone="bad"] { background: var(--sel-bad); border-color: var(--bad); }
+.choice[aria-pressed="true"][data-tone="warn"] { background: var(--sel-warn); border-color: var(--warn); }
+.choice[aria-pressed="true"][data-tone="muted"] { background: var(--sel-muted); border-color: var(--muted); }
+.row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.row3 .choice { justify-content: center; text-align: center; padding: 10px 6px; }
+label.lab { font-weight: 600; display: block; margin-bottom: 6px; }
+textarea {
+  width: 100%; min-height: 72px; border-radius: 10px; border: 1px solid var(--rule); background: var(--bg); color: var(--fg);
+  font: inherit; font-size: 1rem; padding: 10px 12px; resize: vertical;
+}
+.saved { font-size: 0.82rem; color: var(--muted); min-height: 1.2em; margin: 0; }
+nav { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+nav button { min-height: 52px; border-radius: 10px; font: inherit; font-weight: 600; font-size: 1rem; cursor: pointer; }
+.prev { background: var(--surface); color: var(--fg); border: 1px solid var(--rule); }
+.next { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
+.next.go { background: var(--primary); color: var(--on-primary); }
+button:disabled { opacity: 0.45; cursor: default; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.done-box { background: var(--sel-ok); border: 1px solid var(--ok); border-radius: 10px; padding: 14px 16px; }
+@media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="top">
+      <h1>Number spot-check, round 1</h1>
+      <span class="count" id="count">loading</span>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+    <div class="strip" id="strip" aria-label="Jump to a card"></div>
+    <p class="note-bar">For each number: open the video, listen for it, and say what you hear. The page doesn't show what the check decided.</p>
+  </header>
+
+  <div id="done" class="done-box" hidden>All answered. Tell Claude you're done and it will score the round. You can still change any answer.</div>
+
+  <div id="status" class="status">Loading the cards. This needs you signed in to claude.ai.</div>
+
+  <article id="card" class="card" hidden>
+    <div>
+      <div class="eyebrow" id="where"></div>
+      <p class="headline" id="headline"></p>
+    </div>
+    <p class="sentence" id="sentence"></p>
+    <div class="listen" id="listen"></div>
+    <details id="tx" class="tx">
+      <summary id="txSum">Transcript near the link</summary>
+      <p class="hint">Find the number here, then tap its time and listen to confirm before you answer. These are raw captions: names and numbers can be misheard.</p>
+      <div id="txBody" class="txbody"></div>
+    </details>
+    <fieldset id="q1">
+      <legend>Is this number said in the recording, near the link?</legend>
+    </fieldset>
+    <fieldset id="q2" hidden>
+      <legend>Is the published number right, as far as you know?</legend>
+      <div class="row3" id="q2opts"></div>
+    </fieldset>
+    <div>
+      <label class="lab" for="note">Note (optional)</label>
+      <textarea id="note" placeholder="What you heard, or where else the number comes from"></textarea>
+    </div>
+    <p class="saved" id="saved" aria-live="polite"></p>
+  </article>
+
+  <nav id="nav" hidden>
+    <button class="prev" id="prev" type="button">Back</button>
+    <button class="next" id="next" type="button">Next</button>
+  </nav>
+</div>
+
+<script>
+const SAID = [
+  { v: "matches", label: "Said, and it matches", tone: "ok" },
+  { v: "different", label: "Said, but a different number", tone: "bad" },
+  { v: "on screen", label: "Shown on screen, not said", tone: "warn" },
+  { v: "not here", label: "Not said here", tone: "warn" },
+  { v: "cant tell", label: "Can't tell (captions, audio)", tone: "muted" },
+];
+const RIGHT = [
+  { v: "yes", label: "Yes", tone: "ok" },
+  { v: "no", label: "No, wrong", tone: "bad" },
+  { v: "unsure", label: "Not sure", tone: "muted" },
+];
+const $ = (id) => document.getElementById(id);
+let db = null, cards = [], answers = {}, idx = 0, placed = false, cardsLoaded = false, answersLoaded = false;
+const writes = {};
+
+const clock = (s) => {
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = String(s % 60).padStart(2, "0");
+  return h ? `${h}:${String(m).padStart(2, "0")}:${sec}` : `${m}:${sec}`;
+};
+const issueDate = (slug) => {
+  const d = new Date(slug + "T12:00:00");
+  return isNaN(d) ? slug : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+};
+const complete = (a) => a && a.said && (a.said === "matches" || a.right);
+
+function el(tag, attrs = {}, text) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function choiceButton(opt, pressed, onPick) {
+  const b = el("button", { type: "button", class: "choice", "data-tone": opt.tone, "aria-pressed": String(pressed) });
+  b.append(el("span", { class: "dot", "aria-hidden": "true" }), el("span", {}, opt.label));
+  b.addEventListener("click", onPick);
+  return b;
+}
+
+function render() {
+  if (!cardsLoaded) return;
+  if (!cards.length) { showStatus("No cards yet. Claude adds them after publishing; check back in a minute."); return; }
+  if (!placed && answersLoaded) {
+    const first = cards.findIndex((c) => !complete(answers[c.id]));
+    idx = first < 0 ? 0 : first;
+    placed = true;
+  }
+  idx = Math.max(0, Math.min(idx, cards.length - 1));
+  $("status").hidden = true;
+  $("card").hidden = false;
+  $("nav").hidden = false;
+
+  const n = cards.filter((c) => complete(answers[c.id])).length;
+  $("count").textContent = `${n} of ${cards.length} answered`;
+  $("fill").style.width = `${(100 * n) / cards.length}%`;
+  $("done").hidden = n < cards.length;
+
+  const strip = $("strip");
+  strip.replaceChildren(...cards.map((c, i) => {
+    const b = el("button", { type: "button", "aria-label": `Card ${i + 1}${complete(answers[c.id]) ? ", answered" : ""}` }, String(i + 1));
+    if (complete(answers[c.id])) b.classList.add("done");
+    if (i === idx) { b.classList.add("here"); b.setAttribute("aria-current", "true"); }
+    b.addEventListener("click", () => { go(i); });
+    return b;
+  }));
+  const here = strip.children[idx];
+  if (here && here.scrollIntoView) here.scrollIntoView({ block: "nearest", inline: "nearest" });
+
+  const c = cards[idx], a = answers[c.id] || {};
+  $("where").textContent = `Card ${idx + 1} · issue of ${issueDate(c.slug)}`;
+  $("headline").textContent = c.headline || "";
+
+  const s = $("sentence"), text = String(c.sentence || ""), num = String(c.number || ""), at = text.indexOf(num);
+  s.replaceChildren();
+  if (num && at >= 0) s.append(text.slice(0, at), el("mark", {}, num), text.slice(at + num.length));
+  else s.append(text, " ", el("mark", {}, num));
+  renderTranscript(c);
+
+  const listen = $("listen");
+  listen.replaceChildren();
+  const links = Array.isArray(c.links) ? c.links : [];
+  links.forEach((l, k) => {
+    if (typeof l.url !== "string" || !l.url.startsWith("https://")) return;
+    const aEl = el("a", { class: "video", href: l.url, target: "_blank", rel: "noopener" });
+    aEl.append(el("span", {}, links.length > 1 ? `Open video, link ${k + 1}, at` : "Open video at"), el("span", { class: "t" }, clock(Number(l.from) || 0)));
+    listen.append(aEl);
+  });
+  const first = links[0];
+  listen.append(el("p", { class: "hint" }, first
+    ? `Starts a minute before the digest's link (${clock(Number(first.s) || 0)}). The check listens from there to about five minutes after the link.`
+    : "No video link on this card."));
+
+  const q1 = $("q1");
+  q1.querySelectorAll(".choice").forEach((x) => x.remove());
+  SAID.forEach((o) => q1.append(choiceButton(o, a.said === o.v, () => pick(c.id, { said: o.v }))));
+
+  const needRight = a.said && a.said !== "matches";
+  $("q2").hidden = !needRight;
+  $("q2opts").replaceChildren(...RIGHT.map((o) => {
+    const b = choiceButton(o, a.right === o.v, () => pick(c.id, { right: o.v }));
+    b.querySelector(".dot").remove();
+    return b;
+  }));
+
+  const note = $("note");
+  if (document.activeElement !== note) note.value = a.note || "";
+
+  $("prev").disabled = idx === 0;
+  const nx = $("next");
+  nx.disabled = idx === cards.length - 1;
+  nx.textContent = idx === cards.length - 1 ? "Last card" : "Next";
+  nx.classList.toggle("go", !!complete(a));
+}
+
+// Digits and the words for sizes and shares, marked inside the raw captions so the eye finds them.
+const NUMRE = /(\d[\d,.]*%?|\b(?:hundred|thousand|million|billion|percent|dollars?|half|quarter)\b)/gi;
+let shownId = null;
+
+function renderTranscript(c) {
+  const body = $("txBody");
+  if (shownId === c.id && body.childElementCount) return;
+  shownId = c.id;
+  body.replaceChildren();
+  const groups = Array.isArray(c.excerpt) ? c.excerpt : [];
+  const total = groups.reduce((a, g) => a + (Array.isArray(g.lines) ? g.lines.length : 0), 0);
+  $("tx").hidden = !total;
+  $("txSum").textContent = `Transcript near the link (${total} caption blocks)`;
+  groups.forEach((g, k) => {
+    const vid = typeof g.video === "string" && /^[A-Za-z0-9_-]{11}$/.test(g.video) ? g.video : null;
+    const link = Number(g.link) || 0;
+    if (groups.length > 1) body.append(el("div", { class: "grp" }, `Link ${k + 1}: the digest links to ${clock(link)}`));
+    const lines = Array.isArray(g.lines) ? g.lines : [];
+    let at = 0;
+    lines.forEach((l, i) => { if ((Number(l.s) || 0) <= link) at = i; });
+    const ol = el("ol");
+    lines.forEach((l, i) => {
+      const s = Math.max(0, Math.floor(Number(l.s) || 0));
+      const li = el("li");
+      if (i === at) li.classList.add("at");
+      const ts = vid
+        ? el("a", { class: "ts", href: `https://www.youtube.com/watch?v=${vid}&t=${s}s`, target: "_blank", rel: "noopener", "aria-label": `Open video at ${clock(s)}` }, clock(s))
+        : el("span", { class: "ts" }, clock(s));
+      const tt = el("span", { class: "tt" });
+      if (i === at) tt.append(el("span", { class: "tag" }, "Digest's link"));
+      const text = String(l.t || "");
+      let last = 0;
+      text.replace(NUMRE, (m, _g, off) => { tt.append(text.slice(last, off), el("mark", { class: "n" }, m)); last = off + m.length; return m; });
+      tt.append(text.slice(last));
+      li.append(ts, tt);
+      ol.append(li);
+    });
+    body.append(ol);
+  });
+  const atLi = body.querySelector("li.at");
+  body.scrollTop = atLi ? Math.max(0, atLi.offsetTop - 8) : 0;
+}
+
+function go(i) {
+  saveNote();
+  idx = i;
+  render();
+  window.scrollTo({ top: 0, behavior: "auto" });
+}
+
+function showStatus(msg) {
+  $("status").textContent = msg;
+  $("status").hidden = false;
+}
+
+function pick(id, patch) {
+  const cur = answers[id] || {};
+  const next = { ...cur, ...patch };
+  if (next.said === "matches") delete next.right;
+  write(id, next);
+}
+
+function saveNote() {
+  if (!cards.length) return;
+  const c = cards[idx], v = $("note").value.trim(), cur = answers[c.id] || {};
+  if ((cur.note || "") === v) return;
+  write(c.id, { ...cur, note: v });
+}
+
+function write(id, body) {
+  const doc = { ...body, at: new Date().toISOString() };
+  answers[id] = doc;
+  render();
+  if (!db) { $("saved").textContent = "Not saved: this page can't reach its storage. Sign in to claude.ai and reload."; return; }
+  $("saved").textContent = "Saving...";
+  writes[id] = (writes[id] || Promise.resolve())
+    .then(() => db.collection("answers").doc(id).set(doc))
+    .then(() => { $("saved").textContent = "Saved."; })
+    .catch((e) => {
+      const code = e && e.code;
+      $("saved").textContent = code === "invalid_argument"
+        ? "Not saved: this account can't save answers on this page."
+        : "Not saved yet. Check your connection and tap the answer again.";
+    });
+}
+
+$("prev").addEventListener("click", () => go(idx - 1));
+$("next").addEventListener("click", () => go(idx + 1));
+$("note").addEventListener("change", saveNote);
+$("tx").addEventListener("toggle", () => {
+  if (!$("tx").open) return;
+  const atLi = $("txBody").querySelector("li.at");
+  $("txBody").scrollTop = atLi ? Math.max(0, atLi.offsetTop - 8) : 0;
+});
+
+(async () => {
+  const timer = setTimeout(() => {
+    if (!cardsLoaded) showStatus("Can't reach the saved cards yet. Check your connection; the page keeps trying.");
+  }, 10000);
+  db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+  if (!db) {
+    clearTimeout(timer);
+    showStatus("This page needs you signed in to claude.ai to load the cards and save answers.");
+    return;
+  }
+  const fail = () => { clearTimeout(timer); showStatus("The cards stopped loading. Reload the page to try again."); };
+  db.collection("cards").onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    cards = snap.docs.map((d) => ({ id: d.id, ...d.data() })).sort((x, y) => x.id.localeCompare(y.id));
+    cardsLoaded = true;
+    render();
+  }, fail);
+  db.collection("answers").onSnapshot((snap) => {
+    const fresh = Object.fromEntries(snap.docs.map((d) => [d.id, d.data()]));
+    answers = { ...fresh };
+    answersLoaded = true;
+    render();
+  }, fail);
+})();
+</script>

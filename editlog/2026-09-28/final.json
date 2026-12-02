@@ -1,0 +1,473 @@
+{
+  "commit": "84f9a519a684ae5384068ec012dd9fe1595cf5cf",
+  "date": "2026-09-29T00:57:20-04:00",
+  "path": "app/beverly/digest/2026-09-28/page.tsx",
+  "number": 3,
+  "lede": "Beverly has banned cryptocurrency machines, and the ones already here have thirty days to go. Property owners whose trees or shrubs block the sidewalk could soon be billed for the city to cut them back, with a lien if the bill goes unpaid. People who speak at Council no longer have to say their home address out loud. A 179-unit building has been proposed for the Stop & Shop site on Enon Street. And $2.46 million in preservation grants is open, with first applications due October 8.",
+  "videos": {
+    "CC21": "tNVhhgONCb0",
+    "SC23": "9CEKkFRbIEg",
+    "COD24": "-CClCziEWoo",
+    "DRC28": "VHlM49JcQts",
+    "CPC10": "RUqEZZ6DFSM"
+  },
+  "stories": [
+    {
+      "id": "crypto",
+      "eyebrow": "01 · Now law",
+      "headline": "Crypto kiosks are banned, and a thirty-day clock is running",
+      "dek": null,
+      "from": "City Council · Monday, September 21 · Order #187, final passage, submitted by the Mayor and Councilors Rotondo and Sonia",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly has banned cryptocurrency machines. The Council gave Order #187 its second reading on September 21 and passed it, three weeks after the first.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The ordinance has teeth. No store or place of business may install, operate or maintain one. Any machine already running has to be removed within 30 days of the Council accepting the ordinance, and after that a business that keeps one faces a fine of $300 a day, for every device.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 2615
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The kiosks turn cash into cryptocurrency, which is what makes them useful to scammers: once money goes in, it is effectively gone. Councilor Sonia called these sophisticated scams and said that ideally the state legislature would act, since some neighboring towns already have. By Councilor Rotondo's account the ordinance started with Councilor Crowley, and he credited the solicitor's office with the drafting and the police chief with his support.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 2716
+            },
+            {
+              "src": "CC21",
+              "s": 2752
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Rotondo and Sonia are also planning a morning presentation on scams in October, with the district attorney's office and the Council on Aging.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 2780
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "sidewalks",
+      "eyebrow": "02 · First vote",
+      "headline": "Let trees or shrubs block the sidewalk, and the city may bill you",
+      "dek": null,
+      "from": "City Council · Monday, September 21 · Order #221, first reading, submitted by the Mayor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly already requires property owners to trim trees and bushes that obstruct the street or the sidewalk. Order #221 sets out what happens when they do not.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "An owner who lets trees or shrubs block a street or sidewalk would face warnings and fines. If it still is not cut back, the Department of Public Services can remove it and send the owner the bill. If that bill is unpaid after 60 days, the city can put a lien on the property.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "It passed its first reading without discussion. Ordinances need two, so the final vote is expected on October 5. If you have trees or shrubs along a sidewalk, now is a good time to look at them.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 5634
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "address",
+      "eyebrow": "03 · Your seat at the podium",
+      "headline": "Speakers at Council no longer have to say where they live",
+      "dek": null,
+      "from": "City Council · Monday, September 21 · Order #239, filed by Council President Flowers",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Until now, anyone speaking at public comment had to stand at the podium and give their name and home address for the record, on a meeting that is broadcast and archived on the internet. The Council changed that on the 21st.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Under the new rule, you give your address to the city clerk when you sign up. At the podium you say only which ward you live or work in, and the posted agenda lists your ward rather than your street address. Flowers said the Council had been hearing for a while that saying a home address out loud does not feel safe for everyone, and that it wanted to lower that barrier. Because this changes the Council's own rules rather than a city ordinance, it needed a single two-thirds vote instead of two readings, and it passed.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 6065
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The rest works as before. There are five speaking slots at each regular meeting, three minutes each, first come, first served. You sign up with the city clerk by 9:30 on the morning of the meeting.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 974
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "humanrights",
+      "eyebrow": "04 · Human Rights Committee",
+      "headline": "Putting the Human Rights Committee back together",
+      "dek": null,
+      "from": "City Council, Monday, September 21 · Commission on Disabilities, Thursday, September 24",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Human Rights Committee has eleven seats. Its own September agenda lists a chairperson and four members, and a committee that size, measured against a quorum calculated from eleven, has trouble doing anything at all.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two fixes are underway, in a sensible order. The Mayor and Council President Flowers jointly filed Order #222, which lets the committee count a quorum from the members actually seated rather than from the number of seats. It passed first reading and comes back on October 5. The money comes second. Order #213, Councilor Houseman's request that the Mayor put $20,000 toward the committee, is still in Finance and Property. Houseman filed it after what his letter calls supportive discussions with the Mayor and the committee's chair, then asked that it wait until he knew how the Mayor wanted to structure it. He was not at the meeting on the 21st. Finance and Property met during the recess without a live microphone, so its discussion is not in the BevCam recording. Like every Council committee meeting, it was public, and a clerk took minutes. The full Council approves those minutes at a later meeting, and they are then posted online.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 5688
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "All of this is live because of the budget. The city's diversity, equity and inclusion director post was cut in July, and all five residents who signed up for public comment on the 21st came to talk about it. Several said a volunteer committee cannot absorb what a staff position was doing, and asked who owns that work now.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 1066
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "For one part of it, there is an answer on the record. The former director was also the city's ADA coordinator and held the seat on the Commission on Disabilities that goes with that work. Both have passed to Amelia Boivin, whose appointment to the commission the Council approved the same night.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 3290
+            },
+            {
+              "src": "COD24",
+              "s": 770
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "cpa",
+      "eyebrow": "05 · Open for applications",
+      "headline": "$2.46 million in preservation grants, first applications due October 8",
+      "dek": null,
+      "from": "City Council, Monday, September 21 · Community Preservation Committee launch meeting, September 10",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly joined the state's Community Preservation Act in 2012. It is a pot of money for four kinds of projects: affordable housing, open space, recreation and historic preservation. A nine-member Community Preservation Committee reviews applications and recommends grants, and the Council has the final vote.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 234
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Most of the money comes from property owners, through a surcharge voters approved in 2012 and that has been on tax bills ever since. It is 1 percent of your property tax, not 1 percentage point. The tax on the first $100,000 of a home's value is left out, and the surcharge is 1 percent of the rest. In an example the city publishes using 2022 figures, a home that paid $4,160 in property tax paid $29.43 toward the CPA. It is not a new charge, and nothing about this year's grants changes what you pay.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 1698
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The state then adds money of its own, from a statewide trust fund rather than from your bill. It is worked out as a share of the total Beverly raises: more than 20 cents on the dollar in the program's early years, about 7 cents now.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 1735
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The upshot: about $2.46 million is available to award this year. That is this year's new money, about $1.34 million, whose budget the Council approved on the 21st, plus what was left from earlier years. About $1.5 million of it can go to any eligible project; the rest is reserved by law for particular categories. This is the program's fourteenth yearly round, which is why you will see it called round 14.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 1842
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "In those fourteen years it has put about $12 million into 100 projects. Examples include $825,000 to install fire sprinklers in Garden City Towers, a six-story housing authority building home to 130 people that had none; $1 million toward turning the old Briscoe school into housing, including homes for income-restricted seniors; work on the Cabot's lobby and the Larcom's marquee; and renovations at 20 city parks and playgrounds.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 354
+            },
+            {
+              "src": "CPC10",
+              "s": 593
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Anyone can apply. The city, nonprofits, and private and for-profit organizations have all won grants. The money is for capital projects, like buying, building or restoring something, not upkeep or programs, and projects that bring some funding of their own tend to do better. Pre-applications, a short form, are due at noon on October 8. The form, instructions and schedule are on the city's Round 14 page. Those that pass are invited to apply in full by January 13, and the Council votes on the committee's picks around May. The committee answers questions from would-be applicants at the start of every meeting. One project that may apply is in the next item.",
+          "moments": [
+            {
+              "src": "CPC10",
+              "s": 2895
+            },
+            {
+              "src": "CPC10",
+              "s": 3234
+            },
+            {
+              "src": "CPC10",
+              "s": 3128
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "playgrounds",
+      "eyebrow": "06 · Schools",
+      "headline": "Who pays for school playgrounds? So far, the PTOs",
+      "dek": null,
+      "from": "School Committee · Wednesday, September 23",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A barrier-free playground at the McKeown preschool, where the ground is now wood chips, may be among this round's preservation grant applications. Superintendent Cushing said he will more than likely ask the Community Preservation Committee for help, since recreation is an eligible use and Beverly's students are Beverly residents.",
+          "moments": [
+            {
+              "src": "SC23",
+              "s": 7349
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "It would not be the only source. Two staff members have already applied for a Cummings Foundation grant, and the superintendent thanked them by name. The Woburn-based foundation is giving out $35 million in its current round, mostly to local nonprofits, and it also funds public schools in communities where it owns commercial property.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "That one grant opened a bigger conversation. As far as she can remember, President Visnick said, the district has never bought a playground as a capital expense, because its PTOs have always raised the money. Capital planning for the schools sits with the city. And any new playground, even one a PTO pays for, has to come to the committee for a vote, because its long-term maintenance comes out of the school budget and its yearly safety inspection falls to the city's recreation department.",
+          "moments": [
+            {
+              "src": "SC23",
+              "s": 7788
+            },
+            {
+              "src": "SC23",
+              "s": 7438
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Making them accessible would mean at least six playgrounds, at a cost described at the table as very high. The superintendent added that playground costs have risen sharply since the pandemic, and that he worries PTOs cannot keep covering them. Vice President Harnden put the point plainly: PTOs raise money for a lot of things people might expect the schools or the city to pay for.",
+          "moments": [
+            {
+              "src": "SC23",
+              "s": 7749
+            },
+            {
+              "src": "SC23",
+              "s": 7524
+            },
+            {
+              "src": "SC23",
+              "s": 7868
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The committee also approved the high school music program's spring trip to Williamsburg, Virginia, its first five-day trip since 2019, at $1,170 a student. It asked the music director to find out whether families can buy cancellation insurance, which the district has never offered.",
+          "moments": [
+            {
+              "src": "SC23",
+              "s": 5965
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "enon",
+      "eyebrow": "07 · Development",
+      "headline": "179 units proposed for the Stop & Shop site on Enon Street",
+      "dek": null,
+      "from": "Zoning Board of Appeals agenda, Wednesday, September 23 · City Council, Monday, September 21",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A company called Beverly Tre LLC has proposed 179 residential units and 2,600 square feet of commercial space at 37 Enon Street, where the North Beverly Stop & Shop is now. The store is not going anywhere yet: Stop & Shop has until December to decide whether to renew its lease, the Salem News has reported. If it renews, the apartments wait; the owner is seeking approvals now so it is ready if not.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The only question before the Zoning Board of Appeals on September 23 was height. Zoning there allows 35 feet, and the developer wants 46.5 for a sloped roof that it says would hide rooftop equipment. The meeting was not televised, so the outcome will be reported once the board posts its decision or minutes. Councilor Feldman said the project goes to the Planning Board in October, with another neighborhood meeting to come.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 7301
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "streets",
+      "eyebrow": "08 · Street work",
+      "headline": "Where crews want to dig next",
+      "dek": null,
+      "from": "City Council and its Public Services committee · Monday, September 21",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Utilities need the Council's permission to dig under city streets, and several requests came up on the 21st. The Council usually attaches conditions: whoever digs repaves the street curb to curb, rebuilds any sidewalk it disturbs, and replaces any shade tree it damages.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Street names open in Google Maps.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Bow, Wallis, Cabot and Abbott streets: National Grid wants new conduit for new cable, to cut outages. The Council has not acted yet and continued the hearing to October 5 at 7:30pm, while the city sets up a meeting with National Grid about how long the work would take.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 6366
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "School Street: new conduit to a property at One School Street. Approved. The street was repaved last year, and opening a newly repaved street carries a $5,000 fee.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 5269
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "City Hall and Bridge Street: temporary power for the City Hall renovation, and street lighting for the temporary bridge off Bridge and River streets. Both approved.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 4584
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Ashton Street, and more to come: GoNetSpeed, a fiber internet company, was approved for Ashton Street. Four more of its requests, starting near 76 and 129 Colon Street, 2 Balch Street and 92 Boyles Street, are on hold until the city's engineers and the Mayor meet with the company about its plans across the city; they are expected in October.",
+          "moments": [
+            {
+              "src": "CC21",
+              "s": 4888
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "tonight",
+      "eyebrow": "09 · Tonight",
+      "headline": "The deficit committee starts recommending",
+      "dek": null,
+      "from": "Deficit Reduction Committee · Monday, September 28, 6:00pm · carried live on BevCam",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Since the summer, the Deficit Reduction Committee has been gathering: members researching ideas on their own, and at its last meeting, questioning the finance director, the state representative and others about a city-run electric utility, paid parking, the health insurance split and regional dispatch.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Tonight's agenda has a different verb in it. Item three reads “discussion on each idea as committee for first round recommendations.” This is where the committee starts saying what it thinks the city should do. Also on the agenda: benchmarking Beverly against comparable cities, and scheduling more community outreach meetings.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "“First round” is doing real work there. Nothing tonight is final and nothing the committee recommends is binding: the Mayor writes the budget and the Council votes on it. The agenda lists the meeting for Council Chambers, but the Council itself has moved to the Middle School while City Hall is renovated, so check the city calendar before you go. BevCam is carrying it live either way.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Further out through November 3",
+      "dek": null,
+      "from": null,
+      "blocks": []
+    }
+  ]
+}

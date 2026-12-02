@@ -1,0 +1,76 @@
+{
+ "data": {
+  "name": "03.30.2021 BPD Minutes",
+  "id": 391551,
+  "metadata": {
+   "templateName": "",
+   "localizedName": null,
+   "modified": "4/28/2021 3:41:45 PM",
+   "created": "4/28/2021 3:41:42 PM",
+   "path": "\\City Meeting Minutes\\Planning Board\\2021\\03.30.2021 BPD Minutes",
+   "tagIds": [],
+   "fInfo": [],
+   "linkGroup": {
+    "name": null,
+    "entries": []
+   },
+   "documentRelationships": [],
+   "err": null
+  },
+  "iconClass": "EntryImage Document ",
+  "targetType": -2,
+  "pageCount": 4,
+  "pageInfos": [
+   null,
+   {
+    "pageNum": 1,
+    "imageHeight": 3300,
+    "imageWidth": 2550,
+    "xdpi": 300,
+    "ydpi": 300,
+    "rotation": 0,
+    "empty": false,
+    "pageId": 1220502
+   },
+   {
+    "pageNum": 2,
+    "imageHeight": 3300,
+    "imageWidth": 2550,
+    "xdpi": 300,
+    "ydpi": 300,
+    "rotation": 0,
+    "empty": false,
+    "pageId": 1220503
+   },
+   {
+    "pageNum": 3,
+    "imageHeight": 3300,
+    "imageWidth": 2550,
+    "xdpi": 300,
+    "ydpi": 300,
+    "rotation": 0,
+    "empty": false,
+    "pageId": 1220504
+   },
+   {
+    "pageNum": 4,
+    "imageHeight": 3300,
+    "imageWidth": 2550,
+    "xdpi": 300,
+    "ydpi": 300,
+    "rotation": 0,
+    "empty": false,
+    "pageId": 1220505
+   }
+  ],
+  "hasImagedPages": true,
+  "thumbnailPaths": null,
+  "parentId": 29031,
+  "edocUrl": null,
+  "extension": null,
+  "mediaMimeType": null,
+  "mediaHandlerUrl": null,
+  "linkTo": 0
+ },
+ "__breach": "GMHoDIn8guZ+1BEITHfvuwTjPhG"
+}

@@ -1,0 +1,371 @@
+{
+  "commit": "18aee32d475e901708b10bf62816df51d09ce1ba",
+  "date": "2026-11-16T07:57:11-05:00",
+  "path": "app/beverly/digest/2026-11-16/page.tsx",
+  "number": 10,
+  "lede": "The City Council cleared the first hurdle on a one-year data center pause, and will take the final vote November 23. The Mayor's office is letting its Flock license-plate camera contract expire without renewal. Early numbers put next year's FY28 budget deficit near $1.6 million. And a move at the Council to restore the money cut in June for the city's diversity, equity, inclusion and belonging (DEIB) director failed on a 4-4 tie. The Council then asked the Mayor for $20,000 for the Human Rights Committee instead.",
+  "videos": {
+    "CC1109": "GEULSSsKS4U",
+    "CC0623": "nlwByu273SM",
+    "FLOCK1019": "x_567bYRlvc"
+  },
+  "stories": [
+    {
+      "id": "datacenters",
+      "eyebrow": "01 · Data centers",
+      "headline": "Council backs data center pause 8-0, flags concerns over broad wording",
+      "dek": "The Council voted 8-0 for the Mayor's one-year pause on data center applications, the first of two votes; the final vote is November 23. Councilors asked whether the definition could catch ordinary businesses with servers. The Planning Director said the words \"primary use\" keep those out and existing businesses are not affected, and the wording was not changed.",
+      "from": "City Council · Monday, November 9 · Order #250, submitted by the Mayor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Council voted 8-0 for the Mayor's proposed pause on data center applications. It was the first of two votes. The final vote is set for November 23, and adoption takes six of the nine councilors. The pause would run through November 30, 2027, or end sooner if the city adopts rules for data centers.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 5927
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The debate was over the definition. No councilor spoke against the pause itself; the questions were whether the language is drawn too broadly (or leaves a loophole). The order defines a data center as a building or group of buildings “the primary use of which is to house computer systems, servers, data storage equipment, networking equipment,” with no minimum size (p. 40).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Would existing buildings be affected? Councilor St. Hilaire asked if anything currently in Beverly would count. Planning Director Darlene Wynne said some of that equipment, like servers and networking gear, is in “all of our office spaces. But that's why we have to come up with this careful definition.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2262
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "What if a project only uses part of a building? Councilor Houseman pointed to a proposal in Salem that would have occupied just a portion of a building, suggesting Beverly might “look into possible refinement” since the current text specifies a “building or group of buildings.” Wynne said the language was borrowed from Stoneham and Lowell, and that the city could adjust it if recommended.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2382
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Could it accidentally block a normal business? At the Legal Affairs committee, one member backed the intent but worried: “Do we unintentionally do something we don't want to do?” Wynne said she checked with the City Solicitor, and the “primary use” clause protects regular companies that simply run their own internal servers to operate. She added that the pause applies only to “new buildings, new uses,” not existing ones.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 4574
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why a year. One resident asked the Council to consider a permanent ban. Wynne explained that a one-year pause buys time to write proper rules: deciding what reviews and mitigation to require, as well as “whether or not we want to allow them, what scale we want to allow them at and in which locations.” The city is also waiting on state guidance expected at the end of the year. Asked by Councilor Spang if 12 months is enough, Wynne said yes, noting the Council can extend it. Work on the rules starts in the new year.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2003
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Elsewhere in Massachusetts. Beverly isn't alone. More than 30 Massachusetts communities have passed or are weighing data center moratoriums or bans, according to MassLive. Last week, a proposed 10-building data center campus in Sutton, backed by the Kraft Group and Unified Global Packaging Group, went before that town's Select Board, which took no action; nothing has been formally filed yet, The Boston Globe reported.",
+          "moments": [],
+          "documents": 2
+        }
+      ]
+    },
+    {
+      "id": "flock",
+      "eyebrow": "02 · Flock cameras",
+      "headline": "The city lets its Flock camera contract lapse",
+      "dek": "The city is letting its contract with Flock Safety, the company behind its four license plate cameras, lapse \"while we spend more time figuring out the outstanding details,\" the Mayor's office told residents in a November 9 email, with more information promised in the coming weeks.",
+      "from": "The Mayor's office, in an email to residents · Monday, November 9",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly is letting its contract with Flock Safety, the company behind the city's four license plate cameras, lapse. The cameras have been a recurring topic at the Council this year, but the contract is not a Council vote. Contracts are the Mayor's call as the city's chief procurement officer, Councilor Rotondo noted at an October meeting on the cameras.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 3237
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "“The City is choosing to let the current contract lapse while we spend more time figuring out the outstanding details,” the Mayor's constituent services director wrote on November 9 to residents who had contacted the office about it. “More information will be forthcoming in the coming weeks.” A resident also read the email aloud during public comment at that night's Council meeting.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The email did not say whether the cameras have been switched off or what comes next. Police policy keeps plate data for 30 days unless it is saved for an investigation. At joint Council committee meetings on the cameras in April and October, police described cases the cameras helped solve, and most residents who spoke asked the city to end the contract.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "deficit",
+      "eyebrow": "03 · City budget",
+      "headline": "Early estimates put next year's budget gap at $1.56 million",
+      "dek": "The city's projected deficit for FY2028 is $1,560,000, Councilor Houseman told the Council, subject to the Financial Forecast Committee's work, which starts November 17. Last December's forecast put the FY2028 gap at $7.1 million, but that figure carried FY2027's $3.9 million gap, which the city closed in this year's budget.",
+      "from": "City Council · Monday, November 9. Deficit Reduction Committee · Thursday, November 12, online",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The city's projected deficit for next year's budget, FY2028, is $1,560,000, Councilor Houseman told the Council, “subject to the work of the financial forecasting committee.” Three days later the Deficit Reduction Committee's chair, Councilor Kathleen Feldman, gave the committee the same figure, about $1.5 million. Neither figure has been published in a city document yet. The Financial Forecast Committee, which writes that document, starts meeting November 17.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 8586
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why it is lower than last year's forecast. Last December's forecast (p. 12) put the FY2028 gap at $7.1 million. Feldman told the committee that the old number no longer applies. Two things have changed since then:",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Closing the FY2027 gap: Last year's $7.1 million estimate rolled over an unresolved $3.9 million deficit from FY2027, which the city closed in June's budget.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Slower pension cost growth: The older forecast assumed annual city pension payments would keep climbing by 4.5% a year. In September, the finance director told the deficit committee the city can ease off that pace.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The forecast timeline. The Financial Forecast Committee meets November 17, November 30 and December 10, each at 6:30pm in the Police Station community room, to set the baseline numbers for the FY2028 budget.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 10268
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "On November 17, the Council's budget analyst, Gerry Perry, presents proposed city revenues and spending agenda (p. 1).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "On November 30, school officials present school spending, followed by vocational school costs, and the committee is scheduled to vote to approve the forecast agenda (p. 1).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Longer-term deficit work. Separately, Feldman plans a Finance and Property committee meeting in January, open to the full Council, to discuss the deficit panel's October 20 presentation. Feldman and Councilor Mullady will also propose a standing committee on PILOTs (payments made by tax-exempt institutions in lieu of property taxes). Larger structural questions, such as zoning, new growth and a potential Prop 2½ override, will wait until late winter or spring, when the Planning Director is invited to join the conversation. These are areas of study, not formal recommendations. (Committee agenda)",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "humanrights",
+      "eyebrow": "04 · City Council",
+      "headline": "A move to restore the DEIB director's funding fails on a 4-4 tie",
+      "dek": "A bid to restore the $62,621 cut in June for Beverly's part-time diversity, equity, inclusion and belonging (DEIB) director deadlocked 4-4 at the November 9 City Council meeting, with Councilor Sonia absent. The Council then voted 5-3 to ask the Mayor for $20,000 for the volunteer Human Rights Committee instead, a request filed by Councilor Houseman, who had supported the original June cut.",
+      "from": "City Council · Monday, November 9 · Order #213, filed by Councilor Houseman",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "An effort to restore full funding for Beverly's part-time diversity, equity, inclusion and belonging (DEIB) director failed on a 4-4 tie at the November 9 Council meeting, with Councilor Sonia absent. Instead, the Council voted 5-3 to pass Order #213 as originally filed, asking the Mayor for $20,000 to support the city's volunteer Human Rights Committee.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 9489
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "How the larger figure got on the floor. The original $62,621 cut passed 5-4 during June budget talks. Councilor Houseman (one of the five who voted for that cut) filed Order #213 for the smaller $20,000 amount, then raised the $62,621 figure himself on November 9, noting it had come up in the Finance and Property committee. He put it forward “for discussion” rather than as his own motion, and Councilor Mullady formally moved the amendment.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7063
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Who voted how. Every councilor present on November 9 voted the same way they had on June 23, with one exception: Houseman, who backed the June cut but voted to restore the money in November.",
+          "moments": [
+            {
+              "src": "CC0623",
+              "s": 3285
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Voted to restore the $62,621 (4): Councilors Flowers, Houseman, Mullady and Spang.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Voted against restoring it (4): Councilors Crowley, Feldman, Rotondo and St. Hilaire, all four of whom voted for the June cut.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Councilor Sonia was absent.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the vote actually does. Under city budget rules, the Council cannot add money to the budget on its own. Order #213 is formally a request asking the Mayor to submit an appropriation. Houseman said the Mayor authorized him to tell the Council he would send over the $20,000 request if the order passed as written. On Houseman's timeline, the Council would set a public hearing at its November 23 meeting, then hold the hearing and take a final vote on December 7.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7259
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Where councilors stood. Six councilors explained their votes on the floor. Their reasons fell into three groups.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Changing how the work is done. Houseman, Feldman and Crowley all voted for the June cut and all spoke for the $20,000 request. Their objection, they said, was to how the work had been carried out, not to the work itself, and each put it differently. On the 4-4 vote, Houseman voted to restore the full $62,621; Feldman and Crowley voted against it.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Houseman wants the volunteer Human Rights Committee to drive the work, with funding, instead of a director in the Mayor's office: the committee would propose the work and the Mayor would approve or reject it. He called it “a different business model to do the work of DEI,” with staffing cuts likely next year, and said his June vote “was not against DEI, was not against the work.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 9573
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Feldman said, “I want to fund the work of this position,” but she was not comfortable bringing the role back as it was structured in June. She wants it rebuilt “under HR in a different form” next budget cycle, and said she was “happy to see” the money go to the Human Rights Committee's work in the meantime.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7774
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Crowley pointed to “the lack of results” under the earlier setup, agreeing with Feldman and St. Hilaire. He said he could not support bringing back the full amount, “but potentially the lesser of two.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7935
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Holding the line on the deficit. St. Hilaire, who moved the June cut, said the budget picture has not changed.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "St. Hilaire said he regretted that the June cut “sent a bad message,” but that “the fundamental position hasn't changed. We've got a budget deficit again.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7596
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Pushing for full restoration. Mullady and Flowers argued the full amount should come back.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Mullady, who moved the $62,621 amendment, said he would not back the $20,000 order as written “because I think we should be doing more,” adding that restoration “could have and should have happened in June.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 8394
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flowers, stepping out of the chair to speak as Council President, said the dollar difference between the two options was so small that “this is not a financial argument at this point.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 9437
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "No stated position. Spang and Rotondo asked questions during the debate without stating their reasons.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 10",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Tabulation notice (p. 1) Planning Board notice (p. 1) Community Preservation notice (p. 1) Forecast Committee notice, Nov 17 (p. 1) Forecast Committee notice, Nov 30 (p. 1) Finance and Property notice (p. 1) Clean Energy Advisory notice (p. 1) Agendas",
+          "moments": [],
+          "documents": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "commit": "508ea8859e6e754ac4cbc9877cc650506b42501c",
+  "date": "2026-10-19T08:41:26-04:00",
+  "path": "app/beverly/digest/2026-10-19/page.tsx",
+  "number": 6,
+  "lede": "This issue is mostly a preview of the week ahead. Tonight two Council committees take a second look at the city's Flock cameras. Tomorrow night the Deficit Reduction Committee presents its research at its first community meeting; members worked through that presentation together last Thursday, and the recording shows what to expect. From the schools: an interim finance director, a fix after an accidental lockdown at the Middle School, and a call for residents to serve on a committee that will review school fees.",
+  "videos": {
+    "DRC15": "lYnHXAjyqxE",
+    "DRC14": "O8Kxggwls3A",
+    "FLOCK0421": "9O_ifUaTQJs",
+    "FLOCK1019": "x_567bYRlvc",
+    "CC1019": "Oh_fs6QibXs",
+    "SC14": "x_MrkYQd68M"
+  },
+  "stories": [
+    {
+      "id": "deficit",
+      "eyebrow": "01 · Deficit Reduction Committee",
+      "headline": "What the deficit committee plans to present Tuesday",
+      "dek": "The Deficit Reduction Committee, whose regular meetings are public, holds its first community meeting Tuesday at 6pm at the Senior Center. Its run-through last Thursday shows what to expect: research on fees, health insurance, payments from tax-exempt institutions and longer-term ideas, with some ideas already set aside, then questions.",
+      "from": "Deficit Reduction Committee · Thursday, October 15, a run-through for Tuesday",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Deficit Reduction Committee, whose regular meetings are public and carried on BevCam, holds its first community meeting Tuesday at 6:00pm at the Council on Aging (the Senior Center), 90 Colon St: about half an hour of slides, then questions from the room. Questions can also be sent ahead of time to the chair, Councilor Kathleen Feldman. The committee plans to post the slides afterward.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 944
+            },
+            {
+              "src": "DRC15",
+              "s": 166
+            },
+            {
+              "src": "DRC15",
+              "s": 3361
+            },
+            {
+              "src": "DRC15",
+              "s": 759
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A larger insurance pool. Joining the state's Group Insurance Commission instead of running the city's own plan. In September the finance director told the committee a comparable state plan costs slightly less today, but that running its own plan, with its own trust fund, lets the city cushion premium increases in rough years; the state plan has at times raised premiums by double digits. A member said last Thursday that a middle option, the Massachusetts Municipal Association's pooled health plan for cities and towns, would save less than the state plan but leave the city more control. So the trade-off is a somewhat lower price against less room to soften bad years, with a possible middle ground; what the committee will suggest is not yet clear.",
+          "moments": [
+            {
+              "src": "DRC14",
+              "s": 4553
+            },
+            {
+              "src": "DRC14",
+              "s": 4659
+            },
+            {
+              "src": "DRC15",
+              "s": 497
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Payments from tax-exempt institutions. PILOTs and SILOTs: money, or services, that colleges, schools and other tax-exempt owners give the city in place of property taxes. Payments add revenue; services cover something the city would otherwise pay for. On September 28, members backed forming a committee to seek more of them; the recommendation is the committee, not a dollar figure.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 655
+            },
+            {
+              "src": "DRC15",
+              "s": 790
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Higher parking rates, or paid parking in more areas.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 1642
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two ideas that would cost money up front, with any savings coming over years: a city-run electric utility, and a recycling center for hard-to-recycle items. Members acknowledged the timing; one said it is hard to consider that kind of upfront cost during a deficit.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 2043
+            },
+            {
+              "src": "DRC15",
+              "s": 2480
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "One slide lists ideas members said they have only started to look at: sharing services with other communities; audits of non-health insurance and of school efficiency; the future of Hurd Stadium and Cooney Field; and a policy on personal use of city vehicles.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 2588
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Pension payments. Like most Massachusetts cities and towns, Beverly is still paying down a pension shortfall left from decades of underfunding, and its yearly payment had been set to rise 4.5% a year, about $700,000 more next year. Members looked at changing the payment schedule to ease that. By September, the retirement board had adopted a new schedule that holds the payment flat and still clears the shortfall by 2032, so on September 28 members set the idea aside.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 306
+            },
+            {
+              "src": "DRC14",
+              "s": 5889
+            },
+            {
+              "src": "DRC14",
+              "s": 5974
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Regional dispatch. Beverly runs its own emergency dispatch center. One idea was to save money by joining Middleton's regional center instead, but members learned it has no room for Beverly. That research led to a different idea, still being studied: Beverly's center taking on a smaller town's calls for a fee.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 386
+            },
+            {
+              "src": "DRC15",
+              "s": 420
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Slides meant to explain rather than propose. None is presented as a fix for next year's budget, but members want residents to understand them.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Enterprise funds. City operations, such as the golf course and the airport, that are meant to pay for themselves from their own fees rather than from the general budget. Slides on the golf course, the harbor and the airport look at their fees.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 1913
+            },
+            {
+              "src": "DRC15",
+              "s": 1813
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Overrides. A local vote that lets the city raise more in property taxes than Proposition 2½, the state's tax limit, otherwise allows. The City Council, with the Mayor's approval, decides whether to put one on the ballot, and voters decide whether it passes. A member said nearby communities have used overrides to cover deficits, that an override would not necessarily be something the committee promotes, and that looking at it is part of the committee's job.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 2156
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Chapter 70. The state's main formula for school aid. This year Beverly received the smallest increase the formula guarantees, $160 per student, as most districts in the state did. The slide's author called it an explanation rather than a proposal, with one suggested next step: the city pressing state leaders for more school aid.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 1145
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A first look at how Beverly compares with 26 communities chosen by city staff, which members said are not all direct peers.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 2626
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "After Tuesday. A schedule the committee plans to show on Tuesday has two tracks. For next year's budget, which starts in July: in December, alongside the city's financial forecast, more presentations to people inside and outside city government and public input on recommendations. For the longer term: in January, a list of bigger changes for the year after; ward-by-ward meetings on it in February and March; and in April, the committee's long-term recommendations to the City Council. Members also said they will hold smaller listening sessions, with dates still to be set.",
+          "moments": [
+            {
+              "src": "DRC15",
+              "s": 3520
+            },
+            {
+              "src": "DRC15",
+              "s": 3560
+            },
+            {
+              "src": "DRC15",
+              "s": 3069
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "lockdown",
+      "eyebrow": "02 · Schools",
+      "headline": "After an accidental lockdown, a fix at the Middle School",
+      "dek": "Beverly Middle School went into lockdown by accident. Staff carried out the full protocol on purpose, and a review led the district to limit a backup alarm that was easy to set off by mistake.",
+      "from": "School Committee · Wednesday, October 14 · Superintendent's report",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly Middle School recently went into lockdown by accident, Superintendent Peter Cushing told the School Committee. Staff carried the lockdown through to the end instead of calling it off over the loudspeaker. Announcing a mistake, he said, would teach people that any lockdown might not be real.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 860
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A review by school leaders, security staff, the school resource officer and building staff found the cause: a backup alarm system that was easy to trigger by pressing the wrong button, for instance out of habit when meaning to page the building. The district has limited that backup system. He did not say how, to avoid giving out details of the school's security, and offered to discuss them in a closed session.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 898
+            },
+            {
+              "src": "SC14",
+              "s": 944
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "He then met with the police chief, the Mayor, the head of the city's public services department and building staff, with a last meeting set for Friday to close out the review and line up procedures at the other schools. About four parents contacted him, and he sent families a memo.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 944
+            },
+            {
+              "src": "SC14",
+              "s": 981
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "eyebrow": "03 · Schools",
+      "headline": "The schools hire an interim finance director",
+      "dek": "The schools' director of finance job is open. The School Committee hired a former Beverly schools finance director as a part-time interim and set up the search for a permanent hire.",
+      "from": "School Committee · Wednesday, October 14",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The schools' director of finance job is open, and the School Committee voted 8-0 to fill it in the meantime. The interim director worked in Beverly's schools for about 20 years, rising to finance director, then spent about 16 years in Amesbury's schools before retiring, Superintendent Peter Cushing said. She works two and a half days a week under a contract that took effect October 15.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 4272
+            },
+            {
+              "src": "SC14",
+              "s": 4113
+            },
+            {
+              "src": "SC14",
+              "s": 4190
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The permanent job. The committee also approved a new job description, focused on finance alone, with more weight on internal controls and on forecasting three to five years ahead, and a plan that splits the office's duties among other staff until the job is filled. The superintendent said the district will actively recruit rather than only post the job, since several nearby districts are hiring for the same role.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 3564
+            },
+            {
+              "src": "SC14",
+              "s": 4732
+            },
+            {
+              "src": "SC14",
+              "s": 3927
+            },
+            {
+              "src": "SC14",
+              "s": 3967
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "eyebrow": "04 · Schools",
+      "headline": "The schools are looking for residents to help review fees",
+      "dek": "The schools are forming a committee to review the fees families pay, such as athletic and bus fees, starting in November. The superintendent is looking for residents and a city councilor to serve.",
+      "from": "School Committee · Wednesday, October 14 · Superintendent's report",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The schools are forming a committee to review the fees families pay, Superintendent Peter Cushing said. The district's finance director would normally lead it; with that job open, its start was pushed to November. He is looking for residents and a city councilor to serve, and one parent has volunteered so far. He said the call for members would go out in the district's newsletter.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 3221
+            },
+            {
+              "src": "SC14",
+              "s": 3259
+            },
+            {
+              "src": "SC14",
+              "s": 3298
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What it reviews. This school year's fees are already set. They include $115 to $350 per sport for athletics and $346.50 for bus transportation, with a family maximum of $693, and need-based help is available for each. The committee looks at fees going forward, and the superintendent tied its work to the district's coming budget discussions. Athletic fees come up at the School Committee's Finance and Facilities subcommittee on October 28, with the athletic department's report, the chair said.",
+          "moments": [
+            {
+              "src": "SC14",
+              "s": 3259
+            },
+            {
+              "src": "SC14",
+              "s": 1537
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "flock",
+      "eyebrow": "05 · Tonight, 6:00pm",
+      "headline": "The city's Flock cameras, back before the Council",
+      "dek": "Two Council committees review the city's four Flock cameras and its contract with Flock Safety tonight at 6pm, their second look since April. What the cameras do, the rules for using them, and what was said in April.",
+      "from": "Legal Affairs and Public Services committees, with the Committee of the Whole · Order #120, filed by Councilors Rotondo and Spang",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Two Council committees meet at 6:00pm to review the city's Flock cameras, the license plate readers the police department uses, and the city's contract with Flock Safety. It is their second meeting on the cameras; the first was on April 21. The agenda lists no vote and does not mention public comment. At the April meeting the chair took one-minute comments from anyone who came to the podium, with no sign-up, and questions to the police came from councilors, some sent ahead of time.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 2069
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 53
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What Beverly has. Four cameras on city property: on Rantoul Street near School Street, Cabot Street at Beckford Street, Brimbal Avenue near Otis Road, and Elliott Street at McKay Street. Police said the first two began as a trial; the Elliott Street camera went up in September 2024 and the Brimbal Avenue one in May 2025. They cost $3,000 each a year, $12,000 in all, paid from drug forfeiture money and the police department's technology budget. The cameras take still pictures of the backs of vehicles, reading the plate and details such as the type of vehicle, not faces, and check plates against lists such as stolen cars, warrants and Amber Alerts. Officers must confirm a match before acting on it.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 853
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 1008
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 1056
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 1095
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 3068
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 3109
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 740
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 823
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 1421
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The rules. The police department's policy, in effect since April 15, keeps the data for 30 days unless it is saved for an investigation, limits access to trained officers and dispatchers, and requires monthly audits. It bars using the cameras for civil traffic violations or matters of reproductive health, and bars sharing the data for civil immigration enforcement, naming ICE and Customs and Border Protection. In April, police said the city owns the data under its contract, Flock stores it, and no federal agency had access.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 1732
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 1972
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What was said in April.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Police called the cameras one investigative tool among many and described cases they helped solve, including a Cabot Street arson, using Salem's cameras, and a home invasion in Prides Crossing.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 122
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 190
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 445
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Residents. Most who spoke raised concerns about privacy, data sharing or the company.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 2104
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Councilor Sonia asked whether other vendors offer similar tools with stronger privacy protections. The police chief replied that other companies work much the same way, and that Flock is the system most nearby departments use, which is what lets them share information.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 2784
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 2914
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Council President Flowers said she has confidence in the police department but concerns about Flock as a company.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 2947
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 3014
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Councilor Feldman questioned why the price was so low, saying that with tools like these the real product is often the data they collect. She said the community would rather pay more for a system that protects privacy as well as safety, and asked whether nearby communities might move to another system together.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 3131
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 3220
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 3236
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Councilor St. Hilaire asked how often use of the system is audited. At least monthly, police said, and the audit records have been released through public records requests.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 2691
+            },
+            {
+              "src": "FLOCK0421",
+              "s": 2744
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Representative Hannah Bowen described state legislation that would add privacy protections without taking the tool away.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 3263
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The Mayor said the city was arranging a meeting with Flock's leadership on the concerns raised and whether to continue with the company.",
+          "moments": [
+            {
+              "src": "FLOCK0421",
+              "s": 3348
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Since then. The order has stayed in committee since April, and we found no public account of the meeting with Flock. In July, Salem decided not to renew its Flock contract and to replace those cameras with other units. At the State House, H.3755, a bill that would limit how long license plate data can be kept to 14 days unless it is tied to a crime, ban selling it, and require a warrant to get it from other agencies, has been with the House Ways and Means Committee since March.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through November 16",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Voting in the November 3 election",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Not sure you're registered? Check your registration or register online. The deadline is Saturday, October 24.",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "li",
+          "text": "Early voting runs through Friday, October 30, at the temporary City Hall, 175 Cabot St, first floor (the former TD Bank). Mondays to Wednesdays 8:30am to 4:30pm, Thursdays to 7:30pm, Fridays to 1:00pm; Saturdays 9:00am to 5:00pm, Sundays 9:00am to 1:00pm.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Voting by mail? Applications must reach the city clerk by 5:00pm on Tuesday, October 27. How to vote by mail",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Election Day is Tuesday, November 3, with polls open 7:00am to 8:00pm. Find your polling place",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Leaf and yard waste pickup",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On your regular trash day the weeks of October 19, November 2, November 16 and November 30. Paper bags or open barrels, at the curb by 7:00am, no limit. The yard waste site at 16 Standley St is open Mondays, Thursdays and Saturdays, 7:00am to 3:30pm, through December 19. The city's pickup calendar",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The city's election page Agendas",
+          "moments": [],
+          "documents": 2
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "eyebrow": null,
+      "headline": "Corrections",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "Issue 5 gave the temporary City Hall's address as 195 Cabot St, from a meeting agenda. It is 175 Cabot St, the former TD Bank.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    }
+  ]
+}

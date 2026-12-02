@@ -1,0 +1,87 @@
+{
+  "_about": "James's verdicts, one per claim in sample.json. verdict: supported | partly | not supported | not in recording | skip (not a fair test; left out of the score). note: optional, a few words on why. Labeled from the same transcript text the judge reads.",
+  "labels": {
+    "2026-09-28:humanrights:2.6": {
+      "verdict": "not in recording",
+      "note": "it's possible the start of transcript is the vote and context/claim evidence proceeds this?"
+    },
+    "2026-10-05:deficit:12.2": {
+      "verdict": "supported",
+      "note": "\"more research and public input\" is supported on the timeline indicated, albeit the details aren't formal"
+    },
+    "2026-10-12:datacenters:2.3": {
+      "verdict": "supported",
+      "note": "the claim is a little vague \"holds one\", but the transcript speaks to what the \"one\" is (a meeting).  The claim that they will pass a recommendation is inferred vs. literal in the transcript, but that is the expectation when council sends things like this to Planning Board."
+    },
+    "2026-10-19:lockdown:3.2": {
+      "verdict": "supported",
+      "note": "though it's worth noting the claim says the memo was sent, and the transcript says the memo is coming up.  The process for creating this digest though happens after these meetings occur, and the memo was in fact sent out before the digest creation process kicked off."
+    },
+    "2026-10-26:flock:3.2": {
+      "verdict": "partly",
+      "note": "the only detail that isn't clear here is where the \"two Cabot Street restaurants\" came from.  The location and # of restaurants isn't in the transcript."
+    },
+    "2026-11-02:datacenters:3.1": {
+      "verdict": "supported",
+      "note": "though worth pointing out we're relying on a public comment from a resident to make a claim about a meeting time.  The claim is accurate, but to publish this claim we would want that verified against a more official source."
+    },
+    "2026-11-16:datacenters:6.3": {
+      "verdict": "supported",
+      "note": "and it's worth calling out the direct quote is perfectly captured from the transcript"
+    },
+    "2026-11-23:schools:1.1": {
+      "verdict": "not in recording",
+      "note": "the transcript is more focused on a fleet of vans and other costs.  The quote isn't here either."
+    },
+    "2026-09-28:playgrounds:1.2": {
+      "verdict": "supported",
+      "note": "yep, this is clear at the start of the transcript"
+    },
+    "2026-10-05:deficit:9.1": {
+      "verdict": "skip",
+      "note": "I'm not sure if this is \"skip\" or \"supported\".  The claim isn't exactly a claim but rather a topic \"selling the farms library\".  The transcript discusses this topic, and the detail within the claim text is supported by transcript."
+    },
+    "2026-10-12:cabot:10.1": {
+      "verdict": "supported",
+      "note": "this is a simple and clearly supported one"
+    },
+    "2026-10-19:fees:2.5": {
+      "verdict": "partly",
+      "note": "the date for that subcommittee meeting is referenced as early November, not October 28th (though it's possible that's actually when the meeting was).  There isn't also an explicit reference to the \"athletic departments' report\""
+    },
+    "2026-10-26:deficit:3.3": {
+      "verdict": "supported",
+      "note": "the claim text didn't clarify what the \"state plan\" referred to, but the transcript is clear that it's the GIC health plan, and the savings cited is ~$500,000 which is hundreds of thousands of dollars"
+    },
+    "2026-11-02:datacenters:1.2": {
+      "verdict": "supported",
+      "note": "I needed both transcripts to support the entirety of the claim, but it's all there."
+    },
+    "2026-11-16:humanrights:7.3": {
+      "verdict": "supported",
+      "note": "yep, this is there"
+    },
+    "2026-11-23:standley:7.3": {
+      "verdict": "partly",
+      "note": "tempted to say \"skip\". For this one, the claim relies on inference.  The transcript basically has 1 party that has one plan that they submitted to Planning Board (not wider public), and they're learning the Planning Board hasn't seen it.  So that part is clear.  The other side isn't represented in this transcript at all.  I think the transcript of their side exists, and there it's an inference again:  the engineer references an old conversation that there is no public record.  The claim is true, but it's hard to establish solely via transcript"
+    },
+    "2026-09-28:playgrounds:4.2": {
+      "verdict": "supported",
+      "note": "transcript #2 carries the support for this"
+    },
+    "2026-10-05:deficit:5.2": {
+      "verdict": "supported",
+      "note": "a small nit-pick on \"nearly quadrupled\".  The transcript literally says $100 to $400 which isn't \"nearly quadrupled\" but \"actually quadrupled\".  But in truth I know the fee is $375, which makes the characterization as \"nearly\" correct."
+    },
+    "2026-10-12:cabot:5.2": {
+      "verdict": "supported",
+      "note": "straightforward"
+    },
+    "2026-10-19:finance:1.2": {
+      "verdict": "supported",
+      "note": "with the caveat that the speaker says \"I believe\" when saying this person went to Amesbury.  I know that he's right, but there's a slight dip in confidence that is never later corrected."
+    }
+  },
+  "labeled_on": "2026-11-25",
+  "labeled_by": "James, from the same transcript excerpts the judge read"
+}

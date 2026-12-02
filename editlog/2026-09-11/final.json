@@ -1,0 +1,385 @@
+{
+  "commit": "1377c613784771546fed6e94a4975226f5fc15da",
+  "date": "2026-09-15T10:37:24-04:00",
+  "path": "app/beverly/digest/2026-09-11/page.tsx",
+  "number": 1,
+  "lede": "The Council rejected every proposal for the former dollar store site and is starting over with the state. A ban on crypto kiosks passed first reading nine to nothing and gets its final vote on the 21st. City Hall moves across the street in October, and Council meetings move with it.",
+  "videos": {
+    "CC8": "ZcGKpUHCLdM",
+    "SC9": "49owpMykroE",
+    "SC2": "Hn10BJb8GgM",
+    "DRC31": "sRZFAZM5wBg",
+    "SC26": "aO3GZE4uYMs"
+  },
+  "stories": [
+    {
+      "id": "dates",
+      "eyebrow": "01 · Calendar",
+      "headline": "Dates to calendar",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Add to calendar",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Times are as posted and can change. Venues for October and later may shift because of the City Hall renovation, so check the posted agenda before you go.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "dollar",
+      "eyebrow": "02 · Development",
+      "headline": "Dollar store site proposals rejected, going back to market",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Mayor Cahill reported that the city has rejected the proposals it received through its request for proposals on the former dollar store site, describing a two-part proposal from a single respondent and saying neither part met the community's needs.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "He said the city had expected stronger interest, and had anticipated responses covering a boutique-style hotel and several affordable housing options.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The city has since met with the state's economic development office, which brought in MassDevelopment and the state housing office. A site visit by those agencies is being scheduled. The goal is to get the property back on the market quickly, working with the state on how to structure a second RFP.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On timeline, he noted that across two administrations it took three rounds of RFPs to develop the waterfront restaurant and public spaces, and about three rounds to sell the McKay School. He said he hoped this site would be resolved in two rounds rather than three.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The city's Economic and Community Development Council, a volunteer body advising the Mayor and Council, worked on the first RFP and will be involved in the next one.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "eyebrow": "03 · Returns Sep 21",
+      "headline": "Crypto kiosk ban passes first reading",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Order #187 would add a new section to Chapter 215 of the city ordinances, prohibiting any store, business or property owner in Beverly from installing, operating or allowing a cryptocurrency kiosk. The change requires two readings. This was the first, and it passed unanimously. Final passage is scheduled for September 21.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The findings written into the ordinance state:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Approximately 13 active kiosks operate in Beverly, plus two locations offering crypto purchase at the register.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The Police Department reports at least $195,029 in local fraud losses involving these machines since 2024.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Department data indicates the majority of local victims are 67 or older.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The FBI recorded $388,981,267 in kiosk scam losses nationally in 2025, including $6,834,561 in Massachusetts.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The ordinance notes that funds deposited into these machines are converted and transmitted to a third-party wallet almost immediately, which is why they are generally unrecoverable. Enforcement would fall to the Police Department. Proposed penalty is $300 per day per device, with a 30-day removal window.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "cityhall",
+      "eyebrow": "04 · Practical",
+      "headline": "City Hall relocating in October",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "City staff will move from 191 Cabot Street to the TD Bank building across Thorndike Street during the first week of October, timed so departments are settled before early voting opens for the general election.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "City Council meetings are expected to move to Beverly Middle School while City Hall is renovated. The School Committee already meets there and BevCam is installed in that space. Mayor Cahill described the arrangements as still being finalized.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On the renovation itself, abatement costs for demolishing the former police station annex came in more than $2 million above the carried estimate. Rather than draw on project contingency, the design was reduced by about 3,050 square feet of new construction, removing the planned Inspectional Services and Health Department suites from the new section. Both are to be accommodated in the renovated portion instead. Exterior brick on the new rear elevation was also dropped, at a reported saving of about $250,000.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "buses",
+      "eyebrow": "05 · Schools",
+      "headline": "Late buses in the first week of school",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Committee members reported hearing from families whose children arrived at school up to an hour late during the opening days. Superintendent Cushing reported three bus breakdowns: an air brake pressure issue, a coolant leak, and one bus that failed mid route while the transportation director was driving it.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "He noted pointedly that all three were diesel buses, not the electric fleet, and said the district currently has enough drivers. He cited citywide traffic and construction as contributing factors while stating this was not offered as an excuse.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The district's electric buses were delayed by a federal grant freeze in January 2025. Mayor Cahill said it took roughly two months to reach a federal contact and additional months to confirm the district's EPA grants would not be withdrawn. Charging infrastructure was finalized with National Grid in June 2026. Eight buses were purchased using EPA and state grant funds, which he estimated saved the city about $1 million against diesel replacements.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Measures discussed: re-examining the school start times changed two years ago, which members noted may involve collective bargaining; a bus tracking application, which the Superintendent has reservations about on child safety grounds; and route change notifications through the district's mass communication system, expected within about a week. Crossing guard positions remain open.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "eyebrow": "06 · Schools",
+      "headline": "Two positions and a state-mandated policy, approved unanimously",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Committee met on Zoom on September 2 and, because the meeting was remote, took every vote by roll call. Three things passed, all without dissent.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two new positions, approved as a single package: a one-to-one paraprofessional supporting a student at the high school, and a special services teacher covering a maternity leave into January before transferring to the middle school mid-year. Both are funded from revolving accounts.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A DESE-mandated policy under the PROTECT Act, governing how district staff interact with law enforcement engaged in civil enforcement. The state required it in place before school started, so the Committee voted to waive its own two-reading procedure and adopt it in one sitting. The version adopted follows the state template with the district name inserted and “executive director” changed to “superintendent”.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The Committee also adopted its new meeting schedule, which is why subcommittees now meet at 6:00 and the full committee at 7:15 on the fourth Wednesday.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "drc",
+      "eyebrow": "07 · Deficit Reduction Committee",
+      "headline": "From brainstorming into research",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The committee was formed this summer at the request of two city councillors. It includes those two councillors, two School Committee members and four residents, and met four times between July 20 and August 31.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "On terminology, Mayor Cahill offered a clarification at the August 26 School Committee meeting. The city balances its budget every year, as it is required to do, and is not in deficit within a fiscal year. The committee's subject is the forward-looking gap in financial forecasting, where projected expenses grow faster than projected revenue.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The committee's own timeline, attached to its August 18 minutes: research and presentations complete by September 30, FY2028 budget recommendations by October 26, stakeholder presentations and public outreach through December, ward-by-ward community meetings and surveys in January 2027, and long-term recommendations in April 2027.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Areas under research include employee health insurance, regionalizing 911 dispatch, payments in lieu of taxes, parking and beach fees, recreation and camp fees, enterprise funds covering the harbor, airport and golf course, a hard-to-recycle materials facility, and municipal power.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Working papers containing preliminary cost modeling by individual members are attached to the minutes. These are research documents, not committee findings, and no savings figure has been proposed, adopted or endorsed by the committee or the city. Anyone citing a number should read it in the context of the document it appears in, which is why the minutes are linked below rather than summarized here.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "One figure that is a city budget number rather than a projection: the FY2027 line for Public Safety Dispatch is $1,292,017, up from $1,079,750 in FY2026.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "pilot",
+      "eyebrow": "08 · Tax-exempt property",
+      "headline": "Why PILOT payments keep coming up",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The subject surfaced at all three bodies during these two weeks, which is less of a coincidence than it looks. PILOTs are one of roughly nine research areas assigned to the Deficit Reduction Committee, and the two members leading that research also sit on the School Committee.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A short definition, since the term gets used at meetings without one. Colleges, hospitals, housing authorities and similar nonprofits pay no property tax. A payment in lieu of taxes is a voluntary, negotiated contribution some make instead. It is not required, and the amount is not set by any formula unless state law provides one.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The committee's August 18 minutes record roughly 81 tax-exempt properties in Beverly, with a small number making payments:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Endicott College, $167,000 a year, recorded in the minutes as a donation",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Montserrat College of Art, $15,000 a year",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Beverly Housing Authority, $60,000 to $80,000 a year, set by state formula",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "At the committee's August 31 meeting a member cited research putting Lahey's annual payment to the Town of Burlington at approximately $500,000, and noted that is more than double what Beverly currently receives from all of its payers combined.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The count of 81 exempt properties is consistent across all three. The number of payers is not. This page shows the disagreement rather than picking one.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two councillors have indicated they intend to ask the Council to establish a standing PILOT committee, which would give the city an annual process rather than case-by-case conversations. Beverly last had one in 2008.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "eyebrow": "09 · In committee",
+      "headline": "Two items pending before the Council",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Order #213, Human Rights Committee funding. Councilor Houseman has filed a formal request that the Mayor raise and appropriate $20,000 for the Beverly Human Rights Committee. The city's DEIB Director position was not funded in the FY27 budget. The order is being held in the Finance and Property committee at the sponsor's request while discussions with the Mayor continue.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Flock cameras. The Legal Affairs and Public Services committees have scheduled a joint meeting for October 19, 6:00 to 6:55pm, immediately before the regular Council meeting. The scheduling followed a request made during public comment for a format allowing questions and discussion.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "eyebrow": "10 · On the horizon",
+      "headline": "Redistricting and e-bikes at the schools",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "School district lines. Committee President Visnick noted that the city charter provides for reviewing the districting plan every ten years, and said the Committee expects to discuss enrollment data and move-in patterns this year. She also noted two potential housing developments on the near horizon, which bear on any redraw. No redistricting process has been started.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "E-bikes and e-scooters. Superintendent Cushing said he is seriously considering a district ban through grade eight, citing injury reports and state legislation awaiting the Governor's signature that would sort these vehicles into four classes and require registration and licensing. A member asked what mechanism would be used, noting that either a handbook change or a policy change would require Committee action. Nothing has been filed.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "eyebrow": "Corrections",
+      "headline": "Corrections",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "None. This is the first issue. Corrections to previous issues will appear here, whether caught in the next week's reporting or reported by a reader.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    }
+  ]
+}

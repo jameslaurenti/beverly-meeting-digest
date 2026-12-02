@@ -1,0 +1,6139 @@
+{
+  "eval": "numbers",
+  "at": "2026-11-30T13:59:31.916Z",
+  "code": "2ca3d3f",
+  "window": {
+    "before": 60,
+    "after": 300
+  },
+  "budget": 5,
+  "transcripts": 32,
+  "results": {
+    "2026-09-11": {
+      "published": {
+        "counts": {
+          "numbers": 21,
+          "votes": 0,
+          "smallCounts": 2,
+          "derived": 0,
+          "notLinked": 21,
+          "noTranscript": 0,
+          "checked": 0,
+          "exact": 0,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": null,
+        "tracedStrict": null,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "crypto",
+              "number": "$195,029",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "crypto",
+              "number": "67",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "crypto",
+              "number": "$388,981,267",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "crypto",
+              "number": "$6,834,561",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cityhall",
+              "number": "$2 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cityhall",
+              "number": "3,050",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cityhall",
+              "number": "$250,000",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cityhall",
+              "number": "35,400",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cityhall",
+              "number": "37,000",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "buses",
+              "number": "$1 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "drc",
+              "number": "911",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "drc",
+              "number": "$1,292,017",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "drc",
+              "number": "$1,079,750",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "81",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "$167,000",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "$15,000",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "$60,000",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "$80,000",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "$500,000",
+              "paragraph": 7,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pilot",
+              "number": "81",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "council",
+              "number": "$20,000",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "crypto",
+            "paragraph": 3,
+            "raw": "$195,029",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "crypto",
+            "paragraph": 4,
+            "raw": "67",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "crypto",
+            "paragraph": 5,
+            "raw": "$388,981,267",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "crypto",
+            "paragraph": 5,
+            "raw": "$6,834,561",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "cityhall",
+            "paragraph": 2,
+            "raw": "$2 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "cityhall",
+            "paragraph": 2,
+            "raw": "3,050",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "cityhall",
+            "paragraph": 2,
+            "raw": "$250,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "cityhall",
+            "paragraph": 2,
+            "raw": "35,400",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "cityhall",
+            "paragraph": 2,
+            "raw": "37,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "buses",
+            "paragraph": 2,
+            "raw": "$1 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "drc",
+            "paragraph": 3,
+            "raw": "911",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "drc",
+            "paragraph": 5,
+            "raw": "$1,292,017",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "drc",
+            "paragraph": 5,
+            "raw": "$1,079,750",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 2,
+            "raw": "81",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 3,
+            "raw": "$167,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 4,
+            "raw": "$15,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 5,
+            "raw": "$60,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 5,
+            "raw": "$80,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 7,
+            "raw": "$500,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pilot",
+            "paragraph": 12,
+            "raw": "81",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "council",
+            "paragraph": 0,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-09-21": {
+      "published": {
+        "counts": {
+          "numbers": 25,
+          "votes": 0,
+          "smallCounts": 1,
+          "derived": 0,
+          "notLinked": 25,
+          "noTranscript": 0,
+          "checked": 0,
+          "exact": 0,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": null,
+        "tracedStrict": null,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "pension",
+              "number": "4.5 percent",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "pension",
+              "number": "$700,000",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "utility",
+              "number": "10,800",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "utility",
+              "number": "$20 million",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "utility",
+              "number": "21",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "utility",
+              "number": "$100 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "utility",
+              "number": "$150 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$400,000",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$3",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$4",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$1.5 million",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$14,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "parking",
+              "number": "$15,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "80 percent",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "75",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "$1.4 million",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "70",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "$2.8 million",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "insurance",
+              "number": "50 percent",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "dispatch",
+              "number": "911",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "planning",
+              "number": "24",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "thisweek",
+              "number": "$20,000",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "thisweek",
+              "number": "45",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "thisweek",
+              "number": "45",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "thisweek",
+              "number": "$25,000",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "pension",
+            "paragraph": 0,
+            "raw": "4.5 percent",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "pension",
+            "paragraph": 3,
+            "raw": "$700,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "utility",
+            "paragraph": 1,
+            "raw": "10,800",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "utility",
+            "paragraph": 1,
+            "raw": "$20 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "utility",
+            "paragraph": 1,
+            "raw": "21",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "utility",
+            "paragraph": 2,
+            "raw": "$100 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "utility",
+            "paragraph": 2,
+            "raw": "$150 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 0,
+            "raw": "$400,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 0,
+            "raw": "$3",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 0,
+            "raw": "$4",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 0,
+            "raw": "$1.5 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 1,
+            "raw": "$14,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "parking",
+            "paragraph": 1,
+            "raw": "$15,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "80 percent",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "75",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "$1.4 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "70",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "$2.8 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "insurance",
+            "paragraph": 0,
+            "raw": "50 percent",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "dispatch",
+            "paragraph": 0,
+            "raw": "911",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "planning",
+            "paragraph": 0,
+            "raw": "24",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "thisweek",
+            "paragraph": 2,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "thisweek",
+            "paragraph": 5,
+            "raw": "45",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "thisweek",
+            "paragraph": 5,
+            "raw": "45",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "thisweek",
+            "paragraph": 5,
+            "raw": "$25,000",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-09-28": {
+      "published": {
+        "counts": {
+          "numbers": 26,
+          "votes": 0,
+          "smallCounts": 6,
+          "derived": 0,
+          "notLinked": 4,
+          "noTranscript": 0,
+          "checked": 22,
+          "exact": 11,
+          "rounded": 1,
+          "unitDropped": 1,
+          "elsewhere": 6,
+          "notFound": 3,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.591,
+        "tracedStrict": 0.545,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "sidewalks",
+              "number": "60",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "cpa",
+              "number": "$4,160",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "cpa",
+              "number": "$1.34 million",
+              "paragraph": 3,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "playgrounds",
+              "number": "$35 million",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "179",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "2,600",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "46.5",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "humanrights",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (1100s)"
+            },
+            {
+              "story": "cpa",
+              "number": "$100,000",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (354s)"
+            },
+            {
+              "story": "cpa",
+              "number": "$29.43",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (4257s)"
+            },
+            {
+              "story": "cpa",
+              "number": "$1.5 million",
+              "paragraph": 3,
+              "why": "matched only with the unit unsaid"
+            },
+            {
+              "story": "playgrounds",
+              "number": "$1,170",
+              "paragraph": 4,
+              "why": "heard elsewhere in the recording (5373s)"
+            },
+            {
+              "story": "enon",
+              "number": "35",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (5399s)"
+            },
+            {
+              "story": "streets",
+              "number": "76",
+              "paragraph": 5,
+              "why": "heard elsewhere in the recording (2485s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "crypto",
+            "paragraph": 1,
+            "raw": "30",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "crypto",
+            "paragraph": 1,
+            "raw": "$300",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "sidewalks",
+            "paragraph": 1,
+            "raw": "60",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "address",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 1100
+          },
+          {
+            "story": "cpa",
+            "paragraph": 1,
+            "raw": "1 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 1,
+            "raw": "$100,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 354
+          },
+          {
+            "story": "cpa",
+            "paragraph": 1,
+            "raw": "1 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 1,
+            "raw": "$4,160",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 1,
+            "raw": "$29.43",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 4257
+          },
+          {
+            "story": "cpa",
+            "paragraph": 3,
+            "raw": "$2.46 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 3,
+            "raw": "$1.34 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 3,
+            "raw": "$1.5 million",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 4,
+            "raw": "$12 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 4,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 4,
+            "raw": "$825,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 4,
+            "raw": "130",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "cpa",
+            "paragraph": 4,
+            "raw": "$1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "playgrounds",
+            "paragraph": 1,
+            "raw": "$35 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "playgrounds",
+            "paragraph": 4,
+            "raw": "$1,170",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 5373
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "2,600",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "35",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 5399
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "46.5",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "streets",
+            "paragraph": 3,
+            "raw": "$5,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "streets",
+            "paragraph": 5,
+            "raw": "76",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 2485
+          }
+        ]
+      }
+    },
+    "2026-10-05": {
+      "draft": {
+        "counts": {
+          "numbers": 35,
+          "votes": 0,
+          "smallCounts": 20,
+          "derived": 0,
+          "notLinked": 26,
+          "noTranscript": 3,
+          "checked": 6,
+          "exact": 5,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 1,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.833,
+        "tracedStrict": 0.833,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "varian",
+              "number": "850",
+              "paragraph": 2,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "mcas",
+              "number": "165",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "177",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "93%",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "95%",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "179",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "2,600",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "60%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "40%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "22",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "12%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "60%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "281",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "367",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "1.5",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "65",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "$100",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "60",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "978",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "921",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "6053",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "30",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "30",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "978",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "605",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "2346",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$400",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "50",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "3,200",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "850",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "165",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "177",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "93%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "95%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "2,600",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "60%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "40%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "22",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "12%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "60%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "281",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "367",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "1.5",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 2,
+            "raw": "65",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 0,
+            "raw": "$100",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 0,
+            "raw": "60",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "978",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "921",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "6053",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "$13,500",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "$10,000",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "300",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "agenda",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "978",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "605",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "2346",
+            "status": "unlinked, no document"
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 33,
+          "votes": 0,
+          "smallCounts": 22,
+          "derived": 0,
+          "notLinked": 26,
+          "noTranscript": 3,
+          "checked": 4,
+          "exact": 3,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 1,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.75,
+        "tracedStrict": 0.75,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "varian",
+              "number": "850",
+              "paragraph": 2,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "mcas",
+              "number": "165",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "177",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "93%",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "mcas",
+              "number": "95%",
+              "paragraph": 12,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "179",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "2,600",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "60%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "40%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "22",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "12%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "60%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "281",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "367",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "enon",
+              "number": "1.5",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "65",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "$100",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "60",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "978",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "921",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "6053",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "30",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "trees",
+              "number": "30",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "978",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "605",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "agenda",
+              "number": "2346",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "50",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "3,200",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "varian",
+            "paragraph": 2,
+            "raw": "850",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "165",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "177",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "93%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "mcas",
+            "paragraph": 12,
+            "raw": "95%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "2,600",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "60%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "40%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "22",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "12%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "60%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "281",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "367",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "1.5",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 2,
+            "raw": "65",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 0,
+            "raw": "$100",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 0,
+            "raw": "60",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "978",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "921",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 1,
+            "raw": "6053",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "trees",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "$13,500",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "$10,000",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "oversight",
+            "paragraph": 2,
+            "raw": "300",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "agenda",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "978",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "605",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "agenda",
+            "paragraph": 3,
+            "raw": "2346",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-10-12": {
+      "draft": {
+        "counts": {
+          "numbers": 18,
+          "votes": 0,
+          "smallCounts": 6,
+          "derived": 0,
+          "notLinked": 10,
+          "noTranscript": 0,
+          "checked": 8,
+          "exact": 5,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 3,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.625,
+        "tracedStrict": 0.625,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "lynchpark",
+              "number": "$5 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$325,375",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$179,385",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$45,000",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "658",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "25",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "how-it-works",
+              "number": "21",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "how-it-works",
+              "number": "45",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "lynchpark",
+              "number": "$430,456",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (1553s)"
+            },
+            {
+              "story": "decided",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (3222s)"
+            },
+            {
+              "story": "decided",
+              "number": "$25,300",
+              "paragraph": 2,
+              "why": "heard elsewhere in the recording (1577s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "lynchpark",
+            "paragraph": 0,
+            "raw": "$430,456",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 1553
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 1,
+            "raw": "80%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 1,
+            "raw": "20%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 2,
+            "raw": "$5 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$325,375",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$179,385",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$45,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 1,
+            "raw": "658",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 1,
+            "raw": "25",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "decided",
+            "paragraph": 0,
+            "raw": "60",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 3222
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$2,143,333",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$600,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$25,300",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 1577
+          },
+          {
+            "story": "how-it-works",
+            "paragraph": 1,
+            "raw": "21",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "how-it-works",
+            "paragraph": 5,
+            "raw": "45",
+            "status": "unlinked, no document"
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 24,
+          "votes": 0,
+          "smallCounts": 5,
+          "derived": 0,
+          "notLinked": 16,
+          "noTranscript": 0,
+          "checked": 8,
+          "exact": 5,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 3,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.625,
+        "tracedStrict": 0.625,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "lynchpark",
+              "number": "$325,375",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$179,385",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$45,000",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "658",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "datacenters",
+              "number": "25",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "statehouse",
+              "number": "60",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "statehouse",
+              "number": "65",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "statehouse",
+              "number": "65",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "statehouse",
+              "number": "70",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "how-it-works",
+              "number": "21",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "how-it-works",
+              "number": "45",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "lynchpark",
+              "number": "80%",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "lynchpark",
+              "number": "$430,456",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (1553s)"
+            },
+            {
+              "story": "decided",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (3222s)"
+            },
+            {
+              "story": "decided",
+              "number": "$25,300",
+              "paragraph": 2,
+              "why": "heard elsewhere in the recording (1577s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "lynchpark",
+            "paragraph": 0,
+            "raw": "$430,456",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 1553
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 1,
+            "raw": "80%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 1,
+            "raw": "20%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$325,375",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$179,385",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynchpark",
+            "paragraph": 4,
+            "raw": "$45,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 2,
+            "raw": "658",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 2,
+            "raw": "25",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "decided",
+            "paragraph": 0,
+            "raw": "60",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 3222
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$2,143,333",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$600,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "decided",
+            "paragraph": 2,
+            "raw": "$25,300",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 1577
+          },
+          {
+            "story": "statehouse",
+            "paragraph": 1,
+            "raw": "60",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "statehouse",
+            "paragraph": 1,
+            "raw": "65",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "statehouse",
+            "paragraph": 2,
+            "raw": "65",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "statehouse",
+            "paragraph": 2,
+            "raw": "70",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "how-it-works",
+            "paragraph": 1,
+            "raw": "21",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "how-it-works",
+            "paragraph": 4,
+            "raw": "45",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-10-19": {
+      "draft": {
+        "counts": {
+          "numbers": 8,
+          "votes": 2,
+          "smallCounts": 5,
+          "derived": 0,
+          "notLinked": 3,
+          "noTranscript": 0,
+          "checked": 5,
+          "exact": 1,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 4,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.2,
+        "tracedStrict": 0.2,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "$700,000",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "fees",
+              "number": "$115",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$350",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$346.50",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$693",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "flock",
+              "number": "$3,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "flock",
+              "number": "$12,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "flock",
+              "number": "30",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [
+            {
+              "story": "deficit",
+              "number": "$700,000",
+              "status": "stale note"
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 9,
+            "raw": "26",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$115",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$350",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$346.50",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$693",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 1,
+            "raw": "$3,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "flock",
+            "paragraph": 1,
+            "raw": "$12,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "flock",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "unlinked, no document"
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 11,
+          "votes": 1,
+          "smallCounts": 4,
+          "derived": 1,
+          "notLinked": 0,
+          "noTranscript": 3,
+          "checked": 7,
+          "exact": 1,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 5,
+          "notFoundCitesDoc": 1
+        },
+        "traced": 0.143,
+        "tracedStrict": 0.143,
+        "triage": {
+          "needsJames": [
+            {
+              "story": "deficit",
+              "number": "$700,000",
+              "paragraph": 6,
+              "why": "the digest's own estimate, not disclosed, and its inputs aren't recorded"
+            }
+          ],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "$160",
+              "paragraph": 11,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$115",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$350",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$346.50",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "fees",
+              "number": "$693",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "deficit",
+              "number": "4.5%",
+              "paragraph": 6,
+              "why": "not in the recording; paragraph cites a document"
+            }
+          ],
+          "derived": [
+            {
+              "story": "deficit",
+              "number": "$700,000",
+              "status": "math not recorded, undisclosed",
+              "paragraph": 6,
+              "method": "James's estimate (Nov 24, 2026): the difference between the projected FY2027 pension payment rising 4.5% and the payment held flat. The base payment he started from isn't recorded."
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "4.5%",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "$700,000",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "$160",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 12,
+            "raw": "26",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$115",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$350",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$346.50",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "fees",
+            "paragraph": 1,
+            "raw": "$693",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 1,
+            "raw": "$3,000",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 1,
+            "raw": "$12,000",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 2,
+            "raw": "30",
+            "status": "no transcript",
+            "how": null,
+            "at": null
+          }
+        ]
+      }
+    },
+    "2026-10-26": {
+      "draft": {
+        "counts": {
+          "numbers": 20,
+          "votes": 0,
+          "smallCounts": 1,
+          "derived": 0,
+          "notLinked": 2,
+          "noTranscript": 0,
+          "checked": 18,
+          "exact": 15,
+          "rounded": 0,
+          "unitDropped": 1,
+          "elsewhere": 1,
+          "notFound": 1,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.889,
+        "tracedStrict": 0.833,
+        "triage": {
+          "needsJames": [
+            {
+              "story": "coastguard",
+              "number": "16",
+              "why": "in the summary line but not in the story's body"
+            },
+            {
+              "story": "top summary",
+              "number": "16",
+              "why": "in the top summary but not in any story"
+            }
+          ],
+          "claudeToFix": [
+            {
+              "story": "coastguard",
+              "number": "5.36",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "coastguard",
+              "number": "60",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "deficit",
+              "number": "$5.50",
+              "paragraph": 4,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "deficit",
+              "number": "30%",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (1504s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1 million",
+              "paragraph": 6,
+              "why": "matched only with the unit unsaid"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "coastguard",
+            "paragraph": 1,
+            "raw": "5.36",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "coastguard",
+            "paragraph": 4,
+            "raw": "60",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "80%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "50%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "20%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "30%",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 1504
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$1",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$2",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "180",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$7",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$5.50",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$7",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$5",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$13",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "$1 million",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "$2 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 4,
+            "raw": "30",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 7,
+            "raw": "30",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "disabilities",
+            "paragraph": 2,
+            "raw": "$273",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 20,
+          "votes": 1,
+          "smallCounts": 4,
+          "derived": 0,
+          "notLinked": 8,
+          "noTranscript": 0,
+          "checked": 12,
+          "exact": 8,
+          "rounded": 0,
+          "unitDropped": 1,
+          "elsewhere": 1,
+          "notFound": 2,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.75,
+        "tracedStrict": 0.667,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "coastguard",
+              "number": "5.36",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "deficit",
+              "number": "$5.50",
+              "paragraph": 4,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "council",
+              "number": "$20,000",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "paradise",
+              "number": "$950,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "paradise",
+              "number": "1,000",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "deficit",
+              "number": "70%",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (2386s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1 million",
+              "paragraph": 1,
+              "why": "matched only with the unit unsaid"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "coastguard",
+            "paragraph": 1,
+            "raw": "5.36",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "80%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "70%",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 2386
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "50%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$1 million",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$2 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$1",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$2",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "180",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$7",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$5.50",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "flock",
+            "paragraph": 3,
+            "raw": "30",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "council",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "paradise",
+            "paragraph": 1,
+            "raw": "$950,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "paradise",
+            "paragraph": 1,
+            "raw": "1,000",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-11-02": {
+      "draft": {
+        "counts": {
+          "numbers": 35,
+          "votes": 5,
+          "smallCounts": 4,
+          "derived": 0,
+          "notLinked": 21,
+          "noTranscript": 0,
+          "checked": 14,
+          "exact": 14,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 1,
+        "tracedStrict": 1,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "lynch",
+              "number": "$430,456",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "80%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "20%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "$107,614",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "$538,070",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "50%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "90%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "2,600",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "179",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "60%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "40%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "12%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "60%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "75%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "90%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 3,
+            "raw": "281",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 3,
+            "raw": "367",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 6,
+            "raw": "190",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 6,
+            "raw": "68",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$430,456",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "80%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "20%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$107,614",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$538,070",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "50%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "90%",
+            "status": "unlinked, no document"
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 53,
+          "votes": 6,
+          "smallCounts": 11,
+          "derived": 0,
+          "notLinked": 38,
+          "noTranscript": 0,
+          "checked": 15,
+          "exact": 12,
+          "rounded": 2,
+          "unitDropped": 0,
+          "elsewhere": 1,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.933,
+        "tracedStrict": 0.933,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "lynch",
+              "number": "$430,456",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "80%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "20%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "$107,614",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "$538,070",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "50%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "lynch",
+              "number": "90%",
+              "paragraph": 0,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "lynch",
+              "number": "$1.45 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "datacenters",
+              "number": "25",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (254s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "2,600",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "179",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "60%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "40%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "12%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "60%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "100",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "90%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "75%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 3,
+            "raw": "281",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 3,
+            "raw": "367",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 3,
+            "raw": "1.5",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 6,
+            "raw": "730",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 12,
+            "raw": "281",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 12,
+            "raw": "367",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "datacenters",
+            "paragraph": 1,
+            "raw": "25",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 254
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$430,456",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "80%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "20%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$107,614",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "$538,070",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "50%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "lynch",
+            "paragraph": 0,
+            "raw": "90%",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-11-09": {
+      "draft": {
+        "counts": {
+          "numbers": 50,
+          "votes": 1,
+          "smallCounts": 7,
+          "derived": 0,
+          "notLinked": 47,
+          "noTranscript": 0,
+          "checked": 3,
+          "exact": 1,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 2,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.333,
+        "tracedStrict": 0.333,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "boulder",
+              "number": "40",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "32",
+              "paragraph": 1,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "160",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "268",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "75%",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "205",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "78.5%",
+              "paragraph": 3,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "election",
+              "number": "75.6%",
+              "paragraph": 3,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "election",
+              "number": "59.1%",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "56.4%",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "65.0%",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "60.9%",
+              "paragraph": 5,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "44.8%",
+              "paragraph": 6,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "47.9%",
+              "paragraph": 6,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "67%",
+              "paragraph": 7,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "91%",
+              "paragraph": 16,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "council",
+              "number": "$107,614",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "election",
+              "number": "19,200",
+              "why": "hedged number in the summary line"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "boulder",
+            "paragraph": 1,
+            "raw": "40",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 1,
+            "raw": "55",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 1,
+            "raw": "32",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 2,
+            "raw": "160",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 3,
+            "raw": "268",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 4,
+            "raw": "75%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 4,
+            "raw": "300",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 5,
+            "raw": "205",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 5,
+            "raw": "55",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 3,
+            "raw": "78.5%",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "election",
+            "paragraph": 3,
+            "raw": "75.6%",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "election",
+            "paragraph": 3,
+            "raw": "3%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "election",
+            "paragraph": 4,
+            "raw": "59.1%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 4,
+            "raw": "56.4%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 5,
+            "raw": "65.0%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 5,
+            "raw": "60.9%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 6,
+            "raw": "44.8%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 6,
+            "raw": "47.9%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 7,
+            "raw": "75%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 7,
+            "raw": "67%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 16,
+            "raw": "91%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 16,
+            "raw": "99%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "council",
+            "paragraph": 2,
+            "raw": "$107,614",
+            "status": "unlinked, no document"
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 26,
+          "votes": 1,
+          "smallCounts": 3,
+          "derived": 0,
+          "notLinked": 26,
+          "noTranscript": 0,
+          "checked": 0,
+          "exact": 0,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 0,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": null,
+        "tracedStrict": null,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "boulder",
+              "number": "40",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "160",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "boulder",
+              "number": "268",
+              "paragraph": 4,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "election",
+              "number": "50%",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "election",
+              "number": "19,200",
+              "why": "hedged number in the summary line"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "boulder",
+            "paragraph": 2,
+            "raw": "40",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 2,
+            "raw": "55",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 3,
+            "raw": "160",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "boulder",
+            "paragraph": 4,
+            "raw": "268",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "election",
+            "paragraph": 2,
+            "raw": "50%",
+            "status": "unlinked, no document"
+          }
+        ]
+      }
+    },
+    "2026-11-16": {
+      "draft": {
+        "counts": {
+          "numbers": 12,
+          "votes": 6,
+          "smallCounts": 1,
+          "derived": 0,
+          "notLinked": 5,
+          "noTranscript": 0,
+          "checked": 7,
+          "exact": 5,
+          "rounded": 0,
+          "unitDropped": 0,
+          "elsewhere": 2,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.714,
+        "tracedStrict": 0.714,
+        "triage": {
+          "needsJames": [
+            {
+              "story": "deficit",
+              "number": "$1.6 million",
+              "why": "hedged number in the headline"
+            }
+          ],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "4.5%",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "humanrights",
+              "number": "$62,621",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (7063s)"
+            },
+            {
+              "story": "humanrights",
+              "number": "$20,000",
+              "paragraph": 4,
+              "why": "heard elsewhere in the recording (1151s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 0,
+            "raw": "$1,560,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 0,
+            "raw": "$1.5 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "4.5%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 0,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 0,
+            "raw": "$62,621",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 7063
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 2,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 4,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 1151
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 5,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 18,
+          "votes": 5,
+          "smallCounts": 5,
+          "derived": 0,
+          "notLinked": 9,
+          "noTranscript": 0,
+          "checked": 9,
+          "exact": 4,
+          "rounded": 2,
+          "unitDropped": 0,
+          "elsewhere": 3,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.667,
+        "tracedStrict": 0.667,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "$3.9 million",
+              "paragraph": 2,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "deficit",
+              "number": "4.5%",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "humanrights",
+              "number": "$20,000",
+              "paragraph": 6,
+              "why": "heard elsewhere in the recording (1151s)"
+            },
+            {
+              "story": "humanrights",
+              "number": "$62,621",
+              "paragraph": 15,
+              "why": "heard elsewhere in the recording (7063s)"
+            },
+            {
+              "story": "humanrights",
+              "number": "$20,000",
+              "paragraph": 15,
+              "why": "heard elsewhere in the recording (1151s)"
+            }
+          ],
+          "derived": [],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 0,
+            "raw": "$1,560,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 0,
+            "raw": "$1.5 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$3.9 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "4.5%",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 0,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$62,621",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$62,621",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 3,
+            "raw": "$62,621",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 6,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 1151
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 8,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 8,
+            "raw": "$62,621",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 15,
+            "raw": "$62,621",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 7063
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 15,
+            "raw": "$20,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 1151
+          }
+        ]
+      }
+    },
+    "2026-11-23": {
+      "draft": {
+        "counts": {
+          "numbers": 50,
+          "votes": 3,
+          "smallCounts": 7,
+          "derived": 3,
+          "notLinked": 8,
+          "noTranscript": 0,
+          "checked": 39,
+          "exact": 28,
+          "rounded": 4,
+          "unitDropped": 0,
+          "elsewhere": 6,
+          "notFound": 0,
+          "notFoundCitesDoc": 1
+        },
+        "traced": 0.821,
+        "tracedStrict": 0.821,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "$5.5 million",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "schools",
+              "number": "$1.63 million",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "standley",
+              "number": "$3.5 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "schools",
+              "number": "$837,000",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "deficit",
+              "number": "3%",
+              "paragraph": 8,
+              "why": "heard elsewhere in the recording (31s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$15 million",
+              "paragraph": 8,
+              "why": "heard elsewhere in the recording (2369s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1.2 million",
+              "paragraph": 9,
+              "why": "heard elsewhere in the recording (1381s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1.5 million",
+              "paragraph": 11,
+              "why": "heard elsewhere in the recording (1428s)"
+            },
+            {
+              "story": "standley",
+              "number": "2.2",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (7642s)"
+            },
+            {
+              "story": "schools",
+              "number": "22%",
+              "paragraph": 1,
+              "why": "not in the recording; paragraph cites a document"
+            },
+            {
+              "story": "enon",
+              "number": "179",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (298s)"
+            }
+          ],
+          "derived": [
+            {
+              "story": "deficit",
+              "number": "$4.16 million",
+              "status": "math checks",
+              "paragraph": 4,
+              "result": 4157807,
+              "precision": "about",
+              "obvious": true,
+              "disclosed": false,
+              "unsourced": []
+            },
+            {
+              "story": "deficit",
+              "number": "$2.18 million",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 2180060,
+              "precision": "about",
+              "obvious": true,
+              "disclosed": false,
+              "unsourced": []
+            },
+            {
+              "story": "deficit",
+              "number": "$860,000",
+              "status": "math checks",
+              "paragraph": 6,
+              "result": 859216,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": []
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$1,628,672",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$1.56 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$3.9 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$5.5 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$3.9 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$4.16 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$2,407,096",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "18.82",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "26",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$1,750,711",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$2.18 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1,480,060",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1.95 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1.25 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$700,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "$860,000",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 7,
+            "raw": "$1.63 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 7,
+            "raw": "$100,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 8,
+            "raw": "3%",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 31
+          },
+          {
+            "story": "deficit",
+            "paragraph": 8,
+            "raw": "$15 million",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 2369
+          },
+          {
+            "story": "deficit",
+            "paragraph": 9,
+            "raw": "$1.2 million",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 1381
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "$1.5 million",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 1428
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "17%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "23%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 12,
+            "raw": "$15 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 13,
+            "raw": "4.8%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 13,
+            "raw": "7%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 14,
+            "raw": "$1.63 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "4.38",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "2.2",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 7642
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "50",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 3,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 3,
+            "raw": "$3.5 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 3,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 5,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$837,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$3,822,975",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$4.6 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "22%",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 3,
+            "raw": "$1.63 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 298
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "90",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "65",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 51,
+          "votes": 5,
+          "smallCounts": 7,
+          "derived": 3,
+          "notLinked": 8,
+          "noTranscript": 0,
+          "checked": 40,
+          "exact": 29,
+          "rounded": 4,
+          "unitDropped": 0,
+          "elsewhere": 6,
+          "notFound": 0,
+          "notFoundCitesDoc": 1
+        },
+        "traced": 0.825,
+        "tracedStrict": 0.825,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "deficit",
+              "number": "$5.5 million",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            },
+            {
+              "story": "schools",
+              "number": "$1.63 million",
+              "paragraph": 3,
+              "why": "paragraph has no recording link and no document: cite a source or add a derivation note"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "standley",
+              "number": "$3.5 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "schools",
+              "number": "$837,000",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "deficit",
+              "number": "3%",
+              "paragraph": 8,
+              "why": "heard elsewhere in the recording (31s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$15 million",
+              "paragraph": 8,
+              "why": "heard elsewhere in the recording (2369s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1.2 million",
+              "paragraph": 9,
+              "why": "heard elsewhere in the recording (1381s)"
+            },
+            {
+              "story": "deficit",
+              "number": "$1.5 million",
+              "paragraph": 11,
+              "why": "heard elsewhere in the recording (1428s)"
+            },
+            {
+              "story": "standley",
+              "number": "2.2",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (7642s)"
+            },
+            {
+              "story": "schools",
+              "number": "22%",
+              "paragraph": 1,
+              "why": "not in the recording; paragraph cites a document"
+            },
+            {
+              "story": "enon",
+              "number": "179",
+              "paragraph": 0,
+              "why": "heard elsewhere in the recording (298s)"
+            }
+          ],
+          "derived": [
+            {
+              "story": "deficit",
+              "number": "$4.16 million",
+              "status": "math checks",
+              "paragraph": 4,
+              "result": 4157807,
+              "precision": "about",
+              "obvious": true,
+              "disclosed": false,
+              "unsourced": []
+            },
+            {
+              "story": "deficit",
+              "number": "$2.18 million",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 2180060,
+              "precision": "about",
+              "obvious": true,
+              "disclosed": false,
+              "unsourced": []
+            },
+            {
+              "story": "deficit",
+              "number": "$860,000",
+              "status": "math checks",
+              "paragraph": 6,
+              "result": 859216,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": []
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$1,628,672",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 1,
+            "raw": "$1.56 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$7.1 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 2,
+            "raw": "$3.9 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$5.5 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 3,
+            "raw": "$3.9 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$4.16 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$2,407,096",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "18.82",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "26",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 4,
+            "raw": "$1,750,711",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$2.18 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1,480,060",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1.95 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$1.25 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 5,
+            "raw": "$700,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 6,
+            "raw": "$860,000",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 7,
+            "raw": "$1.63 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 7,
+            "raw": "$100,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 8,
+            "raw": "3%",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 31
+          },
+          {
+            "story": "deficit",
+            "paragraph": 8,
+            "raw": "$15 million",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 2369
+          },
+          {
+            "story": "deficit",
+            "paragraph": 9,
+            "raw": "$1.2 million",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 1381
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "$1.5 million",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 1428
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "17%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 11,
+            "raw": "23%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 12,
+            "raw": "$15 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 13,
+            "raw": "4.8%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 13,
+            "raw": "7%",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "deficit",
+            "paragraph": 14,
+            "raw": "$1.63 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "4.38",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "2.2",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 7642
+          },
+          {
+            "story": "standley",
+            "paragraph": 0,
+            "raw": "50",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 4,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 4,
+            "raw": "$3.5 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 4,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "standley",
+            "paragraph": 6,
+            "raw": "$3 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$837,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$3,822,975",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "$4.6 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 1,
+            "raw": "22%",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "schools",
+            "paragraph": 3,
+            "raw": "$1.63 million",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "enon",
+            "paragraph": 0,
+            "raw": "179",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 298
+          },
+          {
+            "story": "enon",
+            "paragraph": 1,
+            "raw": "451",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "90",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "enon",
+            "paragraph": 2,
+            "raw": "65",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          }
+        ]
+      }
+    },
+    "2026-11-30": {
+      "draft": {
+        "counts": {
+          "numbers": 16,
+          "votes": 4,
+          "smallCounts": 1,
+          "derived": 0,
+          "notLinked": 0,
+          "noTranscript": 0,
+          "checked": 16,
+          "exact": 2,
+          "rounded": 1,
+          "unitDropped": 1,
+          "elsewhere": 10,
+          "notFound": 2,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.25,
+        "tracedStrict": 0.188,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "taxbill",
+              "number": "$960",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "-2.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.4%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "-1.6%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.6%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.8%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$119.7 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$108.0 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$27.4 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$1.18",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$140.8 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$852,165",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "4.3 percent",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.3%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10.80",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "-0.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$9,200",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$370",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$11.96",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$116",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$990",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10,190",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$12.1 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$817,185",
+              "paragraph": 5,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            },
+            {
+              "story": "council",
+              "number": "$1.2 million",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "council",
+              "number": "$1.2 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10.81",
+              "paragraph": 2,
+              "why": "heard elsewhere in the recording (4376s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "$1,000",
+              "paragraph": 2,
+              "why": "matched only with the unit unsaid"
+            },
+            {
+              "story": "taxbill",
+              "number": "$20.98",
+              "paragraph": 2,
+              "why": "heard elsewhere in the recording (2201s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "$11.99",
+              "paragraph": 2,
+              "why": "heard elsewhere in the recording (4376s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "1,000",
+              "paragraph": 5,
+              "why": "heard elsewhere in the recording (2936s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "1,000",
+              "paragraph": 5,
+              "why": "heard elsewhere in the recording (2936s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10.81",
+              "paragraph": 5,
+              "why": "heard elsewhere in the recording (4376s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "$8,834",
+              "paragraph": 5,
+              "why": "heard elsewhere in the recording (3449s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "30",
+              "paragraph": 6,
+              "why": "heard elsewhere in the recording (113s)"
+            },
+            {
+              "story": "council",
+              "number": "$107,614",
+              "paragraph": 3,
+              "why": "heard elsewhere in the recording (4866s)"
+            },
+            {
+              "story": "council",
+              "number": "$430,456",
+              "paragraph": 3,
+              "why": "heard elsewhere in the recording (6692s)"
+            }
+          ],
+          "derived": [
+            {
+              "story": "taxbill",
+              "number": "$960",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "-2.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.4%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "-1.6%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.6%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.8%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$119.7 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$108.0 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$27.4 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$1.18",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$140.8 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$852,165",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "4.3 percent",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.3%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10.80",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "-0.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$9,200",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$370",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$11.96",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$116",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$990",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10,190",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$12.1 million",
+              "status": "stale note"
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "taxbill",
+            "paragraph": 2,
+            "raw": "$10.81",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 4376
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 2,
+            "raw": "$1,000",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 2,
+            "raw": "$20.98",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 2201
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 2,
+            "raw": "$11.99",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 4376
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 2,
+            "raw": "$11.75 million",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 3,
+            "raw": "1.75",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 3,
+            "raw": "1.75",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 5,
+            "raw": "1,000",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 2936
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 5,
+            "raw": "$817,185",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 5,
+            "raw": "1,000",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 2936
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 5,
+            "raw": "$10.81",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 4376
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 5,
+            "raw": "$8,834",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 3449
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "30",
+            "status": "elsewhere",
+            "how": "exact",
+            "at": 113
+          },
+          {
+            "story": "council",
+            "paragraph": 1,
+            "raw": "$1.2 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "council",
+            "paragraph": 3,
+            "raw": "$107,614",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 4866
+          },
+          {
+            "story": "council",
+            "paragraph": 3,
+            "raw": "$430,456",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 6692
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 35,
+          "votes": 3,
+          "smallCounts": 1,
+          "derived": 15,
+          "notLinked": 11,
+          "noTranscript": 0,
+          "checked": 9,
+          "exact": 0,
+          "rounded": 0,
+          "unitDropped": 1,
+          "elsewhere": 4,
+          "notFound": 1,
+          "notFoundCitesDoc": 3
+        },
+        "traced": 0.111,
+        "tracedStrict": 0,
+        "triage": {
+          "needsJames": [],
+          "claudeToFix": [
+            {
+              "story": "taxbill",
+              "number": "-2.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.4%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "-1.6%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.6%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.8%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$119.7 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$108.0 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$27.4 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$140.8 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.3%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "-0.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxbill",
+              "number": "$12.1 million",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "council",
+              "number": "$1.2 million",
+              "paragraph": 1,
+              "why": "no source found: add a derivation note, or cite the document it came from"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "taxbill",
+              "number": "$11.75 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "council",
+              "number": "$1.2 million",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "taxbill",
+              "number": "$100,000",
+              "paragraph": 6,
+              "why": "heard elsewhere in the recording (264s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "2.5 percent",
+              "paragraph": 9,
+              "why": "not in the recording; paragraph cites a document"
+            },
+            {
+              "story": "taxbill",
+              "number": "78.1 percent",
+              "paragraph": 9,
+              "why": "not in the recording; paragraph cites a document"
+            },
+            {
+              "story": "taxbill",
+              "number": "79.75 percent",
+              "paragraph": 9,
+              "why": "heard elsewhere in the recording (2389s)"
+            },
+            {
+              "story": "taxbill",
+              "number": "88.5 percent",
+              "paragraph": 9,
+              "why": "not in the recording; paragraph cites a document"
+            },
+            {
+              "story": "taxbill",
+              "number": "$1 million",
+              "paragraph": 10,
+              "why": "matched only with the unit unsaid"
+            },
+            {
+              "story": "council",
+              "number": "$107,614",
+              "paragraph": 3,
+              "why": "heard elsewhere in the recording (4866s)"
+            },
+            {
+              "story": "council",
+              "number": "$430,456",
+              "paragraph": 3,
+              "why": "heard elsewhere in the recording (6692s)"
+            }
+          ],
+          "derived": [
+            {
+              "story": "taxbill",
+              "number": "$960",
+              "status": "math checks",
+              "paragraph": 2,
+              "result": 964.2782999999997,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": []
+            },
+            {
+              "story": "taxbill",
+              "number": "-2.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.4%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "-1.6%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+6.6%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.8%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$119.7 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$108.0 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$27.4 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$1.18",
+              "status": "math checks",
+              "paragraph": 2,
+              "result": 1.1799999999999997,
+              "precision": "as written",
+              "obvious": true,
+              "disclosed": true,
+              "unsourced": []
+            },
+            {
+              "story": "taxbill",
+              "number": "$140.8 million",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$852,165",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 852165.288966725,
+              "precision": "as written",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": []
+            },
+            {
+              "story": "taxbill",
+              "number": "4.3 percent",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 4.280583829454154,
+              "precision": "as written",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$7,298,795,700",
+                "8,565",
+                "100"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.3%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$10.80",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 10.796139069712666,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "1.025"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "-0.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$9,200",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 9200.094970066644,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$7,298,795,700",
+                "8,565",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "1.75",
+                "$1,350,167,685",
+                "$11,771,131,523",
+                "$10,420,963,838"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "+4.1%",
+              "status": "stale note"
+            },
+            {
+              "story": "taxbill",
+              "number": "$370",
+              "status": "math checks",
+              "paragraph": 5,
+              "result": 366.09497006664424,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$7,298,795,700",
+                "8,565",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "1.75",
+                "$1,350,167,685",
+                "$11,771,131,523",
+                "$10,420,963,838",
+                "$8,834"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "$11.96",
+              "status": "math checks",
+              "paragraph": 7,
+              "result": 11.958134789332945,
+              "precision": "as written",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$135,423,575",
+                "1.025",
+                "$1,951,613"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "$116",
+              "status": "math checks",
+              "paragraph": 6,
+              "result": 116.1995719620279,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "$11,771,131,523",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "1.75",
+                "$1,350,167,685",
+                "$11,771,131,523",
+                "$10,420,963,838",
+                "100"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "$990",
+              "status": "math checks",
+              "paragraph": 6,
+              "result": 990.2124181883127,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$7,298,795,700",
+                "8,565",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "$11,771,131,523",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "1.75",
+                "$1,350,167,685",
+                "$11,771,131,523",
+                "$10,420,963,838"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "$10,190",
+              "status": "math checks",
+              "paragraph": 6,
+              "result": 10190.307388254958,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": [
+                "$7,298,795,700",
+                "8,565",
+                "$135,423,575",
+                "1.025",
+                "$1,951,613",
+                "$11,771,131,523"
+              ]
+            },
+            {
+              "story": "taxbill",
+              "number": "$12.1 million",
+              "status": "stale note"
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "$116",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "$100,000",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 264
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "$990",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "$852,165",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 6,
+            "raw": "$10,190",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 9,
+            "raw": "2.5 percent",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 9,
+            "raw": "78.1 percent",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 9,
+            "raw": "79.75 percent",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 2389
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 9,
+            "raw": "88.5 percent",
+            "status": "not found, paragraph cites a document",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxbill",
+            "paragraph": 10,
+            "raw": "$1 million",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "council",
+            "paragraph": 1,
+            "raw": "$1.2 million",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "council",
+            "paragraph": 3,
+            "raw": "$107,614",
+            "status": "elsewhere",
+            "how": "unit dropped",
+            "at": 4866
+          },
+          {
+            "story": "council",
+            "paragraph": 3,
+            "raw": "$430,456",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 6692
+          }
+        ]
+      }
+    }
+  }
+}

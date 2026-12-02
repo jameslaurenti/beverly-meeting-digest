@@ -1,0 +1,481 @@
+{
+  "commit": "0d196754036b760830d4e4642cfa5cd67d86d7d4",
+  "date": "2026-11-20T15:18:48-05:00",
+  "path": "app/experiments/beverly-digest-2026-11-23/page.tsx",
+  "number": 11,
+  "lede": "A year ago the city forecast a $7.1 million gap in next year's budget. This week the Council's budget analyst put it at $1.63 million and walked through what changed. Waring School's plan for four homes at 38 Standley St, which would take down a house dating to about 1700, drew calls to save it, including a letter from two councilors. The school budget is on track so far, bolstered by $837,000 in extra state special education money, while the School Committee put off its e-bike vote. And the Planning Board closed the hearing on 37 Enon St, with a vote set for December 15.",
+  "videos": {
+    "FFC1117": "3hMTOz6bOaU",
+    "PB1117": "Jit2sKWagGI",
+    "SC1118": "9ZdbtjyMF0M",
+    "COD1112": "z25KLRqt9gI"
+  },
+  "stories": [
+    {
+      "id": "deficit",
+      "eyebrow": "01 · City budget",
+      "headline": "Next year's budget gap: $1.63 million, down from last year's $7.1 million forecast",
+      "dek": "This year's city budget, FY2027, is balanced. Looking ahead to next year, the Council's budget analyst put the FY2028 gap at $1,628,672, down from last December's $7.1 million forecast, mostly because this year's budget closed a gap that forecast had carried forward. The figure leaves out the FEMA appeal, new union contracts and every Deficit Reduction Committee idea.",
+      "from": "Financial Forecast Committee · Tuesday, November 17",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "How the budget year works. Beverly's budget year runs from July 1 to June 30. This year, FY2027, started July 1 with a balanced budget: the Council closed that year's projected gap in June. “We are not in deficit,” Mayor Cahill told the committee. Each fall the Financial Forecast Committee looks one year ahead, to FY2028, which starts July 1, 2027, and estimates the gap the Mayor will have to close before presenting a budget to the Council next June.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 819
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "This year's estimate. That gap is now $1,628,672, the Council's budget analyst, Gerry Perry, told the committee. It is up from the $1.56 million councilors cited November 9, because the bill from the regional vocational school came in higher.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1347
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why it isn't $7.1 million. Last December's forecast put the FY2028 gap at $7.1 million (p. 11). That forecast stacks each year's unclosed gap onto the next, so its $7.1 million was built on FY2027's own forecast gap of $3.9 million. That gap arrived as predicted, and June's budget closed it. “We hit a bullseye,” Perry said. “It was a lousy bullseye.”",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1217
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Perry then walked through what has changed for FY2028 since last December, about $5.5 million in all. He measures each change by its effect on next year's budget, so these figures don't match this year's $3.9 million dollar for dollar:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Decisions in this year's budget (about $4.16 million): The trash fee increase as proposed by the Mayor and modified by the Council ($2,407,096) and department cuts of 18.82 full-time positions affecting 26 employees ($1,750,711).",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1418
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Revenue that beat last year's estimates (about $2.18 million): State aid came in $1,480,060 above projections, and new growth (taxes from new construction and newly taxable property) hit $1.95 million against the $1.25 million assumed ($700,000).",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1381
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Higher cost estimates, adding back about $860,000: Health insurance, state assessments and the vocational school went up; retirement costs went down. The net is the digest's arithmetic from Perry's totals.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1555
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Perry said $1.63 million is about 16 or 17 employees at about $100,000 each with benefits, and it “does not restore any of those 18 employees” cut this year. Councilor Houseman, who chairs the committee, called this “arguably the most challenging budget season the city has faced in the last 20 years.”",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 7520
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the number leaves out. New union contracts: the city's agreements end June 30, and the forecast assumes 3% raises. It also leaves out a final pension figure; keeping that payment level at about $15 million depends on a state letter due in December or January.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 2610
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The FEMA appeal. During COVID, the city billed FEMA for costs it expected to be reimbursed, mostly public safety: police who went with health inspectors to check masks and distancing in stores, and covering the shifts of police and firefighters who had symptoms. FEMA turned down about $1.2 million. The city's appeal was heard late this summer, and a decision is expected soon; the Mayor briefs the Council on Monday.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 1940
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Beverly isn't alone. FEMA turned down Holyoke's final appeal over about $218,000 in COVID-era costs in May (FEMA), and Chelsea is appealing a $3.2 million denial for food distribution (Chelsea Record). Since September 2020, FEMA's pandemic rules have covered police and security costs only when they supported a short list of eligible work, such as medical care, food and shelter (FEMA policy).",
+          "moments": [],
+          "documents": 3
+        },
+        {
+          "kind": "p",
+          "text": "If the city loses, Perry said the money must come from one of two reserves: free cash (leftover money from the prior year's books, which is down $1.5 million and already set aside for roads and sidewalks) or the stabilization fund, which he likened to a savings account. The Mayor said he has committed to the state to ask the Council for a stabilization transfer, which takes six of nine votes. The two reserves together are about 17% of the operating budget, within the city's policy of 13 to 23%, the Mayor said.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 2135
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The bill after that: school roofs. Six elementary schools have roofs and heating systems near the end of their life, the committee heard. They were renovated one a year starting with McKeown in 1998, so they are coming due together, and Centerville's roof is in the worst shape. Perry said some of those roofs could cost as much as $15 million each.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 6210
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Paying for projects that size usually means borrowing. The city spends about 4.8% of its budget on debt payments, Perry said, down from where it was about ten years ago. His own view is that it should be closer to 7%, though he acknowledged that money would come out of day-to-day services, and he worries there won't be room to borrow for the roofs and heating systems in the next three to five years. The state School Building Authority can pay a share of school repairs, and the superintendent plans to apply (see story 3).",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 6014
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Where the Deficit Reduction Committee fits. None of its ideas is in the $1.63 million. In October members sorted them by timing. Some could take effect within about a year: changing how much of health premiums the city pays for its workers and retirees, a different health plan, higher parking rates and new meters, and program fees. Others would take longer.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Changing the employee premium share has to be negotiated with the unions, whose contracts end as FY2028 begins. Members plan to bring their ideas to the full Council in January; the bigger ones (zoning, new growth, an override, selling city property) moved to late winter or spring (agenda). The Mayor builds the FY2028 budget over the spring and presents it in June. And new growth is certified by the state each fall, so “you're not going to know until next September what next year's growth is,” Perry said.",
+          "moments": [
+            {
+              "src": "FFC1117",
+              "s": 3159
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The analyst is changing, too. On October 27 the Council voted 9-0 to offer the budget analyst job to Catherine Foster, subject to reference checks and other hiring steps, with another candidate as its second choice, according to the meeting's draft minutes (p. 42). Perry offered to stay through the forecast to help with the transition. A special Council meeting on November 23 takes up the next steps.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "standley",
+      "eyebrow": "02 · Planning Board",
+      "headline": "Waring School's plan for 38 Standley St would take down a house from about 1700",
+      "dek": "Waring School's plan to divide 4.38 acres at 38 Standley St into four house lots would take down a First Period house dating to 1700 to 1720. Waring's engineer put restoration at about $3.5 million. Two Historic Beverly board members, speaking for themselves, showed an alternative that keeps the house, and Councilors St. Hilaire and Houseman wrote asking the board to save it. The hearing continues December 15.",
+      "from": "Planning Board · Tuesday, November 17 · OSRD site plan #13-25, Ward 6",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Waring School wants to divide its 4.38-acre lot at 38 Standley St, take down the house and outbuildings, and build four single-family homes facing Standley St. About 2.2 acres would stay open space next to more than 50 acres of city land. The plan uses the city's open space residential design rules (OSRD), which cluster homes in exchange for protected land.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 7188
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The house. It is a First Period house, meaning one built before 1725. The Historic District Commission's chair, Bill Finch, has said its core was probably built between 1700 and 1720 (Beverly Beat). Harvard zoologist Harold Jefferson Coolidge and his wife moved in in 1976 and added on to it; the property later went to Waring, and the house has been empty and unheated for more than ten years (Salem News). An early 1800s shoe shop, known as a “ten-footer,” stands on the lot.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 7511
+            }
+          ],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "The delay. In January the commission voted unanimously to declare the house and the shoe shop historically significant, which delays demolition by one year (Salem News, January).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Waring's case. A restoration contractor put the work at more than $3 million to make the house livable, Waring's engineer said, and with costs that estimate leaves out, such as mold, pests and possible asbestos, “it's easily a $3.5 million project.” Waring “doesn't have $3 million of slop in its budget,” he said. The school is still open to a reasonable offer and would move the shoe shop to its campus.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 8218
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Calls to keep it. The board received a letter ahead of the meeting from Councilors Matt St. Hilaire (Ward 6) and Scott Houseman (Ward 4) asking it to find a way to preserve the house.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 8428
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Two board members of Historic Beverly, speaking for themselves, showed an alternative that keeps the house while still creating four lots to sell, using one shared driveway. They said their builders' figures were well under $3 million. Neither estimate has been made public.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 9027
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the board can do. The chair said he “was not aware” of the house's history when the board backed the current layout earlier in the process, and noted that the board's legal powers have limits. The board chose that layout in the spring of 2025, before the commission's January vote. The commission wasn't consulted then and wasn't required to be, Planning Director Darlene Wynne told the Salem News.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 9408
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Next. Members asked to see Waring's contractor estimate and the alternative plan. City departments have until about December 3 to comment, and the board can't act before then. The city has also asked the Historic District Commission to review the plan at its December 9 meeting (Salem News). The hearing continues December 15.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 9566
+            }
+          ],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "eyebrow": "03 · Schools",
+      "headline": "The school budget is on track so far, with $837,000 more in state special education money than planned",
+      "dek": "Almost five months into the school year's budget, revenue and spending are on target, the district's interim finance director told the School Committee's finance subcommittee. State reimbursement for the costliest special education came in about $837,000, or 22%, above budget; it goes into a revolving special education account used to offset next year's costs. The superintendent plans to seek state repair money starting with Centerville, one of six elementary schools whose roofs are coming due.",
+      "from": "School Committee, Finance and Facilities · Wednesday, November 18",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Almost five months into the school budget year, which runs July to June, revenue is “running right on target,” the district's interim finance director, Joan Liporto, told the School Committee's finance subcommittee at its monthly review. On spending, “I don't see any areas yet in November where I would be concerned.”",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 1561
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "$837,000 more from the state. The state's “circuit breaker” program pays back part of what a district spent the year before on its costliest special education services, mostly tuition at outside schools and the buses to get there (DESE). Beverly budgeted $3,822,975 (p. 9) and now expects about $4.6 million, about 22% more. Part of the jump is higher transportation costs being reimbursed.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 969
+            }
+          ],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "Not something to count on. The amount depends on what the Legislature puts into the program each year. This year lawmakers added $152 million in one-time money (MASC). Two years ago the state covered only 44% of the transportation costs Beverly expected, according to the city forecast committee's December 2024 minutes.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What it's for. The money stays in a special education account. Beverly has used each year's reimbursement toward the next year's special education tuition, which lowers what the school budget needs. Whether this year's extra reimbursement will ease next year's school budget (and, in turn, help close the city's $1.63 million gap) didn't come up. The schools present their FY2028 numbers to the Financial Forecast Committee on November 30.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Going the other way: electricity. Solar credits that used to cover part of the high school's electric bills ended, so that line is already over budget. The city is paying those bills this year from a one-time solar payout, but next year's budget will have to plan for the full cost, Liporto said.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 1442
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The roofs. The superintendent plans to apply this winter to the state School Building Authority's repair program, which shares the cost of roofs, windows, doors and heating. He would start with Centerville, whose roof is in the worst shape of the six elementary schools needing replacement (see story 1), and look at the district's other needs. Applying takes School Committee and Council votes.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 1693
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ebikes",
+      "eyebrow": "04 · Schools",
+      "headline": "The School Committee puts off its e-bike vote",
+      "dek": "The School Committee voted 7-0 to put off its final vote on rules for e-bikes and scooters to its next meeting. Two members were absent, the draft bars every powered device from school property without separating pedal-assist bikes from throttle bikes, and three versions of the draft were in circulation. The superintendent will post the draft with a feedback form.",
+      "from": "School Committee · Wednesday, November 18 · Policy JLIDA",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The School Committee was set to take its final vote on rules for e-bikes, scooters and similar devices on school property. Instead it voted 7-0 to table the policy “until our next meeting.” Nothing is in effect.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 9954
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why. Members gave three reasons.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Two members were absent, and one had told the chair, Lorinda Visnick, that she heard from several constituents about the policy.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 8979
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "The draft treats every device the same. As written, the policy bars electric or motorized bikes, scooters, skateboards, hoverboards and similar devices anywhere on school property, from parking lots to bus loops, with exemptions for disability devices, police, on-duty staff and approved school activities (p. 21). Mayor Cahill said it does not separate pedal-assist bikes from throttle bikes. The policy chair, Catherine Frost, said the first version was “intentionally big. And that's not what folks want.”",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 9168
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Three drafts were in circulation. The version in the packet differed from the one a subcommittee approved. “How did that happen?” the chair asked.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 9293
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What's next. Frost will reconcile the drafts, with input from the city's Bicycle and Pedestrian Advisory Committee and the police. Superintendent Peter Cushing will post the updated draft on the district's Facebook page and in his weekly memo, with a feedback form shared with members.",
+          "moments": [
+            {
+              "src": "SC1118",
+              "s": 9020
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Nearby. Danvers' School Committee voted November 9 to allow ordinary bikes and pedal-assist e-bikes, provided riders walk them on school grounds, while banning throttle e-bikes, motorized scooters and similar devices, the Salem News reported. Haverhill banned e-bikes and e-scooters from school property outright in August, the Eagle-Tribune reported.",
+          "moments": [],
+          "documents": 2
+        }
+      ]
+    },
+    {
+      "id": "enon",
+      "eyebrow": "05 · Planning Board",
+      "headline": "37 Enon St: the hearing closes, and a vote is set for December 15",
+      "dek": "The Planning Board closed its public hearing on 179 apartments at 37 Enon St, the Stop & Shop site in Ward 5, after the Design Review Board and the Parking and Traffic Commission both recommended the project with conditions. The board continued the matter to December 15, when its chair expects to hold a vote.",
+      "from": "Planning Board · Tuesday, November 17 · Ward 5",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Planning Board closed its public hearing on the plan for 179 apartments at 37 Enon St, the Stop & Shop site, on a 7-0 roll call. The board's chair said his “strong intention” is to vote at the next meeting, December 15, after hearing from the Clean Energy Advisory Committee.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 6302
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What's new. The Design Review Board and the Parking and Traffic Commission both recommended the project unanimously, with conditions.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 390
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What to expect. With the hearing closed, there is no more public testimony. The board has 90 days to decide on the special permits (including inclusionary housing) and 65 days for site plan review.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 6383
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 15",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Council special meeting notice (p. 1) Council agenda and packet, Nov 23 (p. 1) ZBA notice (p. 1) Forecast Committee notice, Nov 30 (p. 1) Agendas",
+          "moments": [],
+          "documents": 5
+        }
+      ]
+    }
+  ]
+}

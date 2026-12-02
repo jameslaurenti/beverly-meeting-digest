@@ -1,0 +1,393 @@
+{
+  "commit": "9aae518b4777ba36de8036c0602b5c9476537ff5",
+  "date": "2026-11-13T09:07:36-05:00",
+  "path": "app/experiments/beverly-digest-2026-11-16/page.tsx",
+  "number": 10,
+  "lede": "The Council voted 8-0 for the data center pause, with questions about what its wording would catch, and the final vote is November 23. The city is letting its Flock camera contract lapse. Next year's projected deficit is about $1.6 million, before the forecast committee's review. And the Council split 4-4 on bringing back the diversity director, then asked the Mayor for $20,000 for the Human Rights Committee.",
+  "videos": {
+    "CC1109": "GEULSSsKS4U",
+    "CC0623": "nlwByu273SM",
+    "FLOCK1019": "x_567bYRlvc"
+  },
+  "stories": [
+    {
+      "id": "datacenters",
+      "eyebrow": "01 · Data centers",
+      "headline": "The data center pause passes its first vote, 8-0, as councilors ask what its wording would catch",
+      "dek": "The Council voted 8-0 for the Mayor's one-year pause on data center applications, the first of two votes; the final vote is November 23 and needs six of nine. Councilors asked whether the definition could catch ordinary businesses with servers. The Planning Director said the words \"primary use\" keep those out and existing businesses are not affected, and the wording was not changed.",
+      "from": "City Council · Monday, November 9 · Order #250, submitted by the Mayor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Council voted 8-0 for the Mayor's proposed pause on data center applications. It was the first of two votes. The final vote is set for November 23, and adoption takes six of the nine councilors. The pause would run through November 30, 2027, or end sooner if the city adopts rules for data centers.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 5927
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The question was the wording. No councilor spoke against pausing. The questions were about what the definition would catch. The order defines a data center as a building or group of buildings “the primary use of which is to house computer systems, servers, data storage equipment, networking equipment,” with no minimum size (p. 40).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "Does anything here count today? Councilor St. Hilaire asked. Planning Director Darlene Wynne said servers and networking equipment “are just in all of our office spaces. But that's why we have to come up with this careful definition.” She repeated a Planning Board member's remark that “we all have little data centers in our hands.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2224
+            },
+            {
+              "src": "CC1109",
+              "s": 2262
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "What about part of a building? Councilor Houseman pointed to a case in Salem, where a proposal would have used only part of a building, and said the city might “look into possible refinement.” Wynne said the wording came from Stoneham's and Lowell's pauses, and that if there were a recommendation to change it, “we could do that.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2292
+            },
+            {
+              "src": "CC1109",
+              "s": 2382
+            },
+            {
+              "src": "CC1109",
+              "s": 2423
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Could it catch the wrong business? At the Council's Legal Affairs committee, one member said, “I think we're all for what... the intent is,” and asked, “do we unintentionally do something we don't want to do.” Wynne said she had checked with the City Solicitor. The words “primary use” keep out businesses that run their own servers to operate. And the pause “wouldn't change any existing uses for sure... it would just be new buildings, new uses.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 4574
+            },
+            {
+              "src": "CC1109",
+              "s": 4611
+            },
+            {
+              "src": "CC1109",
+              "s": 4741
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The committee recommended the order 3-0 as written, and no one moved to change it at the full Council.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 4778
+            },
+            {
+              "src": "CC1109",
+              "s": 5885
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why a year. One resident at the hearing asked the Council to consider making the pause permanent. Wynne said the pause is there “in order to craft better regulation”: what reviews and mitigation to require, and “whether or not we want to allow them, what scale we want to allow them at and in which locations.” State guidance is expected at the end of the year, which she called another reason to wait. Asked by Councilor Spang whether a year is enough, she said yes, and that the Council can extend it. Work on the rules starts in the new year.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 2003
+            },
+            {
+              "src": "CC1109",
+              "s": 2074
+            },
+            {
+              "src": "CC1109",
+              "s": 2196
+            },
+            {
+              "src": "CC1109",
+              "s": 2449
+            },
+            {
+              "src": "CC1109",
+              "s": 4680
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Elsewhere in Massachusetts. The same week, the Kraft Group and Unified Global Packaging Group's plan for a 10-building data center campus in Sutton, south of Worcester, went before that town's Select Board, which took no action, The Boston Globe reported. Nothing has been filed there. Southbridge's one-year pause takes effect November 17, and Leominster passed one in September, MassLive reported. More than 30 Massachusetts communities have passed or are discussing pauses or bans, according to MassLive.",
+          "moments": [],
+          "documents": 4
+        }
+      ]
+    },
+    {
+      "id": "flock",
+      "eyebrow": "02 · Flock cameras",
+      "headline": "The city lets its Flock camera contract lapse",
+      "dek": "The city is letting its contract with Flock Safety, the company behind its four license plate cameras, lapse \"while we spend more time figuring out the outstanding details,\" the Mayor's office told residents in a November 9 email, with more information promised in the coming weeks.",
+      "from": "The Mayor's office, in an email to residents · Monday, November 9",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly is letting its contract with Flock Safety, the company behind the city's four license plate cameras, lapse. “The City is choosing to let the current contract lapse while we spend more time figuring out the outstanding details,” the Mayor's constituent services director wrote on November 9 to residents who had contacted the office about it. “More information will be forthcoming in the coming weeks.” A resident also read the news into the record at that night's Council meeting.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The Mayor said in October that the contract would expire in mid-November. Councilor Rotondo said then that the decision is the Mayor's, as the city's chief procurement officer.",
+          "moments": [
+            {
+              "src": "FLOCK1019",
+              "s": 1591
+            },
+            {
+              "src": "FLOCK1019",
+              "s": 3237
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The email did not say whether the cameras have been switched off or what comes next. Police policy keeps plate data for 30 days unless it is saved for an investigation. At Council meetings in April and October, police described cases the cameras helped solve, and most residents who spoke asked the city to end the contract. The Council's own review, Order #120, is still in committee.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "deficit",
+      "eyebrow": "03 · City budget",
+      "headline": "Next year's projected deficit is about $1.6 million, before the forecast committee's review",
+      "dek": "The city's projected deficit for FY2028 is $1,560,000, Councilor Houseman told the Council, subject to the Financial Forecast Committee's work, which starts November 17. Last December's forecast put the FY2028 gap at $7.1 million, but that figure carried FY2027's $3.9 million gap, which the city closed in this year's budget.",
+      "from": "City Council · Monday, November 9. Deficit Reduction Committee · Thursday, November 12, online",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The city's projected deficit for next year's budget, FY2028, is $1,560,000, Councilor Houseman told the Council, “subject to the work of the financial forecasting committee.” Three days later the Deficit Reduction Committee's chair, Councilor Kathleen Feldman, gave the committee the same figure, about $1.5 million. Neither figure has been published in a city document yet. The Financial Forecast Committee, which writes that document, starts meeting November 17.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 8545
+            },
+            {
+              "src": "CC1109",
+              "s": 8586
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Why it is lower than last year's forecast. Last December's forecast (p. 12) put the FY2028 gap at $7.1 million. That figure carried the FY2027 gap of $3.9 million, which the city closed with cuts and new fees before the budget passed in June. Feldman told the committee the old figure no longer applies, and that there is almost always a projected deficit at this point in the year.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "That forecast also assumed the city's pension payment would keep rising 4.5% a year. In September, the finance director told the deficit committee the city can ease off that increase.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What's next. The Financial Forecast Committee meets November 17, November 30 and December 10, each at 6:30pm in the Police Station community room. Its report sets the starting point for the FY2028 budget.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 10268
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The deficit committee's next steps. Feldman plans a January meeting of the Council's Finance and Property committee, open to every councilor, so councilors can ask about the committee's October 20 presentation. So many councilors attended that night that they could not discuss it among themselves. Feldman and Councilor Mullady will also ask for a standing committee on PILOTs, the payments some tax-exempt owners make in place of property taxes. Bigger questions, such as zoning, new growth and an override, move to late winter or spring, when the Planning Director will be invited. These are topics the committee is studying, not recommendations. (Committee agenda)",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "humanrights",
+      "eyebrow": "04 · City Council",
+      "headline": "The Council splits 4-4 on restoring the diversity director, then asks the Mayor for $20,000",
+      "dek": "An amendment asking the Mayor for the full $62,621 cut in June, enough to bring back the part-time diversity, equity, inclusion and belonging director, failed 4-4. The Council then voted 5-3 to ask him for $20,000 for the volunteer Human Rights Committee, which he had said in advance he would send. A hearing and final vote would come December 7.",
+      "from": "City Council · Monday, November 9 · Order #213, filed by Councilor Houseman",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The Council voted 5-3 to ask the Mayor for $20,000 for the city's volunteer Human Rights Committee. Before that, an amendment to ask instead for the full $62,621 cut from the budget in June, enough to bring back the part-time diversity, equity, inclusion and belonging (DEIB) director, failed 4-4. Councilor Sonia was absent, which left the tie.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7376
+            },
+            {
+              "src": "CC1109",
+              "s": 9489
+            },
+            {
+              "src": "CC1109",
+              "s": 10175
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The amendment, 4-4. For: Councilors Flowers, Houseman, Mullady and Spang. Against: Councilors Crowley, Feldman, Rotondo and St. Hilaire.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the vote does. It is a request, not spending. The Council cannot add money to the budget on its own; it asks the Mayor to send an appropriation. Houseman said the Mayor authorized him to tell the Council he would send one for the $20,000 if it passed the order as written. On Houseman's timeline, the Council sets a hearing on November 23 and takes the final vote December 7, the night the tax rate is projected to be set.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 10064
+            },
+            {
+              "src": "CC1109",
+              "s": 7217
+            },
+            {
+              "src": "CC1109",
+              "s": 7259
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "From June to November. In the June 23 budget vote, the Council cut the director's position 5-4 on Councilor St. Hilaire's motion. For the cut: Councilors St. Hilaire, Houseman, Feldman, Rotondo and Crowley. Against: Councilors Flowers, Sonia, Mullady and Spang. On November 9, councilors explained where they stood.",
+          "moments": [
+            {
+              "src": "CC0623",
+              "s": 3285
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Houseman filed #213 and voted for both the June cut and the amendment. In June he said his objection was “not with the position, but with the mayor's administration of this position.” On November 9: “my vote against this really was not against DEI, was not against the work.” He called the $20,000 a “different business model” given the deficit.",
+          "moments": [
+            {
+              "src": "CC0623",
+              "s": 3150
+            },
+            {
+              "src": "CC1109",
+              "s": 9638
+            },
+            {
+              "src": "CC1109",
+              "s": 8596
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Feldman said her June vote reflected “frustration with the administration... of this position itself and the way it was structured.” She wants it back “under HR in a different form” in the next budget, and supported the $20,000 meanwhile.",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7774
+            },
+            {
+              "src": "CC1109",
+              "s": 7830
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Crowley agreed, citing “the lack of results,” and said he could support “the lesser of two.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7935
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "St. Hilaire said he regrets that the June cut “sent a bad message. But to me, the fundamental position hasn't changed. We've got a budget deficit again.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 7596
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Mullady moved the amendment. He said he would not support #213 as written “because I think we should be doing more,” and that “this could have and should have happened in June.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 8394
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flowers, stepping out of the chair to speak, said the difference between the two amounts is so small that “this is not a financial argument at this point.”",
+          "moments": [
+            {
+              "src": "CC1109",
+              "s": 9437
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Spang and Rotondo asked questions and did not state a position.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 10",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Tabulation notice (p. 1) Planning Board notice (p. 1) Community Preservation notice (p. 1) Finance and Property notice (p. 1) Agendas",
+          "moments": [],
+          "documents": 5
+        }
+      ]
+    }
+  ]
+}

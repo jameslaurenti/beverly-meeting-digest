@@ -1,0 +1,519 @@
+{
+  "commit": "ef928d09e51d1dafc6ab09090bee9dfe0bf687f5",
+  "date": "2026-10-03T10:46:36-04:00",
+  "path": "app/experiments/beverly-digest-2026-10-05/page.tsx",
+  "number": 4,
+  "lede": "The deficit committee made a first pass at its ideas, three weeks before presenting them. The Varian cleanup is halfway to its target temperature, and this year's MCAS results are out. Tonight's Council agenda is a full one: a proposed pause on data centers, a final vote on fines for private trees and shrubs that block the sidewalk, and two proposals for more Council say over travel and long contracts.",
+  "videos": {
+    "DRC28": "VHlM49JcQts",
+    "VAR30": "mgzRfcfQBtA",
+    "CISL23": "raCv_1lA-Uc",
+    "BUD23": "nlwByu273SM"
+  },
+  "stories": [
+    {
+      "id": "deficit",
+      "eyebrow": "01 · A first pass, not a final list",
+      "headline": "The deficit committee makes a first pass at its list",
+      "dek": null,
+      "from": "Deficit Reduction Committee · Monday, September 28",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On September 28 the Deficit Reduction Committee went through the ideas it has gathered since July and put each one into one of four groups: yes, maybe, no and exploring. It is the first time the committee has signaled, even tentatively, where it leans on any of them.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 7230
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Here is where things stood when the meeting ended.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Parks and recreation fees, such as online sign-up with a fee for the summer program, and possibly more parks day camps, which have waiting lists.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 5238
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Forming a committee to seek more payments in lieu of taxes from tax-exempt institutions. The recommendation is the committee, not a dollar figure.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 1227
+            },
+            {
+              "src": "DRC28",
+              "s": 5365
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Reviewing every city fee every year or two, so fees keep pace with costs in small steps instead of falling behind. It grew out of the trash fee, which members said went from about $100 to $400 after years without an increase.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 5329
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Sharing services with other communities, such as out-of-district school transportation.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 5501
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "More cannabis revenue: there is room for one more license and the market is crowded, with a note that the city should be easier to work with in general.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 6843
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Joining a regional dispatch center, which has no room for Beverly.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 7090
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Selling the Farms branch library, whose land, a member said, can only be used for a library.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 284
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "A city-run electric utility, and the future of the golf course, the harbor, and Hurd Stadium with Cooney Field.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 7188
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "An audit of non-health insurance, and personal use of city vehicles.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 7047
+            },
+            {
+              "src": "DRC28",
+              "s": 7090
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The list carries no dollar figures. Members said bigger and harder choices need more research and public input, and that they expect to come back to them in the spring, after the city's financial forecast in November.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 1090
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The first public presentation is planned for Tuesday, October 20, from 6:00 to 7:30pm, with BevCam booked. The committee has asked the Senior Center to host; the city calendar does not list it yet. Members talked about a short presentation followed by questions from a sign-up sheet, and about smaller listening sessions around the city, possibly starting in early November.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 7605
+            },
+            {
+              "src": "DRC28",
+              "s": 2386
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Disclosure: James Laurenti, who writes this digest, came up at this meeting. A member said she had met with him about the committee's benchmarking work and that he sent her information afterward, and another mentioned his research on Massachusetts override history.",
+          "moments": [
+            {
+              "src": "DRC28",
+              "s": 2964
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "varian",
+      "eyebrow": "02 · Environment",
+      "headline": "The Varian cleanup, and where it stands",
+      "dek": null,
+      "from": "Varian site public meeting · Wednesday, September 30 · not a city meeting",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "For decades the plant at 150 Sohier Road used industrial solvents for cleaning and degreasing, and some got into the ground: TCE, PCE and TCA, which evaporate easily and sink in water. They were found in 1986. Varian, now part of Siemens Healthineers, sold the plant in 1995 and remains responsible for the cleanup; another company still makes microwave and radar products there.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The state environmental agency oversees the work, and residents petitioned in 1992 for public meetings like this one. The chemicals have moved west in groundwater toward Tozer Road. The state's current finding is no significant risk to residents or workers, and a vapor removal system runs at one nearby home as a precaution.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Heating under Building 3 began in late July, to turn the chemicals into vapor and catch them in carbon filters. By September 30 the ground averaged about 50°C, halfway to its 100°C target, and a little over 3,200 pounds had come out, up from about 850 in August. The heating is slow on purpose because people work in the building above; the team says the result is the same, just later.",
+          "moments": [
+            {
+              "src": "VAR30",
+              "s": 3434
+            },
+            {
+              "src": "VAR30",
+              "s": 3751
+            },
+            {
+              "src": "VAR30",
+              "s": 3840
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Is it on schedule? Behind the early plans. The first schedule, in June 2023, had heating starting that winter. Buried asbestos debris, contamination at the edge of the work area and extra vapor protections for the occupied building pushed it back. The most recent schedule, published in May 2026, had heating starting that month; it started in late July.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "When will it be done? No end date has been published. The 2023 cleanup plan estimated about a year and a half of heating, three years of biological treatment and two of natural breakdown for the Building 3 area, about six and a half years in all. Counted from this summer, that points to the early 2030s. That is our arithmetic, not the team's.",
+          "moments": [
+            {
+              "src": "VAR30",
+              "s": 3876
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What comes next. February's Phase IV completion statement is not the finish line. It certifies that the systems are built and opens a public comment period. Years of running them and testing groundwater follow, until the state's standard for a permanent solution is met. The next public meeting is expected in April or May.",
+          "moments": [
+            {
+              "src": "VAR30",
+              "s": 5482
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "mcas",
+      "eyebrow": "03 · Schools",
+      "headline": "This year's MCAS, and how to read it",
+      "dek": null,
+      "from": "State results, released September 22 · School Committee curriculum subcommittee, Wednesday, September 23, posted September 28",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "This is the second spring of MCAS since Question 2 ended the requirement to pass it to graduate; students still take it, and the state still uses it to rate schools. Statewide, grades 3 to 8 held roughly steady and grade 10 fell, and experts disagree about how much of that is effort rather than learning.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Beverly's grades 3 to 8 held or rose and stayed well above the state. Grade 10 is close to the state, with math up four points and science down eight. The share of students meeting or exceeding expectations:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Test",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Beverly 2025",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Beverly 2026",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "Change",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "State 2026",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "%",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "%",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "0? \"text-accent\": d {d > 0? `+$`: d < 0? `−$`: \"0\"}",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "cell",
+          "text": "%",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The state also rates each school on progress toward its own targets. The district and the Middle School made moderate progress. All five elementary schools made substantial progress, and Cove Elementary was named one of the state's 2026 Schools of Recognition.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Beverly High is listed as requiring assistance or intervention for one reason: students with disabilities took 165 of their 177 tests, 93%, short of the 95% every group must reach. The state requires a school flagged this way to find out why and fix it this school year; its guidance says each student's education plan should spell out how, not whether, the student is tested.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The district presents its own results to the School Committee's curriculum subcommittee, elementary in October and secondary in November.",
+          "moments": [
+            {
+              "src": "CISL23",
+              "s": 2721
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "enon",
+      "eyebrow": "04 · Development",
+      "headline": "Stop & Shop site: the Planning Board takes it up",
+      "dek": null,
+      "from": "Planning Board agenda, Tuesday, October 6",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The proposal to replace the North Beverly Stop & Shop at 37 Enon Street with 179 apartments and about 2,600 square feet of retail is now before the Planning Board, which sets its hearing dates on October 6. The board's agenda adds detail: 60% of the apartments would have one bedroom and 40% two, and 22, or 12%, would be affordable to households at or below 60% of the area median income. The developer is asking for a special permit to build 281 parking spaces where zoning requires 367, or 1.5 per apartment. The Zoning Board of Appeals' decision on the building's height has not been posted yet..",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "datacenters",
+      "eyebrow": "05 · Tonight · New",
+      "headline": "A proposed pause on data centers",
+      "dek": null,
+      "from": "City Council, tonight · Order #250, submitted by the Mayor and Planning Director Darlene Wynne",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Beverly's zoning code does not mention data centers: they are neither listed as an allowed use nor restricted. Order #250 would pause them while the city writes rules. Until the Council adopts a zoning ordinance for data centers, or through November 30, 2027, whichever comes first, the city would not accept, process or approve any application for one, from building permits to special permits and site plan approval.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The draft defines a data center as a building whose main use is housing servers, storage and networking equipment. The letter says the time would go to studying the effects on public safety, electrical demand, water, sewer, roads, noise, the environment and the character of the community, with the draft adding the school district, and then to writing rules. It does not mention any specific proposal.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Tonight is a first step, not the vote. A zoning change goes to the Planning Board, and both the board and the Council must hold a public hearing within 65 days; the board's October 6 agenda already lists setting a date. Adopting it takes a two-thirds vote of the full Council, six of nine.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "eyebrow": "06 · Tonight · Final vote",
+      "headline": "Overgrown trees and shrubs on private property: the final vote",
+      "dek": null,
+      "from": "City Council, tonight · Order #221, final passage, submitted by the Mayor",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Tonight is the final vote on the ordinance about trees and shrubs that block a street or sidewalk, unchanged since its first vote. An owner would get a warning, then a $100-a-day fine. If the growth still is not cut back, the city could trim it and bill the owner, with a lien if the bill goes unpaid for 60 days..",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The question readers asked most was about trees along the sidewalk that may belong to the city. The bill and the lien apply only to vegetation on private property. Trees in the strip between the curb and the sidewalk are street trees: public, and cared for by the city at its own cost. If one is causing a problem, report it on the MyBeverly website (it asks you to create a login) or call Public Services at 978-921-6053.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "For trees and shrubs on your own land, the standard is 8 feet of clear space above the sidewalk and 14 feet above the street, and nothing taller than 30 inches within 30 feet of a corner, where drivers need to see. One thing the text does not spell out is who is fined when the problem is a tree in the public way.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "oversight",
+      "eyebrow": "07 · Tonight · New",
+      "headline": "Two proposals for more Council say over travel and long contracts",
+      "dek": null,
+      "from": "City Council, tonight · Orders #259 and #260, filed by Councilor St. Hilaire",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Councilor Matthew St. Hilaire, who represents Ward 6 and is the Council's vice president, filed two draft ordinances. Under the Council's rules, new business goes to a committee before any vote.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Order #259 would require a Council vote, requested 14 business days ahead, before city money pays for out-of-state travel by the Mayor or anyone in the executive branch. Each person would be capped at two trips a year and would report back after each one. Emergencies are exempt.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "It follows June's budget votes. St. Hilaire moved to zero out the Mayor's office expense line, $13,500 that pays for travel among other things, saying the Mayor should not travel out of state while police, fire and school jobs were being cut. That failed; the Council cut the line to $10,000 instead, 9 to 0. The Mayor said conferences bring value home, and that the line also paid this year for a restroom trailer at the high school field and a nonprofit crew that painted about 300 fire hydrants.",
+          "moments": [
+            {
+              "src": "BUD23",
+              "s": 1441
+            },
+            {
+              "src": "BUD23",
+              "s": 2114
+            },
+            {
+              "src": "BUD23",
+              "s": 1678
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Order #260 would require a majority vote of the Council before any city official, including the Mayor, signs a contract, lease or agreement for services, supplies or equipment that could run longer than three years, counting renewal options. St. Hilaire writes that it mirrors state procurement law. His letter points to the five-year trash and recycling contract with Casella that the Mayor announced in June, which he says was signed without the Council's approval.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Today, Beverly's charter makes the Mayor the city's chief procurement officer, and we found no rule on contract length in the city's own code.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Other cities handle it differently. Salem writes a council-vote rule for contracts over three years into its ordinances, as #260 would, and used it in 2024 to approve a 20-year energy contract. Gloucester's Council votes on each long contract as it comes up. Fitchburg goes the other way, giving its procurement officer standing authority for contracts of up to five years. Those are three cities we checked, not a survey.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "eyebrow": "08 · Tonight",
+      "headline": "Also on the agenda",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "li",
+          "text": "Human Rights Committee quorum, final vote. Order #222 would let the committee count a quorum from the members it has, rather than from its eleven seats..",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "$20,000 for the Human Rights Committee. Councilor Houseman's request, Order #213, is still in Finance and Property..",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flock cameras. The review of the city's license plate reader cameras, Order #120, stays in committee ahead of the joint meeting on October 19.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Help with home repairs. The city's Homeowner Rehabilitation Program, run with Essex County Habitat for Humanity, offers no-interest, no-payment 15-year forgivable loans to low-income owners for code and accessibility repairs, on one- to four-unit homes they live in. The program says funds remain. Call 978-605-2346 or see Habitat's page.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Further out through November 3",
+      "dek": null,
+      "from": null,
+      "blocks": []
+    }
+  ]
+}
