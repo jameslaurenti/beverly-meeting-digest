@@ -155,6 +155,11 @@ def span_join(n, sep):
 
 def figure_block(fig, out):
     cap = fig.find_all(lambda x: x.tag == "figcaption")
+    if cap and "text-ink-faint" in cap[0].attrs.get("class", "") and "font-semibold" not in cap[0].attrs.get("class", ""):
+        # a note under the figure, not its title: handled after the body, with its links
+        tail, cap = cap[0], []
+    else:
+        tail = None
     if cap:
         sub = [k for k in cap[0].kids if isinstance(k, Node) and k.tag == "span"]
         main = "".join(k for k in cap[0].kids if isinstance(k, str)).strip()
@@ -164,24 +169,41 @@ def figure_block(fig, out):
                         {"text": re.sub(r"\s+", " ", sp.text()).strip()}]})
     table = fig.find_all(lambda x: x.tag == "table")
     if table:
-        out.append(plain("NOTE", "Table (the figures are the state's; edit the labels if you like):"))
+        out.append(plain("NOTE", "Table (edit any cell you like):"))
         for tr in table[0].find_all(lambda x: x.tag == "tr"):
             cells = [span_join(c, " ") for c in tr.find_all(lambda x: x.tag in ("th", "td"))]
             out.append(plain("NORMAL", " | ".join(cells)))
     for i, li in enumerate(fig.find_all(lambda x: x.tag == "li"), 1):
         ps = li.find_all(lambda x: x.tag == "p")
+        if not ps:
+            # a step list whose items are bare spans (marker, then what and when)
+            shown = [sp for sp in li.kids if isinstance(sp, Node) and "aria-hidden" not in sp.attrs]
+            words = " · ".join(span_join(sp, " · ") for sp in shown)
+            out.append(plain("NORMAL", f"Step {i}. {words}"))
+            continue
         head = [re.sub(r"\s+", " ", sp.text()).strip() for sp in ps[0].find_all(lambda x: x.tag == "span")] if ps else []
         what, when = (head + ["", ""])[:2]
         out.append({"style": "NORMAL", "runs": [{"text": f"Step {i}. {what} ({when}): ", "bold": True}]
                     + clean(runs_of(ps[-1]))})
-    for n in fig.find_all(lambda x: x.tag == "p"):
+    for n in fig.find_all(lambda x: x.tag in ("p", "dl")):
         if has_ancestor(n, "li", fig) or has_ancestor(n, "figcaption", fig):
+            continue
+        if n.tag == "dl":
+            # a card's labeled rows: label, then text
+            for dt in n.find_all(lambda x: x.tag == "dt"):
+                dd = [k for k in dt.parent.kids if isinstance(k, Node) and k.tag == "dd"]
+                out.append({"style": "BULLET", "runs": [{"text": re.sub(r"\s+", " ", dt.text()).strip() + ": ", "bold": True}]
+                            + (clean(runs_of(dd[0])) if dd else [])})
             continue
         kids = [k for k in n.kids if not (isinstance(k, str) and not k.strip())]
         if kids and all(isinstance(k, Node) and k.tag == "span" for k in kids):
             out.append(plain("NORMAL", span_join(n, " · ")))
             continue
         r = para("NORMAL", runs_of(n))
+        if r["runs"]:
+            out.append(r)
+    if tail is not None:
+        r = para("NORMAL", runs_of(tail))
         if r["runs"]:
             out.append(r)
 
