@@ -1,0 +1,12 @@
+{
+  "charter": [
+    {
+      "number": "about 32",
+      "formula": "31.81",
+      "inputs": {
+        "31.81": "DESE FY2026 Q4 final charter tuition, district summary (q4-final-distsum.xlsx), Beverly FTE across all charter schools"
+      },
+      "why": "Beverly's charter students last year (31.81 FTE), rounded to a whole number with \"about\". A rounding of one figure read from state data, so no label."
+    }
+  ]
+}
