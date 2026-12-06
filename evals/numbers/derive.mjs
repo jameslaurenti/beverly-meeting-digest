@@ -96,12 +96,16 @@ export const DISCLOSURE = /\b(?:the\s+)?digest(?:'s|’s)?\s+(?:own\s+)?(?:arith
  *   "math wrong"               the formula doesn't come out to the number as written
  *   "math not recorded"        a method but no formula (inputs unknown)
  *   "stale note"               the number is no longer in the story
+ * A number written in words ("about a third") needs "value" (and optionally "sig") in its note.
  */
 export function checkNote(note, story) {
   const paras = story.blocks.map((b, i) => ({ i, text: b.text })).filter((p) => p.text.includes(note.number));
   if (!paras.length) return { status: "stale note" };
   const para = (note.paragraph ? paras.find((p) => p.text.includes(note.paragraph)) : null) ?? paras[0];
-  const target = copyNumbers(para.text).find((n) => n.raw === note.number) ?? copyNumbers(note.number)[0];
+  // A number in words ("about a third") can't be read from the copy; its note gives the value.
+  const target = copyNumbers(para.text).find((n) => n.raw === note.number) ?? copyNumbers(note.number)[0]
+    ?? (Number.isFinite(note.value) ? { value: note.value, sig: note.sig ?? 1 } : null);
+  if (!target) return { status: "math not recorded", paragraph: para.i, method: "number in words: give its value in the note" };
   const storyText = [story.headline, story.dek, ...story.blocks.map((b) => b.text)].filter(Boolean).join(" ");
   const visible = copyNumbers(storyText).filter((n) => n.value != null);
   const disclosed = DISCLOSURE.test(para.text) || (note.disclosedIn ? storyText.includes(note.disclosedIn) : false);

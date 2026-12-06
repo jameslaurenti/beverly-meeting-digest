@@ -87,3 +87,11 @@ test("triage sorts by who has to act, and restatements need no new source", () =
   assert.equal(t.overBudget, false);
   assert.equal(WEEKLY_BUDGET, 5);
 });
+
+test("checkNote: a number in words takes its value from the note", () => {
+  const s = { headline: "", dek: "", blocks: [{ text: "It keeps about a third of the floor space. The share is the digest's arithmetic." }] };
+  const third = checkNote({ number: "about a third", value: 1 / 3, sig: 1, formula: "(600 + 480 + 133) / (600 + 480 + 880 + 1,391 + 133)" }, s);
+  assert.equal(third.status, "math checks");
+  assert.equal(checkNote({ number: "about a third", formula: "1 / 3" }, s).status, "math not recorded");
+  assert.equal(checkNote({ number: "about a third", value: 1 / 2, sig: 1, formula: "1,213 / 3,484" }, s).status, "math wrong");
+});
