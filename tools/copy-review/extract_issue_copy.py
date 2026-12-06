@@ -167,10 +167,10 @@ def figure_block(fig, out):
         for sp in sub:
             out.append({"style": "NORMAL", "runs": [{"text": "Figure subtitle: ", "bold": True},
                         {"text": re.sub(r"\s+", " ", sp.text()).strip()}]})
-    table = fig.find_all(lambda x: x.tag == "table")
-    if table:
+    # a figure can hold more than one table (issue 13's parts and costs tables): take each
+    for table in fig.find_all(lambda x: x.tag == "table"):
         out.append(plain("NOTE", "Table (edit any cell you like):"))
-        for tr in table[0].find_all(lambda x: x.tag == "tr"):
+        for tr in table.find_all(lambda x: x.tag == "tr"):
             cells = [span_join(c, " ") for c in tr.find_all(lambda x: x.tag in ("th", "td"))]
             out.append(plain("NORMAL", " | ".join(cells)))
     for i, li in enumerate(fig.find_all(lambda x: x.tag == "li"), 1):
