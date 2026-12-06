@@ -240,6 +240,12 @@ must not come back fair. A case without a settled answer stays on record but isn
   from it. That run marked the letter's quotation "not found" in the captions. So, before anything
   was committed, `compare.v1` gained one rule: a quotation with a page or document marker comes from
   that document. Runs from before the rule carry the earlier hash, `ca8692f5b7fd`.
+- **Round 6** (James's ruling: say "direct opposition," but leave no opening to read it as support for
+  phones in schools, and don't over-explain). The same paragraph came back fair as a control and
+  "reword" as part of the page run minutes later. The reword wanted "a half measure" and the
+  Australia idea back, so the copy couldn't read as objecting to phone limits. James had ruled out
+  the Australia line; the parents line covers the same risk. **So one run is not a verdict.** As
+  with the judge, a flag that matters gets a second run, and the editor decides.
 - **The lesson:** the check pushes both ways. It can catch copy that sounds harsher than the
   speaker, and copy that softens what they said.
 
