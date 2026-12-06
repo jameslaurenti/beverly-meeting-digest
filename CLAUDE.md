@@ -243,6 +243,26 @@ e.g. "The net is the digest's arithmetic from Perry's totals."
 - **After publishing**, with the edit capture: `node evals/numbers/run.mjs` and, now and then,
   `node evals/numbers/seed.mjs` to recheck recall.
 
+## What people said: the quote-context check
+
+A quote can be word for word and still mislead: a pointed line can stand in for a narrower argument,
+or an aside can read as the speaker's position. James has caught this in most issues since issue 9,
+including issue 13's superintendent paragraph. From issue 14 the check runs each week:
+- **After the draft commit, before the review doc:**
+  `node evals/quotes/run.mjs --page <site repo>/app/experiments/beverly-digest-<slug>/page.tsx --slug <slug>`.
+  A blind reader sees only the captions and writes down what the speaker argued; a second call
+  compares that with the paragraph. See `evals/README.md`.
+- **Claude to fix:** check each suggestion against the recording yourself before changing the copy,
+  then commit the fixes in the site repo as `Issue N quote check: <what changed>`. **Needs James:**
+  show him those, with the blind read, and change nothing until he decides. **Check by hand:** open
+  the letter or article for each listed quote.
+- **Run it again before publishing**, next to the number check, since the Gemini pass and edit
+  rounds can reframe a quote. Advisory: nothing blocks publishing.
+- The check pushes both ways: it flags copy that softens a speaker as well as copy that sharpens
+  them. Neither direction is the safe one. Its verdicts are leads until James has labeled a sample.
+- Record what it flagged and what changed in the weekly run report. The report and traces stay in
+  `.quotes/` (they paraphrase the recording); only labels are committed.
+
 ## Weekly run report
 
 Every issue gets a run report, `evals/weekly/<slug>_issue-N.md`, separate from the issue and the
@@ -251,8 +271,9 @@ what changed in the copy because of it, what broke, and James's minutes. It is t
 the checks earn their time, so a week where a check found nothing is still written down. It is
 public, so it names no private people and carries nothing from `research/` beyond a file name.
 - Start it alongside the candidates file, from the previous week's headings.
-- Fill each row at its checkpoint: draft commit, derivations, pre-publish number check, each edit
-  round, publish, Monday capture, post-publish number check, corrections.
+- Fill each row at its checkpoint: draft commit, quote-context check, derivations, pre-publish
+  number and quote checks, each edit round, publish, Monday capture, post-publish number check,
+  corrections.
 - Ask James for his minutes; never estimate them. Write the verdict once the issue is out.
 - Commit it on Monday with the week's other changes.
 - **Don't run the judge on an issue until round 3 is drawn and labeled.** Issues published after
