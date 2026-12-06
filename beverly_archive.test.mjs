@@ -18,7 +18,7 @@ import { join } from 'node:path';
 
 import {
   BOARDS, PINNED_SHA256, docDate, docKind, entryFromRow, fileNameFor, findIn, folderYear, parseTsv,
-  parseYears, pull, renderDoc, target, tidy, tlsVerdict,
+  parseYears, proxyFromEnv, pull, renderDoc, target, tidy, tlsVerdict,
 } from './beverly_archive.mjs';
 
 const FIX = join(import.meta.dirname, 'fixtures', 'archive');
@@ -45,6 +45,31 @@ describe('tlsVerdict', () => {
   test('a certificate for another host is refused even if pinned and otherwise fine', () => {
     assert.equal(tlsVerdict({ authorizationError: null, fingerprint256: PINNED_SHA256, identityError: new Error('x') }).ok, false);
     assert.equal(tlsVerdict({ authorizationError: 'CERT_HAS_EXPIRED', fingerprint256: PINNED_SHA256, identityError: new Error('x') }).ok, false);
+  });
+});
+
+describe('proxyFromEnv', () => {
+  const H = 'lfserver.beverlyma.gov';
+  test('none set means a direct connection', () => {
+    assert.equal(proxyFromEnv({}, H), null);
+  });
+  test('reads host, port and credentials', () => {
+    const p = proxyFromEnv({ HTTPS_PROXY: 'http://user:p%40ss@proxy.internal:3128' }, H);
+    assert.equal(p.host, 'proxy.internal');
+    assert.equal(p.port, 3128);
+    assert.equal(p.auth, `Basic ${Buffer.from('user:p@ss').toString('base64')}`);
+  });
+  test('no credentials, no header', () => {
+    assert.equal(proxyFromEnv({ https_proxy: 'http://10.0.0.1:8080' }, H).auth, null);
+  });
+  test('NO_PROXY covering the host means direct', () => {
+    assert.equal(proxyFromEnv({ HTTPS_PROXY: 'http://p:1', NO_PROXY: 'localhost,.beverlyma.gov' }, H), null);
+    assert.equal(proxyFromEnv({ HTTPS_PROXY: 'http://p:1', NO_PROXY: 'beverlyma.gov' }, H), null);
+    assert.equal(proxyFromEnv({ HTTPS_PROXY: 'http://p:1', NO_PROXY: '*' }, H), null);
+    assert.notEqual(proxyFromEnv({ HTTPS_PROXY: 'http://p:1', NO_PROXY: 'notbeverlyma.gov,example.com' }, H), null);
+  });
+  test('an https:// proxy is refused rather than half-supported', () => {
+    assert.throws(() => proxyFromEnv({ HTTPS_PROXY: 'https://p:1' }, H));
   });
 });
 

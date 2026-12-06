@@ -43,6 +43,9 @@
  *   when its only fault is expiry AND it is that exact leaf certificate (SHA-256 pinned below)
  *   AND it names this host. Anything else stops the run. TLS session reuse is off, so every
  *   connection is checked. Never widen this to a general verification bypass.
+ *   In a cloud session (HTTPS_PROXY set) the script reaches the archive through a CONNECT
+ *   tunnel; the TLS handshake and the check above run end to end with the archive, unchanged.
+ *   A proxy that substituted its own certificate fails the check and stops the run.
  *
  * OUTPUT
  *   <vault>/reference/<slug>/archive/YYYY-MM-DD_<slug>_<kind>.txt   one document, page-marked
@@ -75,6 +78,7 @@
  * REQUIREMENTS
  *   Node 20+. Python with PyMuPDF and Tesseract only for electronic documents.
  */
+import http from 'node:http';
 import https from 'node:https';
 import tls from 'node:tls';
 import { spawnSync } from 'node:child_process';
@@ -147,6 +151,24 @@ function tlsVerdict({ authorizationError, fingerprint256, identityError }) {
     return { ok: false, reason: `expired certificate with an unknown fingerprint ${fingerprint256}` };
   }
   return { ok: false, reason: String(authorizationError) };
+}
+
+/**
+ * The HTTPS proxy to tunnel through, from the environment, as {host, port, auth}; null when none
+ * is set or NO_PROXY covers the archive host. Cloud sessions set HTTPS_PROXY; home runs do not.
+ */
+function proxyFromEnv(env = process.env, host = HOST) {
+  const raw = env.HTTPS_PROXY || env.https_proxy;
+  if (!raw) return null;
+  const skip = String(env.NO_PROXY || env.no_proxy || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
+  const h = host.toLowerCase();
+  if (skip.some((e) => e === '*' || h === e.replace(/^\./, '') || h.endsWith(e.startsWith('.') ? e : `.${e}`))) return null;
+  const u = new URL(raw);
+  if (u.protocol !== 'http:') throw new Error(`unsupported proxy scheme ${u.protocol}`);
+  const auth = u.username
+    ? `Basic ${Buffer.from(`${decodeURIComponent(u.username)}:${decodeURIComponent(u.password)}`).toString('base64')}`
+    : null;
+  return { host: u.hostname, port: Number(u.port) || 80, auth };
 }
 
 /** One row of a folder listing, as {id, name, folder, pages, created, modified, edoc, ext}. */
@@ -301,6 +323,23 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function weblink({ delay = 1000, log = () => {} } = {}) {
   const jar = {};
   const agent = new https.Agent({ keepAlive: false, maxCachedSessions: 0 });
+  const proxy = proxyFromEnv();
+  if (proxy) {
+    // Open a CONNECT tunnel, then TLS to the archive inside it. The socket handed back is the
+    // TLS socket, so the 'secureConnect' check below sees the archive's own certificate.
+    agent.createConnection = (_opts, done) => {
+      const creq = http.request({
+        host: proxy.host, port: proxy.port, method: 'CONNECT', path: `${HOST}:443`,
+        headers: { Host: `${HOST}:443`, ...(proxy.auth ? { 'Proxy-Authorization': proxy.auth } : {}) },
+      });
+      creq.on('connect', (res, socket) => {
+        if (res.statusCode !== 200) { socket.destroy(); done(new Error(`proxy refused ${HOST}: HTTP ${res.statusCode}`)); return; }
+        done(null, tls.connect({ socket, servername: HOST, rejectUnauthorized: false }));
+      });
+      creq.on('error', done);
+      creq.end();
+    };
+  }
   let said = false;
 
   function request(path, { method = 'GET', json = null } = {}) {
@@ -606,7 +645,7 @@ async function main() {
 
 export {
   BOARDS, PINNED_SHA256, USER_AGENT, docDate, docKind, entryFromRow, fileNameFor, findIn, folderYear,
-  parseTsv, parseYears, pull, renderDoc, renderTsv, target, tidy, tlsVerdict, weblink,
+  parseTsv, parseYears, proxyFromEnv, pull, renderDoc, renderTsv, target, tidy, tlsVerdict, weblink,
 };
 
 const isMain = process.argv[1] &&

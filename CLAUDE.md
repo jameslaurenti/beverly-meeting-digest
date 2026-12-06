@@ -142,7 +142,8 @@ The first design was modeled on the public Marblehead meeting digest
   with no registry slug go to `reference/laserfiche/<id>/`), and `find <text> [slug...]` searches
   what has been pulled. Text comes from the archive's own text layer, page by page; typed minutes
   and old scans read fine (OCR slips like "Standlev" happen), but the 2026 Council scans have none
-  and are logged as `none`, not filed. The archive's own full-text search returned nothing on
+  and are logged as `none`, not filed. In a cloud session it tunnels through `HTTPS_PROXY`, and the certificate check runs
+  end to end with the archive, unchanged. The archive's own full-text search returned nothing on
   2026-11-19, so pull, then `find`. State is `.ingest/archive.json`; unchanged documents are
   skipped. One request a second; a Planning Board year takes a minute or two. **The
   certificate:** the city's `*.beverlyma.gov` certificate expired 2026-06-01 and HTTP redirects to
