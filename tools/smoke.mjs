@@ -50,7 +50,8 @@ const testFiles = [
 ].sort();
 for (const f of testFiles) {
   const r = sh(["--test", f], 300_000);
-  const num = (k) => Number((r.out.match(new RegExp(`^ℹ ${k} (\\d+)`, "m")) || [])[1] ?? NaN);
+  // The spec reporter prints "ℹ pass N" in a terminal; piped output gets TAP, "# pass N".
+  const num = (k) => Number((r.out.match(new RegExp(`^(?:ℹ|#) ${k} (\\d+)`, "m")) || [])[1] ?? NaN);
   const pass = num("pass"), fail = num("fail");
   const failed = [...r.out.matchAll(/^✖ (.+?) \(\d/gm)].map((m) => m[1]).filter((n, i, a) => a.indexOf(n) === i && n !== "failing tests:");
   checks.push({
