@@ -278,8 +278,9 @@ for li in ahead.find_all(lambda n: n.tag == "li"):
     spans = li.find_all(lambda x: x.tag == "span")
     date = spans[0].text().strip()
     what = spans[2].text().strip()
-    detail = re.sub(r"\s+", " ", spans[3].text()).strip()
-    also.append({"style": "BULLET", "runs": [{"text": f"{date}: {what}. ", "bold": True}, {"text": detail}]})
+    # the detail keeps its links (a page cite, Patch, a calendar), as story paragraphs do
+    detail = clean(runs_of(spans[3]))
+    also.append({"style": "BULLET", "runs": [{"text": f"{date}: {what}. ", "bold": True}] + detail})
 srcp = [n for n in ahead.find_all(lambda n: n.tag == "p")][-1]
 rs = [r for r in clean(runs_of(srcp)) if r.get("url")]
 joined = [{"text": "Notices: ", "bold": True}]
