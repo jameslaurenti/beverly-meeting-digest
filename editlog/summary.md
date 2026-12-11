@@ -22,6 +22,7 @@ label. Read the notes and each issue's diff.md before drawing conclusions.
 | 10 | 2026-11-16 | P2 | 1756 | 2043 | 65.7% | 43.5% | 64.1% | 2 / 14 / 12 / 21 (0) |  |  | 0 words | [6] |
 | 11 | 2026-11-23 | P3 | 2707 | 2724 | 92.6% | 8.0% | 13.4% | 25 / 15 / 2 / 2 (0) |  |  | 98 words | [7] |
 | 12 | 2026-11-30 | X1 | 1138 | 1384 | 54.6% | 55.1% | 76.7% | 1 / 8 / 7 / 10 (0) |  |  | 0 words | [8] |
+| 13 | 2026-12-07 | P4 | 2219 | 1752 | 46.1% | 41.7% | 67.6% | 3 / 10 / 18 / 13 (1) |  |  | 0 words | [9] |
 
 1. 2026-09-11: No draft in git: issues 1 to 3 were first committed at publish.
 2. 2026-09-21: No draft in git: issues 1 to 3 were first committed at publish.
@@ -31,3 +32,15 @@ label. Read the notes and each issue's diff.md before drawing conclusions.
 6. 2026-11-16: First issue edited through a Google Doc copy review (research/copy-review/2026-11-16_README.md).
 7. 2026-11-23: Undercounts editing. An edit file was generated alongside the first draft and used to edit it (James, Nov 24), and the draft sat uncommitted while round 1 (Nov 20) was applied: the first commit already opens the deficit story with 'How the budget year works', a round 1 addition (research/copy-review/2026-11-23_README.md).
 8. 2026-11-30: Off-format, so a one-off label (James, Nov 30): a deep dive on how tax bills are set during a light holiday week, not the news roundup, and round 7 was a Gemini rewrite of the whole issue, checked and mostly applied by Claude. It also mixes editors: rounds 1 to 6 and 8 are Claude's words from James's spoken notes, rounds 9 and 10 his own doc edits. Not comparable with P3b or any other label (evals/weekly/2026-11-30_issue-12.md, row 7).
+9. 2026-12-07: First P4 issue. The draft commit includes two source links from the pre-publish number check, which ran a minute before the commit (evals/weekly/2026-12-07_issue-13.md, row 4). Rounds 1 to 9 came from James's notes in chat, not doc edits.
+
+## The Gemini pass (P4)
+
+Under P4 the draft to published change splits at the Gemini commit. **Pass kept**: share of the
+draft's words that survive the pass. **Pass edit distance**: words changed by the pass, as a share
+of the draft. **Kept to publish**: share of the pass's words that survive into the published issue.
+**James's edit distance**: words he changed after the pass, as a share of the pass.
+
+| Issue | Date | Pass kept | Pass edit distance | Kept to publish | James's edit distance |
+|---|---|---|---|---|---|
+| 13 | 2026-12-07 | 95.0% | 11.6% | 47.3% | 65.4% |

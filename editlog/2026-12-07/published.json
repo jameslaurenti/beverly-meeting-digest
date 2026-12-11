@@ -1,0 +1,240 @@
+{
+  "commit": "fb69a964872bc902c13c5f2f3113f32dcf2f7dcc",
+  "date": "2026-12-06T19:14:25-05:00",
+  "path": "app/beverly/digest/2026-12-07/page.tsx",
+  "number": 13,
+  "lede": "State House negotiators have agreed on a ban on students' phones for the whole school day, though the final text isn't out yet. Here is what both passed versions say, what would change at Beverly's schools, and who would write the local rules. Also: the City Council holds its tax split hearing tonight, the forecast committee approved its numbers without changes, an update on 38 Standley St, and a Marblehead charter school asked the state to add Beverly to its region.",
+  "videos": {
+    "FFC1130": "tu6PPEf7HsE",
+    "SC1202": "5xJgA-6_Sgo",
+    "PB1117": "Jit2sKWagGI"
+  },
+  "stories": [
+    {
+      "id": "phones",
+      "eyebrow": "01 · Schools",
+      "headline": "A statewide school phone ban is close. What it would change in Beverly",
+      "dek": "State House negotiators announced a deal November 30 on a bill that would ban students' phones for the whole school day and bar children under 14 from having social media accounts. The final text isn't public yet. Beverly Middle School already locks phones away all day. At Beverly High, the change would cover lunch and the time between classes. Beverly's School Committee would write the local rules.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On Monday, November 30, State House negotiators announced a “preliminary agreement” on a bill that would ban students' phones in Massachusetts public schools for the whole school day, “bell-to-bell,” and bar children under 14 from having social media accounts (WBUR). In Beverly, the middle school already locks phones away all day (handbook). The biggest change would happen at Beverly High, where students can currently use their phones between classes and at lunch (handbook).",
+          "moments": [],
+          "documents": 3
+        },
+        {
+          "kind": "p",
+          "text": "Where it stands. Negotiators from the House and Senate have worked on a single version since May. It hasn't been filed, so its exact wording isn't public. Once it is, the House and Senate vote on it as written (WBUR).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What both passed versions require",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Every personal device, all day. Phones, tablets, laptops, smartwatches and Bluetooth devices, in every grade, from the start of the school day to dismissal, including lunch and the time between classes.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Exceptions. School-issued devices used for schoolwork; a student's special education plan (IEP), 504 plan (a school plan for students with disabilities) or other disability accommodations; and a doctor's note.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Reaching your child. Each school's policy must give parents at least one way to reach their child during the day, and give students a way to reach their parents, including plans for emergencies.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Money. Neither version sets aside money for school districts to carry out the rule.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "From the bill texts (Senate) (House). The final version may differ.",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "Who would write the rules. Beverly's School Committee would approve the local policy. If it misses the deadline, a sample policy written by the state applies until it acts (Senate) (House).",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "Who would enforce it. Schools would enforce the phone rule, but couldn't suspend or expel a student for breaking it (Senate) (House). The social media rule falls on the companies, not schools or families. In the House version, they would have to check users' ages, and the state attorney general could fine them up to $5,000 for each account that breaks the rule (House).",
+          "moments": [],
+          "documents": 3
+        },
+        {
+          "kind": "p",
+          "text": "The debate. Supporters point to results in schools that already limit phones. House Speaker Ronald Mariano said “evidence shows” limits “can lead to higher test scores and bolstered participation,” and the Massachusetts Teachers Association said schools with their own limits “have reported immediate, positive effects” (NBC Boston).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Beverly Superintendent Peter Cushing said he would write to the lawmakers negotiating the bill and to the governor “stating my direct opposition.” His objection is who has to enforce it: the bill brings no new money, he said, and teachers and principals would become “the cell phone police” from the first bell to the last. He also urged parents to wait until at least eighth grade to give children phones.",
+          "moments": [
+            {
+              "src": "SC1202",
+              "s": 1074
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What's next. The digest will report what the final text says once it is filed.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "eyebrow": "02 · City budget",
+      "headline": "Tonight's Council: the tax split hearing, and the forecast is final",
+      "dek": "The City Council holds its yearly hearing on dividing property taxes between homes and businesses tonight at 7:15pm, and the city plans to send its tax rate to the state Tuesday. The Financial Forecast Committee approved its numbers unanimously without changes, leaving the expected shortfall for next year's budget at $1.63 million. Its final report, due out after a December 10 vote, is set to list options such as a Proposition 2½ override (a voter-approved property tax increase), a higher trash fee and reduced spending, rather than recommendations.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The tax split. At 7:15pm tonight, the City Council holds its yearly hearing on how to divide property taxes between homes and businesses (p. 1). The city's tax assessors present this year's figures at the meeting, and the city plans to send its tax rate to the state on Tuesday (p. 63).",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "The forecast. On Monday, November 30, the Financial Forecast Committee approved its numbers unanimously, with no changes, leaving the expected shortfall for the budget year starting next July at $1.63 million.",
+          "moments": [
+            {
+              "src": "FFC1130",
+              "s": 5220
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The committee votes on its final report Thursday, December 10, and then makes it public (p. 1). Members agreed it should list options for the Mayor and Council, not recommendations. Ways to raise money include a Proposition 2½ override (a voter-approved property tax increase), a higher trash fee or more school fees. The other option is reducing services and spending; Councilor Matt St. Hilaire asked to add “financial management and cost control,” which he said is different from cutting services.",
+          "moments": [
+            {
+              "src": "FFC1130",
+              "s": 6845
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "Two money requests. At 8:30pm, the Council holds a hearing on the Mayor's request for $20,000 “in support of the City's DEIB and other initiatives within the Executive office” this budget year. His letter says it must be decided before the tax rate goes to the state (p. 63). On November 9, a move to restore the $62,621 cut in June for the city's part-time diversity, equity, inclusion and belonging (DEIB) director failed 4-4, and the Council voted 5-3 to ask the Mayor for $20,000 for the volunteer Human Rights Committee.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "The Mayor also asks the Council to move $46,509 to pay for a new contract with the city's emergency dispatchers, who are part of IAFF Local 1669. The contract covers the budget years ending June 2026 and June 2027, with back pay to July 2025. Under the request, $40,000 would come from a reserve fund for union contracts and $6,509 from the reserve fund for unforeseen expenses (p. 65). Tonight, the Council sets a date for a hearing on that request.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "standley",
+      "eyebrow": "03 · Development",
+      "headline": "38 Standley St: no design review before December 15, and a second cost estimate",
+      "dek": "The city's Design Review Board won't submit a report on Waring School's 38 Standley St plan before the Planning Board's December 15 hearing. A new estimate in the city's file puts keeping the oldest part of the house and adding a wing at about $1.1 million, compared with the $3.5 million Waring's engineer cited for restoring the house. The two figures price different jobs, and neither is a contractor's bid.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Waring School owns 38 Standley St, in Ward 6, where an empty house whose oldest part dates to the early 1700s stands beside an early 1800s shoe shop. Waring wants to replace the house with four new homes. A working group has proposed a plan that keeps it, and the two sides disagree on what saving it would cost.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Waring's plan returns to the Planning Board on Tuesday, December 15. The city's Design Review Board won't give a report first. Its December 3 meeting didn't have a quorum (the minimum number of members needed to hold a meeting), and its 45-day review period ends December 12, so it “will not be able to review and provide a report” before the hearing (letter).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What that means. The city's zoning rules give boards like this one 45 days to weigh in, and the Planning Board has to wait out that window before acting, not for the reports themselves. So the board could vote on December 15 without the design board's advice.",
+          "moments": [
+            {
+              "src": "PB1117",
+              "s": 9265
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "A second cost estimate. The city's project file now includes a one-page estimate, prepared for Waring's senior management in November, of about $1.1 million (estimate). It prices a smaller job than the $3.5 million Waring's engineer gave the Planning Board on November 17: it keeps the 1720s house and a small study, about a third of the existing house's floor space, removes the rest, and adds a new wing. The share is the digest's arithmetic from the estimate's table.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "charter",
+      "eyebrow": "04 · Schools",
+      "headline": "The state could add Beverly to a Marblehead charter school's region",
+      "dek": "Marblehead Community Charter Public School, a public charter school for grades 4 to 8, has asked the state to add Beverly and Peabody to the area it serves, which would give Beverly applicants priority in its admissions lottery. Beverly's superintendent asked the state to reject the request. The state board could take up the request no earlier than January 27.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Marblehead Community Charter Public School, a public charter school for grades 4 to 8, has asked the state to add Beverly and Peabody to its region, the group of towns it serves. Its limit of 230 students wouldn't change. The state board could take up the request no earlier than January 27, and only if the education commissioner recommends approval (state notice).",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What it would mean. Beverly children can already apply, and the equivalent of 11 full-time Beverly students attended last school year. Beverly paid $242,220 in tuition for them (state data). Joining the region would give Beverly applicants the same priority in the school's admissions lottery as students from Marblehead, Swampscott and Nahant (state rules). The school has enrolled more than 20 percent of its students from outside its region, above the state's limit, and has until October 2028 to fix that (p. 2).",
+          "moments": [],
+          "documents": 3
+        },
+        {
+          "kind": "p",
+          "text": "The superintendent's objection. In a December 2 letter, Superintendent Peter Cushing asked the state to reject the request. He argued that the school hasn't had time to show whether recruiting inside its current region works, and that adding Beverly “could increase the district's ongoing charter school tuition obligations” (p. 21).",
+          "moments": [
+            {
+              "src": "SC1202",
+              "s": 914
+            }
+          ],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 21",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Council agenda, Dec 7 (p. 1) Legal Affairs agenda, Dec 7 (p. 1) School policy subcommittee agenda, Dec 7 (p. 1) Camp Paradise meeting agenda, Dec 8 (p. 1) Conservation Commission agenda, Dec 8 (p. 1) Forecast Committee notice, Dec 10 (p. 1) Planning Board notice, 37 Enon St Planning Board notice, 38 Standley St School Committee agenda, Dec 2 (p. 1) Agendas",
+          "moments": [],
+          "documents": 10
+        }
+      ]
+    }
+  ]
+}
