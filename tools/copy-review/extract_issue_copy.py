@@ -174,6 +174,12 @@ def figure_block(fig, out):
             cells = [span_join(c, " ") for c in tr.find_all(lambda x: x.tag in ("th", "td"))]
             out.append(plain("NORMAL", " | ".join(cells)))
     for i, li in enumerate(fig.find_all(lambda x: x.tag == "li"), 1):
+        if li.parent is not None and li.parent.tag == "ul":
+            # a card of labeled points, not steps: keep each item whole, bold label and all
+            r = para("BULLET", runs_of(li))
+            if r["runs"]:
+                out.append(r)
+            continue
         ps = li.find_all(lambda x: x.tag == "p")
         if not ps:
             # a step list whose items are bare spans (marker, then what and when)
@@ -225,6 +231,12 @@ def walk(node, out):
                         + (clean(runs_of(summ[0])) if summ else [])})
             for n in k.find_all(lambda x: x.tag == "p"):
                 out.append(para("NORMAL", runs_of(n)))
+        elif k.tag == "aside":
+            # A side note set in smaller type beside the story; its text sits directly in the aside.
+            r = para("NORMAL", runs_of(k))
+            if r["runs"]:
+                r["runs"] = [{"text": "Side note, in smaller type: ", "italic": True}] + r["runs"]
+                out.append(r)
         elif k.tag in ("ul", "ol"):
             for li in k.find_all(lambda x: x.tag == "li"):
                 out.append(para("BULLET", runs_of(li)))
