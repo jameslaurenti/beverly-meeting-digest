@@ -1,1 +1,15 @@
-{}
+{
+  "taxes": [
+    {
+      "number": "$10.79",
+      "formula": "$11.95 * 90.2829%",
+      "inputs": {
+        "11.95": "The single rate for all property, as the chief assessor gave it on Dec 7 (1784 s), shown in the paragraph",
+        "90.2829%": "The minimum residential factor the Council adopted on Dec 7 (2056 s; vote at 8191 s), shown in the paragraph as 90.28 percent"
+      },
+      "why": "This year's rate for homes, which the state has not yet approved. A residential factor is the home rate as a share of the single rate. It matches the assessor's average bill: $9,195 / $852,200 = $10.79 per $1,000. Labeled in its paragraph as the digest's arithmetic. The estimate tool (TaxEstimate.tsx) uses it with the state's FY2026 rate, $10.81, and the single rate, $11.95.",
+      "value": 10.7889,
+      "sig": 4
+    }
+  ]
+}
