@@ -130,6 +130,18 @@ for li in (nav[0].find_all(lambda x: x.tag == "li") if nav else []):
         toc.append(para("BULLET", runs))
 if toc:
     summary += [plain("NORMAL", "In this issue (the contents box):")] + toc
+# Issue 14 round 8 on: the lead links to its story, and an "Also in this issue" block under it
+# lists the other stories, each a topic link and a line in its own <p>.
+also = [n for n in root.find_all(lambda n: n.tag == "nav" and n.attrs.get("aria-label") == "Also in this issue")]
+items = []
+for li in (also[0].find_all(lambda x: x.tag == "li") if also else []):
+    topic = next((k for k in li.kids if isinstance(k, Node) and k.tag == "a"), None)
+    line = next((k for k in li.kids if isinstance(k, Node) and k.tag == "p"), None)
+    if topic is None or line is None:
+        continue
+    items.append(para("BULLET", [{"text": topic.text().strip() + ": ", "bold": True}] + runs_of(line)))
+if items:
+    summary += [plain("NORMAL", "Also in this issue (the list under the summary):")] + items
 tabs.append({"title": "Top summary", "paras": [
     plain("HEADING_1", "Top summary"),
     plain("NOTE", "The summary under the masthead, shown first on the page."),
