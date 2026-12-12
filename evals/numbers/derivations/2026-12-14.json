@@ -7,9 +7,30 @@
         "11.95": "The single rate for all property, as the chief assessor gave it on Dec 7 (1784 s), shown in the paragraph",
         "90.2829%": "The minimum residential factor the Council adopted on Dec 7 (2056 s; vote at 8191 s), shown in the paragraph as 90.28 percent"
       },
-      "why": "This year's rate for homes, which the state has not yet approved. A residential factor is the home rate as a share of the single rate. It matches the assessor's average bill: $9,195 / $852,200 = $10.79 per $1,000. Labeled in its paragraph as the digest's arithmetic. The estimate tool (TaxEstimate.tsx) uses it with the state's FY2026 rate, $10.81, and the single rate, $11.95.",
+      "why": "This year's rate for homes, which the state has not yet approved. A residential factor is the home rate as a share of the single rate. It matches the assessor's average bill: $9,195 / $852,200 = $10.79 per $1,000. Labeled as the digest's arithmetic in the estimate tool's note (from round 5; before that, in its own paragraph). The estimate tool (TaxEstimate.tsx) uses it with the state's FY2026 rate, $10.81, and the single rate, $11.95.",
       "value": 10.7889,
       "sig": 4
+    },
+    {
+      "number": "$10,184",
+      "formula": "$852,200 * $11.95 / 1000",
+      "inputs": {
+        "852,200": "The average single-family value for FY2027, as the chief assessor gave it on Dec 7 (2278 s), shown in the paragraph",
+        "11.95": "The single rate for all property, as the chief assessor gave it on Dec 7 (1784 s), shown in the paragraph"
+      },
+      "why": "The average single-family home's bill if every class paid one rate, to show what the split does to one home's bill. Labeled in its paragraph as the digest's arithmetic from Golden's single rate.",
+      "value": 10183.79,
+      "sig": 5
+    },
+    {
+      "number": "$989",
+      "formula": "$10,184 - $9,195",
+      "inputs": {
+        "9,195": "The average single-family bill for FY2027, as the chief assessor gave it on Dec 7 (2286 s), shown in the paragraph"
+      },
+      "why": "How much more the average home would pay at one rate. Obvious math from two numbers the paragraph shows, and the paragraph's label covers the $10,184 it rests on.",
+      "value": 988.79,
+      "sig": 3
     }
   ]
 }
