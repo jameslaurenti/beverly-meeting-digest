@@ -120,6 +120,16 @@ for n in blocks[start:]:
         summary.append(para("BULLET", runs_of(n)))
     else:
         summary.append(para("NORMAL", runs_of(n)))
+# From issue 14 the contents box carries a topic and one line per story; show those lines too.
+# Older issues' contents boxes list headlines only (no text after the link) and are skipped.
+nav = [n for n in root.find_all(lambda n: n.tag == "nav" and n.attrs.get("aria-label") == "In this issue")]
+toc = []
+for li in (nav[0].find_all(lambda x: x.tag == "li") if nav else []):
+    runs = [r for r in runs_of(li) if not re.fullmatch(r"\s*\d\d\s*", r["text"])]
+    if len(runs) > 1:
+        toc.append(para("BULLET", runs))
+if toc:
+    summary += [plain("NORMAL", "In this issue (the contents box):")] + toc
 tabs.append({"title": "Top summary", "paras": [
     plain("HEADING_1", "Top summary"),
     plain("NOTE", "The summary under the masthead, shown first on the page."),
