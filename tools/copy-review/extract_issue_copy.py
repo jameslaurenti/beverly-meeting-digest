@@ -109,12 +109,21 @@ tabs = []
 
 # Header tab: standfirst
 header = [h for h in root.find_all(lambda n: n.tag == "header") if h.find_all(lambda x: x.tag == "h1")][0]
-paras = header.find_all(lambda n: n.tag == "p")
+# The summary starts at the large paragraph under the masthead (text-xl); older issues have
+# only that one. From issue 14 a short list of the other stories may follow it.
+blocks = header.find_all(lambda n: n.tag in ("p", "li"))
+start = next((i for i, n in enumerate(blocks) if n.tag == "p" and "text-xl" in (n.attrs.get("class") or "")),
+             max(i for i, n in enumerate(blocks) if n.tag == "p"))
+summary = []
+for n in blocks[start:]:
+    if n.tag == "li":
+        summary.append(para("BULLET", runs_of(n)))
+    else:
+        summary.append(para("NORMAL", runs_of(n)))
 tabs.append({"title": "Top summary", "paras": [
     plain("HEADING_1", "Top summary"),
-    plain("NOTE", "The paragraph under the masthead, shown first on the page."),
-    para("NORMAL", runs_of(paras[-1])),
-]})
+    plain("NOTE", "The summary under the masthead, shown first on the page."),
+] + summary})
 
 # Story tabs. Titles come from argv[3] (JSON, section id -> tab title) or default to the
 # section's position and id. Any <section> with a data-dek is a story.
