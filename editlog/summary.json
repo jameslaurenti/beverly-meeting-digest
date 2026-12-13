@@ -308,5 +308,37 @@
     },
     "process": "P4",
     "note": "First P4 issue. The draft commit includes two source links from the pre-publish number check, which ran a minute before the commit (evals/weekly/2026-12-07_issue-13.md, row 4). Rounds 1 to 9 came from James's notes in chat, not doc edits."
+  },
+  {
+    "slug": "2026-12-14",
+    "issue": 14,
+    "hasDraft": true,
+    "draftWords": 1098,
+    "publishedWords": 1695,
+    "wordsChanged": 1295,
+    "changeRate": 1.179,
+    "draftKept": 0.441,
+    "publishedNew": 0.714,
+    "paragraphs": {
+      "kept": 0,
+      "rewritten": 2,
+      "cut": 13,
+      "added": 16,
+      "moved": 0
+    },
+    "storiesCut": [],
+    "storiesAdded": [
+      "phones",
+      "perry"
+    ],
+    "wordsChangedAfterPublishing": 0,
+    "pass": {
+      "draftKept": 0.925,
+      "changeRate": 0.301,
+      "keptToPublished": 0.419,
+      "jamesChangeRate": 0.979
+    },
+    "process": "P5",
+    "note": "First P5 issue. Published Sunday night, Dec 13, from round 13. Draft to published includes late news in its own commits, not James's edits: the school phone bill's final votes (Dec 10), the School Committee's Dec 16 agendas, and the Dec 10 Financial Forecast Committee (the Mayor paragraph and the send-off that became story 05). Rounds 1 to 13 came from James's notes in chat, not doc edits; round 1 rewrote the lead story's framing. Gemini pass was light (about 45 changes)."
   }
 ]

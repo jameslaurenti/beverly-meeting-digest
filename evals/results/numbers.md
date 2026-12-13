@@ -31,6 +31,8 @@ not checked. Draft is the first committed draft (see editlog/PROCESS.md for how 
 | 2026-11-30 | published | 35 | 15 | 9 | 11% | 0% | 0 | 15 | 10 |
 | 2026-12-07 | draft | 29 | 0 | 7 | 14% | 14% |  |  |  |
 | 2026-12-07 | published | 16 | 0 | 2 | 50% | 50% | 0 | 2 | 2 |
+| 2026-12-14 | draft | 14 | 0 | 12 | 100% | 92% |  |  |  |
+| 2026-12-14 | published | 20 | 2 | 15 | 93% | 87% | 1 | 1 | 3 |
 
 Needs James and Claude to fix are counted for published issues only: that's what the pre-publish read is for.
 
@@ -354,3 +356,21 @@ FYI: 10 (heard elsewhere in the recording, unit unsaid, or from a cited document
 - about a sixth (standley): stale note.
 
 FYI: 2 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).
+
+### 2026-12-14
+
+**Needs James: 1** (weekly budget 5)
+
+- **14** (phones): in the summary line but not in the story's body.
+
+**Claude to fix: 1**
+
+- $10.79 (taxes): derivation note no longer matches the copy.
+
+**Declared math: 3**
+
+- $10.79 (taxes): stale note.
+- $10,184 (taxes): math checks, not obvious, disclosed.
+- $989 (taxes): math checks, obvious, disclosed.
+
+FYI: 3 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).

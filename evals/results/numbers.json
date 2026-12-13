@@ -1,13 +1,13 @@
 {
   "eval": "numbers",
-  "at": "2026-12-11T12:38:02.688Z",
-  "code": "ebaac7f",
+  "at": "2026-12-13T22:14:07.552Z",
+  "code": "7f04f2b",
   "window": {
     "before": 60,
     "after": 300
   },
   "budget": 5,
-  "transcripts": 36,
+  "transcripts": 37,
   "results": {
     "2026-09-11": {
       "published": {
@@ -6335,6 +6335,458 @@
             "raw": "45",
             "status": "found",
             "how": "exact",
+            "at": null
+          }
+        ]
+      }
+    },
+    "2026-12-14": {
+      "draft": {
+        "counts": {
+          "numbers": 14,
+          "votes": 2,
+          "smallCounts": 1,
+          "derived": 0,
+          "notLinked": 2,
+          "noTranscript": 0,
+          "checked": 12,
+          "exact": 11,
+          "rounded": 0,
+          "unitDropped": 1,
+          "elsewhere": 0,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 1,
+        "tracedStrict": 0.917,
+        "triage": {
+          "needsJames": [
+            {
+              "story": "humanrights",
+              "number": "$62,621",
+              "why": "in the summary line but not in the story's body"
+            },
+            {
+              "story": "humanrights",
+              "number": "4-4",
+              "why": "in the summary line but not in the story's body"
+            },
+            {
+              "story": "taxes",
+              "number": "$361",
+              "why": "in the headline but not in the story's body"
+            },
+            {
+              "story": "taxes",
+              "number": "$8,833",
+              "why": "in the summary line but not in the story's body"
+            },
+            {
+              "story": "taxes",
+              "number": "$9,195",
+              "why": "in the summary line but not in the story's body"
+            },
+            {
+              "story": "top summary",
+              "number": "$361",
+              "why": "in the top summary but not in any story"
+            }
+          ],
+          "claudeToFix": [
+            {
+              "story": "taxes",
+              "number": "$10.79",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxes",
+              "number": "$10,184",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            },
+            {
+              "story": "taxes",
+              "number": "$989",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "taxes",
+              "number": "$1 million",
+              "paragraph": 2,
+              "why": "matched only with the unit unsaid"
+            }
+          ],
+          "derived": [
+            {
+              "story": "taxes",
+              "number": "$10.79",
+              "status": "stale note"
+            },
+            {
+              "story": "taxes",
+              "number": "$10,184",
+              "status": "stale note"
+            },
+            {
+              "story": "taxes",
+              "number": "$989",
+              "status": "stale note"
+            }
+          ],
+          "overBudget": true
+        },
+        "perNumber": [
+          {
+            "story": "humanrights",
+            "paragraph": 0,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 3,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 5,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 7,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 7,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 8,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "11.47 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "20.07 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "$12 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$7,521",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$7,859",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 2,
+            "raw": "$1 million",
+            "status": "found",
+            "how": "unit dropped",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 2,
+            "raw": "$1.2 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          }
+        ]
+      },
+      "published": {
+        "counts": {
+          "numbers": 20,
+          "votes": 2,
+          "smallCounts": 3,
+          "derived": 2,
+          "notLinked": 3,
+          "noTranscript": 0,
+          "checked": 15,
+          "exact": 12,
+          "rounded": 1,
+          "unitDropped": 1,
+          "elsewhere": 1,
+          "notFound": 0,
+          "notFoundCitesDoc": 0
+        },
+        "traced": 0.933,
+        "tracedStrict": 0.867,
+        "triage": {
+          "needsJames": [
+            {
+              "story": "phones",
+              "number": "14",
+              "why": "in the summary line but not in the story's body"
+            }
+          ],
+          "claudeToFix": [
+            {
+              "story": "taxes",
+              "number": "$10.79",
+              "paragraph": null,
+              "why": "derivation note no longer matches the copy"
+            }
+          ],
+          "fyi": [
+            {
+              "story": "taxes",
+              "number": "$989",
+              "why": "hedged number in the summary line"
+            },
+            {
+              "story": "taxes",
+              "number": "$11.95",
+              "paragraph": 1,
+              "why": "heard elsewhere in the recording (1774s)"
+            },
+            {
+              "story": "taxes",
+              "number": "$1,000",
+              "paragraph": 1,
+              "why": "matched only with the unit unsaid"
+            }
+          ],
+          "derived": [
+            {
+              "story": "taxes",
+              "number": "$10.79",
+              "status": "stale note"
+            },
+            {
+              "story": "taxes",
+              "number": "$10,184",
+              "status": "math checks",
+              "paragraph": 1,
+              "result": 10183.79,
+              "precision": "about",
+              "obvious": false,
+              "disclosed": true,
+              "unsourced": []
+            },
+            {
+              "story": "taxes",
+              "number": "$989",
+              "status": "math checks",
+              "paragraph": 1,
+              "result": 989,
+              "precision": "as written",
+              "obvious": true,
+              "disclosed": true,
+              "unsourced": []
+            }
+          ],
+          "overBudget": false
+        },
+        "perNumber": [
+          {
+            "story": "humanrights",
+            "paragraph": 0,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 1,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 2,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 2,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 3,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 4,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 5,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 6,
+            "raw": "$20,000",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "humanrights",
+            "paragraph": 7,
+            "raw": "$20,000",
+            "status": "unlinked, no document"
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "11.47 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "20.07 percent",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 0,
+            "raw": "$12 million",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$817,200",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$852,200",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$9,195",
+            "status": "found",
+            "how": "exact",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$361",
+            "status": "found",
+            "how": "rounded",
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$10,184",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$989",
+            "status": "not found",
+            "how": null,
+            "at": null
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$11.95",
+            "status": "elsewhere",
+            "how": "rounded",
+            "at": 1774
+          },
+          {
+            "story": "taxes",
+            "paragraph": 1,
+            "raw": "$1,000",
+            "status": "found",
+            "how": "unit dropped",
             "at": null
           }
         ]

@@ -1,0 +1,1135 @@
+{
+  "slug": "2026-12-14",
+  "draftToPublished": {
+    "ledeChanged": true,
+    "wordsBefore": 1098,
+    "wordsAfter": 1695,
+    "wordsChanged": 1295,
+    "changeRate": 1.179,
+    "draftKept": 0.441,
+    "publishedNew": 0.714,
+    "storiesCut": [],
+    "storiesAdded": [
+      "phones",
+      "perry"
+    ],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 0,
+      "rewritten": 2,
+      "cut": 13,
+      "added": 16,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "humanrights",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 615,
+        "wordsAfter": 889,
+        "wordsChanged": 732,
+        "changeRate": 1.19,
+        "draftKept": 0.338,
+        "publishedNew": 0.766,
+        "counts": {
+          "kept": 0,
+          "rewritten": 0,
+          "cut": 10,
+          "added": 13,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "cut",
+            "before": 0,
+            "words": 78
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 84
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 18
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 60
+          },
+          {
+            "op": "cut",
+            "before": 4,
+            "words": 30
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 50
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 63
+          },
+          {
+            "op": "cut",
+            "before": 7,
+            "words": 62
+          },
+          {
+            "op": "cut",
+            "before": 8,
+            "words": 67
+          },
+          {
+            "op": "cut",
+            "before": 9,
+            "words": 25
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 53
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 65
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 46
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 4,
+            "words": 75
+          },
+          {
+            "op": "added",
+            "after": 5,
+            "words": 81
+          },
+          {
+            "op": "added",
+            "after": 6,
+            "words": 68
+          },
+          {
+            "op": "added",
+            "after": 7,
+            "words": 36
+          },
+          {
+            "op": "added",
+            "after": 8,
+            "words": 96
+          },
+          {
+            "op": "added",
+            "after": 9,
+            "words": 35
+          },
+          {
+            "op": "added",
+            "after": 10,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 11,
+            "words": 45
+          },
+          {
+            "op": "added",
+            "after": 12,
+            "words": 83
+          }
+        ]
+      },
+      {
+        "id": "taxes",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 242,
+        "wordsAfter": 265,
+        "wordsChanged": 217,
+        "changeRate": 0.897,
+        "draftKept": 0.347,
+        "publishedNew": 0.683,
+        "counts": {
+          "kept": 0,
+          "rewritten": 0,
+          "cut": 3,
+          "added": 3,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "cut",
+            "before": 0,
+            "words": 70
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 28
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 77
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 86
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 75
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 28
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 116,
+        "wordsAfter": 118,
+        "wordsChanged": 4,
+        "changeRate": 0.034,
+        "draftKept": 0.983,
+        "publishedNew": 0.034,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.969,
+            "moved": false,
+            "wordsChanged": 2
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 48,
+        "wordsAfter": 55,
+        "wordsChanged": 7,
+        "changeRate": 0.146,
+        "draftKept": 1,
+        "publishedNew": 0.127,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.86,
+            "moved": false,
+            "wordsChanged": 7
+          }
+        ]
+      },
+      {
+        "id": "phones",
+        "op": "added",
+        "headline": "The statewide school phone ban is on the Governor's desk",
+        "words": 149
+      },
+      {
+        "id": "perry",
+        "op": "added",
+        "headline": "One last walkthrough from the Council's budget analyst",
+        "words": 162
+      }
+    ]
+  },
+  "publishedToFinal": {
+    "ledeChanged": false,
+    "wordsBefore": 1695,
+    "wordsAfter": 1695,
+    "wordsChanged": 0,
+    "changeRate": 0,
+    "draftKept": 1,
+    "publishedNew": 0,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 24,
+      "rewritten": 0,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "humanrights",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 889,
+        "wordsAfter": 889,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 13,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 7,
+            "after": 7,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 8,
+            "after": 8,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 9,
+            "after": 9,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 10,
+            "after": 10,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 11,
+            "after": 11,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 12,
+            "after": 12,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "taxes",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 265,
+        "wordsAfter": 265,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "phones",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 149,
+        "wordsAfter": 149,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 2,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 118,
+        "wordsAfter": 118,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "perry",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 162,
+        "wordsAfter": 162,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 4,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 55,
+        "wordsAfter": 55,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  },
+  "draftToGemini": {
+    "ledeChanged": true,
+    "wordsBefore": 1098,
+    "wordsAfter": 1330,
+    "wordsChanged": 331,
+    "changeRate": 0.301,
+    "draftKept": 0.925,
+    "publishedNew": 0.236,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 2,
+      "rewritten": 13,
+      "cut": 0,
+      "added": 1,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "humanrights",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 615,
+        "wordsAfter": 684,
+        "wordsChanged": 140,
+        "changeRate": 0.228,
+        "draftKept": 0.911,
+        "publishedNew": 0.181,
+        "counts": {
+          "kept": 1,
+          "rewritten": 9,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.95,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.952,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 3,
+            "similarity": 0.538,
+            "moved": false,
+            "wordsChanged": 36
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.592,
+            "moved": false,
+            "wordsChanged": 20
+          },
+          {
+            "op": "rewritten",
+            "before": 5,
+            "after": 5,
+            "similarity": 0.64,
+            "moved": false,
+            "wordsChanged": 18
+          },
+          {
+            "op": "rewritten",
+            "before": 6,
+            "after": 6,
+            "similarity": 0.841,
+            "moved": false,
+            "wordsChanged": 11
+          },
+          {
+            "op": "rewritten",
+            "before": 7,
+            "after": 7,
+            "similarity": 0.891,
+            "moved": false,
+            "wordsChanged": 7
+          },
+          {
+            "op": "rewritten",
+            "before": 8,
+            "after": 8,
+            "similarity": 0.651,
+            "moved": false,
+            "wordsChanged": 30
+          },
+          {
+            "op": "rewritten",
+            "before": 9,
+            "after": 9,
+            "similarity": 0.885,
+            "moved": false,
+            "wordsChanged": 3
+          }
+        ]
+      },
+      {
+        "id": "taxes",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 242,
+        "wordsAfter": 398,
+        "wordsChanged": 182,
+        "changeRate": 0.752,
+        "draftKept": 0.897,
+        "publishedNew": 0.455,
+        "counts": {
+          "kept": 0,
+          "rewritten": 3,
+          "cut": 0,
+          "added": 1,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.674,
+            "moved": false,
+            "wordsChanged": 30
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.73,
+            "moved": false,
+            "wordsChanged": 10
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 3,
+            "similarity": 0.508,
+            "moved": false,
+            "wordsChanged": 61
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 78
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 116,
+        "wordsAfter": 118,
+        "wordsChanged": 4,
+        "changeRate": 0.034,
+        "draftKept": 0.983,
+        "publishedNew": 0.034,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.969,
+            "moved": false,
+            "wordsChanged": 2
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 48,
+        "wordsAfter": 48,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  },
+  "geminiToPublished": {
+    "ledeChanged": true,
+    "wordsBefore": 1330,
+    "wordsAfter": 1695,
+    "wordsChanged": 1302,
+    "changeRate": 0.979,
+    "draftKept": 0.419,
+    "publishedNew": 0.671,
+    "storiesCut": [],
+    "storiesAdded": [
+      "phones",
+      "perry"
+    ],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 1,
+      "rewritten": 3,
+      "cut": 12,
+      "added": 14,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "humanrights",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 684,
+        "wordsAfter": 889,
+        "wordsChanged": 718,
+        "changeRate": 1.05,
+        "draftKept": 0.37,
+        "publishedNew": 0.715,
+        "counts": {
+          "kept": 0,
+          "rewritten": 2,
+          "cut": 8,
+          "added": 11,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 5,
+            "similarity": 0.457,
+            "moved": false,
+            "wordsChanged": 44
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 6,
+            "similarity": 0.5,
+            "moved": false,
+            "wordsChanged": 34
+          },
+          {
+            "op": "cut",
+            "before": 0,
+            "words": 80
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 84
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 18
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 49
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 69
+          },
+          {
+            "op": "cut",
+            "before": 7,
+            "words": 64
+          },
+          {
+            "op": "cut",
+            "before": 8,
+            "words": 86
+          },
+          {
+            "op": "cut",
+            "before": 9,
+            "words": 26
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 53
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 65
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 46
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 4,
+            "words": 75
+          },
+          {
+            "op": "added",
+            "after": 7,
+            "words": 36
+          },
+          {
+            "op": "added",
+            "after": 8,
+            "words": 96
+          },
+          {
+            "op": "added",
+            "after": 9,
+            "words": 35
+          },
+          {
+            "op": "added",
+            "after": 10,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 11,
+            "words": 45
+          },
+          {
+            "op": "added",
+            "after": 12,
+            "words": 83
+          }
+        ]
+      },
+      {
+        "id": "taxes",
+        "op": "edited",
+        "headlineChanged": true,
+        "dekChanged": true,
+        "wordsBefore": 398,
+        "wordsAfter": 265,
+        "wordsChanged": 350,
+        "changeRate": 0.879,
+        "draftKept": 0.244,
+        "publishedNew": 0.634,
+        "counts": {
+          "kept": 0,
+          "rewritten": 0,
+          "cut": 4,
+          "added": 3,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "cut",
+            "before": 0,
+            "words": 92
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 37
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 78
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 124
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 86
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 75
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 28
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 118,
+        "wordsAfter": 118,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 48,
+        "wordsAfter": 55,
+        "wordsChanged": 7,
+        "changeRate": 0.146,
+        "draftKept": 1,
+        "publishedNew": 0.127,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.86,
+            "moved": false,
+            "wordsChanged": 7
+          }
+        ]
+      },
+      {
+        "id": "phones",
+        "op": "added",
+        "headline": "The statewide school phone ban is on the Governor's desk",
+        "words": 149
+      },
+      {
+        "id": "perry",
+        "op": "added",
+        "headline": "One last walkthrough from the Council's budget analyst",
+        "words": 162
+      }
+    ]
+  }
+}

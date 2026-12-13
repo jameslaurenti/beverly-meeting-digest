@@ -1,0 +1,262 @@
+{
+  "commit": "6d5d984b610200e6b67e7ba604a0e6b540b84981",
+  "date": "2026-12-13T17:12:23-05:00",
+  "path": "app/beverly/digest/2026-12-14/page.tsx",
+  "number": 14,
+  "lede": "The City Council reversed course on December 7, voting 6-2 against the $20,000 it had asked for in November for the volunteer Human Rights Committee. Councilors who raised doubts worried it could stand in for the part-time diversity, equity, inclusion and belonging (DEIB) director's job the Council cut in June, which they want back. Read the story",
+  "videos": {
+    "CC1207": "rcKzLAdHpzw",
+    "COD1210": "zCMbK9PZpHA",
+    "FFC1210": "MB9vZiY4bMc"
+  },
+  "stories": [
+    {
+      "id": "humanrights",
+      "eyebrow": "01 · City Council",
+      "headline": "The Council votes down the $20,000 it asked for, 6-2",
+      "dek": "On December 7, the City Council voted 6-2 against the $20,000 it had asked for in November for the volunteer Human Rights Committee, minutes after its Finance and Property committee recommended the money. Only Councilor Scott Houseman, who proposed the request in September, and Councilor Kathleen Feldman voted for it. Councilors who raised doubts said the city should bring back the job of its part-time diversity, equity, inclusion and belonging (DEIB) director, which the Council cut in June.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On Monday, December 7, the City Council voted 6-2 against the $20,000 it had asked for in November for the volunteer Human Rights Committee (Order #315), minutes after its Finance and Property committee recommended the money. Councilors Scott Houseman and Kathleen Feldman voted yes, and the other six councilors there voted no.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What councilors said. Five councilors spoke on the request. Mullady, Flowers and Sonia voted no. Each said the city should bring back the director's job or a staff role like it, and each worried the $20,000 could be taken as a substitute. Houseman and Feldman voted yes. Councilors Crowley, Rotondo and Spang voted no without speaking on it, and Councilor Matt St. Hilaire was absent.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Mullady was the only councilor to say he would vote no, calling the $20,000 “a copout” for the director's job. Earlier he had asked to raise the amount to fully fund the job; Flowers said it couldn't change because the hearing had been advertised at $20,000.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 8082
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flowers, the Council President, said in committee that she was torn and hadn't decided how she would vote. She called the June cut “a regrettable decision” and worried the $20,000 could cut short a fuller discussion about bringing the work back to city staff: “we're asking a group of volunteers to take on work that the city rightly owns.”",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7634
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Sonia said he felt “pretty torn.” He called the June cut “a profound mistake” and wants the director's job back. But he said he would struggle to leave $20,000 unused when it could help vulnerable communities, and that “with the right folks around the table, that money could be used wisely.” His concern was the committee: it needs enough members to meet, and a plan, since “we're still spitballing.” In the end, he voted no.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7075
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Houseman, who proposed the request, pointed to volunteer boards such as the Community Preservation Committee, which decides how to spend hundreds of thousands of dollars, and said the Human Rights Committee “can certainly be relied upon” to spend up to $20,000. Later, in committee, answering Flowers's worry that the money could cut short talk of bringing back a staff role, he said he hoped it would not be seen as “an either-or” but as “one of many things we can do.”",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 5736
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Feldman, who chairs the Finance and Property committee, supported the request. She said the order doesn't rule out other work, and that from what the Mayor said, his office would manage the money with oversight. She called the $20,000 “not what we had before,” but didn't want the work to get nothing: “I'd like to support the work in some form by the end of this fiscal year.”",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7724
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Public comment. Eight people spoke during public comment and the hearing. One read a statement from the former director, and several asked the Council to bring back the job. On the $20,000, speakers raised three concerns:",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Too few members. The committee has 11 seats, and speakers said only four or five are filled. In October the Council eased the committee's quorum rule, the number of members it needs to meet and vote: it now counts a quorum from the seats that are filled, once at least seven are (p. 62). With four or five members, the change doesn't apply yet, and speakers said the committee still can't reach a quorum. Several asked councilors to help the Mayor fill the seats, and two said that should come before any money is spent.",
+          "moments": [],
+          "documents": 1
+        },
+        {
+          "kind": "li",
+          "text": "No plan yet. One speaker said the request set no goals, and worried that without a plan, little to show for the money in a year could be taken as proof the work never mattered.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Where the money would go. The committee's chair said the Mayor's request doesn't name the committee or limit the money to DEIB work (p. 63). The Mayor said his “first, second, and third thoughts” were that all of it would go to the committee, and that he would look elsewhere only if it couldn't spend the money well.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 5659
+            }
+          ],
+          "documents": 1
+        },
+        {
+          "kind": "p",
+          "text": "What's next. No further vote on the money is scheduled. All five councilors who spoke said the DEIB work isn't finished, and in November Feldman said she wants the director's job to “come back under HR in a different form” in the next budget ().",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The Mayor. Three days later, Mayor Michael Cahill, who writes the budget the Council votes on, said where he stands. At the Financial Forecast Committee on December 10, members were debating a line in their final report that listed cutting “non-essential positions” as one way to save money. Cahill called the term “absurd” and “very subjective,” then said of a DEIB director: “I think it's critical that we have one. I think it's critical that the school has one, the city has one.”",
+          "moments": [
+            {
+              "src": "FFC1210",
+              "s": 5371
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "taxes",
+      "eyebrow": "02 · Taxes",
+      "headline": "The Council keeps the tax rate split: what it means for your bill",
+      "dek": "The City Council again voted to split the property tax rate as far toward businesses as state law allows, as it has every year since the 2022 budget year. The average single-family home's bill is $9,195; at one rate for all property it would be about $989 more, by the digest's arithmetic. A tool in the story estimates your own bill both ways.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On December 7, the City Council voted 8-0 to again split the property tax rate, taxing homes at a lower rate than business property. It set the split as far toward businesses as state law allows, as the Mayor recommended and as it has every year since the 2022 budget year, chief assessor Frank Golden said. Business property makes up 11.47 percent of the city's taxable value and will pay 20.07 percent of the tax, “about $12 million in taxes” that would otherwise fall on homes.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 1866
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "For a home. Golden said the average single-family home, valued at $817,200 last year and $852,200 now, gets a bill of $9,195 this year, up $361. At one rate for all property, that bill would be about $10,184, or $989 more. The one-rate figure is the digest's arithmetic from Golden's single rate of $11.95 per $1,000. The tool below starts with that home. Put in your own home's value to see your bill both ways.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 2262
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Also decided. The Council adopted none of the optional tax exemptions, for owner-occupied homes, small businesses or open space. Golden and the Mayor had recommended against all three.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "phones",
+      "eyebrow": "03 · Schools",
+      "headline": "The statewide school phone ban is on the Governor's desk",
+      "dek": "The House and Senate unanimously passed the final version of the statewide school phone ban on December 10 and sent it to Governor Maura Healey. It bans students' phones and other personal devices for the whole school day and bars children under 14 from accounts on some social media platforms. Beverly's School Committee would approve the local policy by September 1, 2027.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On Thursday, December 10, the House and Senate unanimously passed the final version of the bill that bans students' phones in Massachusetts public schools for the whole school day (bill history). It is now on Governor Maura Healey's desk. Healey has said she supports many of the bill's policies (New Bedford Light).",
+          "moments": [],
+          "documents": 2
+        },
+        {
+          "kind": "p",
+          "text": "In Beverly. The School Committee would write the local rules, including where phones are kept during the day and how parents reach students.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "standley",
+      "eyebrow": "04 · Development",
+      "headline": "38 Standley St: Waring asks to put off its hearing until March",
+      "dek": "Waring School has asked the Planning Board to put off its hearing on 38 Standley St until the board's March 2027 meeting, according to the agenda for the board's December 15 meeting. The board takes up the request at that meeting.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Waring School has asked the Planning Board to put off its hearing on 38 Standley St, in Ward 6, until the board's March 2027 meeting, according to the agenda for Tuesday, December 15 (p. 2). Waring wants to replace the property's empty house, whose oldest part dates to the early 1700s, with four new homes. The board takes up the request at the meeting.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "perry",
+      "eyebrow": "05 · City Hall",
+      "headline": "One last walkthrough from the Council's budget analyst",
+      "dek": "Gerry Perry, the City Council's budget analyst for the past 10 years, worked his last public meeting on December 10. It ended with him walking the Financial Forecast Committee through how to change one word in a report it had already approved.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Gerry Perry, the City Council's budget analyst for the past 10 years, worked his last public meeting on Thursday, December 10. This fall he walked the Financial Forecast Committee through where next year's budget gap comes from.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The meeting ended the way you'd hope: a room of officials unsure how to change one word in a report they had already approved, and Perry walking them through it, motion by motion.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The chair, Councilor Scott Houseman, closed by thanking him for “a great service to the city and the City Council for the last 10 years.” His last day is December 31, and Katharine Foster succeeds him.",
+          "moments": [
+            {
+              "src": "FFC1210",
+              "s": 6756
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Thanks for all the walkthroughs, Gerry.",
+          "moments": [],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 21",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Airport Commission agenda, Dec 14 (p. 1) Planning Board agenda, Dec 15 (p. 1) The city's 37 Enon St page School Committee agenda, Dec 16 (p. 1) Clean Energy Advisory Committee agenda, Dec 16 (p. 1) Community Preservation Committee agenda, Dec 17 (p. 1) Holiday and leaf pickup calendar Agendas",
+          "moments": [],
+          "documents": 8
+        }
+      ]
+    }
+  ]
+}
