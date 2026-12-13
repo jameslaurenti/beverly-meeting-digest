@@ -1,0 +1,28 @@
+{
+  "taxes": [
+    {
+      "number": "$10,184",
+      "formula": "$852,200 / 1,000 * $11.95 = $10,183.79",
+      "inputs": {
+        "$852,200": "Average single-family value, chief assessor, City Council Dec 7 (shown in the story)",
+        "$11.95": "Single rate for all property, chief assessor, City Council Dec 7"
+      },
+      "why": "The average home's bill at one rate for all property. Same figure as issue 14; labeled in its paragraph as the digest's arithmetic."
+    },
+    {
+      "number": "$989",
+      "formula": "$10,184 - $9,195",
+      "why": "Difference between the one-rate bill and the actual average bill. Subtraction of two numbers the story shows."
+    }
+  ],
+  "opened": [
+    {
+      "number": "$3.93 million to $5.27 million",
+      "formula": "none: $3,926,045 (FY2026) and $5,272,900 (FY2027), rounded",
+      "inputs": {
+        "$3,926,045 / $5,272,900": "FY2027 budget book, sanitation enterprise fund, p. 151"
+      },
+      "why": "Document figures, not calculated; noted so the number check doesn't flag them."
+    }
+  ]
+}
