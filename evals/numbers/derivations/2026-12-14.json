@@ -7,7 +7,7 @@
         "11.95": "The single rate for all property, as the chief assessor gave it on Dec 7 (1784 s), shown in the paragraph",
         "90.2829%": "The minimum residential factor the Council adopted on Dec 7 (2056 s; vote at 8191 s), shown in the paragraph as 90.28 percent"
       },
-      "why": "This year's rate for homes, which the state has not yet approved. A residential factor is the home rate as a share of the single rate. It matches the assessor's average bill: $9,195 / $852,200 = $10.79 per $1,000. Labeled as the digest's arithmetic in the estimate tool's note (from round 5; before that, in its own paragraph). The estimate tool (TaxEstimate.tsx) uses it with the state's FY2026 rate, $10.81, and the single rate, $11.95.",
+      "why": "This year's rate for homes, which the state has not yet approved. A residential factor is the home rate as a share of the single rate. It matches the assessor's average bill: $9,195 / $852,200 = $10.79 per $1,000. Labeled as the digest's arithmetic in the estimate tool's note (from round 5; before that, in its own paragraph). The estimate tool (TaxEstimate.tsx) uses it with the state's FY2026 rate, $10.81, and the single rate, $11.95. From round 13 the tool opens at the average single-family home's FY2026 value, $817,200, raised by that home's own rise to $852,200 (the chief assessor, Dec 7, 2262 s), so it opens on his figures: $8,834 to $9,195, up $361, and $989 less than at one rate. The rise shows rounded as 4.3 percent, the figure he gave for single-family homes (1289 s).",
       "value": 10.7889,
       "sig": 4
     },
