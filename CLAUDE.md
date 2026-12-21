@@ -157,7 +157,10 @@ The first design was modeled on the public Marblehead meeting digest
 - `digest_email.mjs`. **The weekly email.** Builds it from the site's published feeds
   (`feed.xml` for the issue, `stories.xml` for the stories), so it can only say what the published
   issue says, and saves it as a Kit broadcast draft. It never sends. `--dry-run` writes a preview
-  to `.digest-email/`.
+  to `.digest-email/`. `--feature <slug>` (added 2026-12-21) builds the same kind of draft for a
+  feature published at `/beverly/<slug>`, from the page's title, description and "The short
+  version" list; `--intro`, `--note`, `--subject` and `--preview` add or override lines. Tests:
+  `node --test digest_email.test.mjs` (fixture in `fixtures/email/`).
 - `tools/`. The smoke check and secret check, edit capture (`tools/editlog/`), the agenda OCR
   helper, and the copy-review tooling (`tools/copy-review/`: the review-doc builder, the issue
   copy extractor and the Gemini plain-language prompt).
