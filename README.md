@@ -51,7 +51,7 @@ Methods, numbers and limits are in `EVALS.md`. How the project came about and wh
 | :--- | :--- |
 | `beverly_ingest.mjs` | Finds new meeting recordings and files timestamped caption blocks in the vault |
 | `beverly_agendas.mjs`, `beverly_landuse.mjs`, `beverly_legislature.mjs`, `beverly_archive.mjs` | Weekly watchers for agenda packets (with local OCR), early land-use signals on the city site, state bills naming Beverly and archived minutes |
-| `digest_email.mjs` | Builds the weekly email from published feeds and saves it as a draft. It never sends |
+| `digest_email.mjs` | Builds the weekly email from published feeds and saves it as a draft. It never sends. `--feature <slug>` does the same for a longer piece published outside the digest |
 | `tools/editlog/` | Captures each issue's draft, published and final versions from the site's git history |
 | `editlog/` | The captured issues, a summary table and `PROCESS.md`, which labels how each issue was made |
 | `evals/numbers/` | The number check, the digest's declared math, triage and planted-error tests |
