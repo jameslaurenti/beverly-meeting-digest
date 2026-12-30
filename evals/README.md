@@ -88,7 +88,7 @@ Every result lands in one of three lists:
   - A number repeated from a sourced paragraph of the same story is not listed.
 - **FYI.** Heard elsewhere in the recording, matched with the unit unsaid, from a cited document, or a hedged number in a summary line. The first run showed those are a speaker's own attributed estimate.
 
-**Advisory, not a gate** (James, Nov 24): run it on the hidden draft before publishing with `node evals/numbers/run.mjs --page <path to page.tsx> --slug <date>`. Nothing blocks publishing. A gate for crisp failures (math wrong, a misquoted number) can come once it has proven reliable for a few weeks.
+**Advisory, not a gate** (James, Nov 24): run it on the hidden draft before publishing with `node evals/numbers/run.mjs --page <draft> --slug <date>`, where the draft is an edition's folder in the Inside Beverly repo (`app/experiments/<date>`) or a `page.tsx` on jameslaurenti.com. Nothing blocks publishing. A gate for crisp failures (math wrong, a misquoted number) can come once it has proven reliable for a few weeks.
 
 ## Planted errors (`numbers/seed.mjs`)
 
@@ -199,7 +199,7 @@ schools would enforce the rule with no new money, and he hedged the under-16 ide
 number check and the faithfulness judge both pass a paragraph like that. The record shows similar
 fixes in most issues since issue 9, all caught by James or by a hand fact check, none by a check.
 
-**How:** `node evals/quotes/run.mjs --page <page.tsx> --slug <date>` picks every paragraph with a
+**How:** `node evals/quotes/run.mjs --page <draft> --slug <date>` picks every paragraph with a
 recording link that quotes someone or uses a speech or stance verb ("said", "argued", "opposes",
 "wants"). Each gets two calls to Claude Code on James's plan, run the same way as the judge (no
 tools, no project instructions, an empty folder):

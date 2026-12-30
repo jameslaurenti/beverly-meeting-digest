@@ -7,6 +7,7 @@
  * (<li>) whose recording links are <Moment src={VIDEO} s={seconds} /> pills. This reads that
  * markup with regular expressions rather than a JSX parser: the pages follow one house pattern,
  * and a parser would be the repo's first dependency. The tests pin the pattern down.
+ * An edition on insidebeverly.com is read by edition.mjs instead, into the same shape.
  */
 
 const ENTITIES = {
@@ -222,7 +223,7 @@ export function alignBlocks(before, after) {
   return out;
 }
 
-const storyText = (s) => [s.headline, s.dek, ...s.blocks.map((b) => b.text)].filter(Boolean).join("\n");
+const storyText = (s) => [s.headline, s.dek, s.vote, ...s.blocks.map((b) => b.text)].filter(Boolean).join("\n");
 
 /** Compare two extracted issues. */
 export function diffIssues(before, after) {
@@ -245,6 +246,7 @@ export function diffIssues(before, after) {
       op: dist === 0 ? "kept" : "edited",
       headlineChanged: b.headline !== a.headline,
       dekChanged: b.dek !== a.dek,
+      ...((b.vote || a.vote) && { voteChanged: b.vote !== a.vote }), // Inside Beverly's vote line
       wordsBefore: wb,
       wordsAfter: words(storyText(a)).length,
       wordsChanged: dist,
@@ -295,9 +297,10 @@ function countOps(blocks) {
 
 // ---- The Gemini pass (label P4, from issue 13) -------------------------------------------------
 // Under P4, Gemini rewrites the draft before James reads it, and Claude commits the checked result
-// as "Issue N Gemini pass: ...". That commit splits draft to published into the pass and James.
+// as "Issue N Gemini pass: ...", or "Feb 1 edition Gemini pass: ..." on Inside Beverly, where
+// editions go by date. That commit splits draft to published into the pass and James.
 
-export const GEMINI_PASS = /^Issue \d+ Gemini pass\b/i;
+export const GEMINI_PASS = /^(?:Issue \d+|[A-Z][a-z]{2} \d{1,2} edition) Gemini pass\b/i;
 
 /** The pass commit among "<sha> <date> <subject>" lines, oldest first; null when there is none. */
 export function passCommit(lines) {

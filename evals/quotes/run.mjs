@@ -2,7 +2,8 @@
 /**
  * run.mjs: the quote-context check on a draft or published issue page.
  *
- *   node evals/quotes/run.mjs --page <site repo>/app/experiments/beverly-digest-<slug>/page.tsx --slug <slug>
+ *   node evals/quotes/run.mjs --page <site repo>/app/experiments/<slug> --slug <slug>
+ *                                                      (or a page.tsx on jameslaurenti.com)
  *   node evals/quotes/run.mjs --controls-only          just the known cases (controls/known.json)
  *   flags: --model claude-opus-5-5  --limit 3  --no-controls  --list (print the statements, no calls)
  *
@@ -49,7 +50,7 @@ const LIST = argv.includes("--list");
 const SLUG = arg("slug", CONTROLS_ONLY ? "controls" : "draft");
 const CONCURRENCY = 2;
 const TIMEOUT_MS = 300_000;
-if (!PAGE && !CONTROLS_ONLY) { console.error("give --page <page.tsx> --slug <slug>, or --controls-only"); process.exit(2); }
+if (!PAGE && !CONTROLS_ONLY) { console.error("give --page <draft> --slug <slug>, or --controls-only"); process.exit(2); }
 
 const prompts = {
   blind: readFileSync(join(ROOT, "evals", "quotes", "prompts", "blind-read.v1.md"), "utf8"),
@@ -62,8 +63,8 @@ const versions = { blind: promptVersion("blind-read.v1", prompts.blind), compare
 let checks = [];
 let byHand = [];
 if (PAGE) {
-  const { extractIssue } = await import(pathToFileURL(join(ROOT, "tools", "editlog", "lib.mjs")).href);
-  ({ checks, byHand } = statementsFromIssue(SLUG, extractIssue(readFileSync(PAGE, "utf8"))));
+  const { readIssue } = await import(pathToFileURL(join(ROOT, "tools", "editlog", "edition.mjs")).href);
+  ({ checks, byHand } = statementsFromIssue(SLUG, await readIssue(PAGE)));
   checks = checks.slice(0, LIMIT);
 }
 const known = JSON.parse(readFileSync(join(ROOT, "evals", "quotes", "controls", "known.json"), "utf8")).controls;

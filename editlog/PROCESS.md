@@ -29,6 +29,7 @@ The goal is a process that stays put long enough to measure, with a record each 
    - `Issue N draft: hidden review copy under /experiments`: the draft exactly as Claude wrote it, committed before James sees anything and before any review doc or edit file is built from it. This is the "draft" the edit log reads.
    - `Issue N Gemini pass: plain-language rewrite, checked` (P4 only): Gemini's version after Claude's check, before James reads anything.
    - `Issue N round K: <what changed>`: each round of James's edits once applied, so it shows which edits came from which round.
+   - On Inside Beverly the titles start with the edition's date in place of the number: `Feb 1 edition draft: ...`.
    - The publish commit, then any later fixes. The edit log already tells these apart.
 2. **Save the review material.** The copy-review README, the baseline, and any generated edit file go in `research/copy-review/` under the issue's date, so the history shows what the edits came from.
 3. **Give any new technique a new label before the issue it's first used on.** Add a row above: what changes, and what it should do to the metric. Add the label to that issue in `notes.json`. One change at a time where practical: changing the drafting method and the review method in the same week makes it impossible to say which one moved the number.

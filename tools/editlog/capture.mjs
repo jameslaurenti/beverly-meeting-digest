@@ -5,45 +5,86 @@
  *   node tools/editlog/capture.mjs 2026-11-23     one issue (run on Monday, after publishing)
  *   node tools/editlog/capture.mjs --all          every issue on the site, filling in the past
  *
- * Every version comes from the site repo's git history (SITE_REPO, default jameslaurentiweb in
- * the folder above this repo), so nothing needs saving by hand:
+ * Every version comes from a site repo's git history, so nothing needs saving by hand. An issue
+ * published on jameslaurenti.com is read from its repo (SITE_REPO, default jameslaurentiweb in the
+ * folder above this one), also after the copy on insidebeverly.com. Every other edition is read
+ * from Inside Beverly's (NEW_SITE_REPO, default insidebeverly in the same folder), where a draft is
+ * app/experiments/<slug>/ and publishing moves that folder to content/issues/<slug>/:
  *
  *   draft      the first commit of the hidden review copy (app/experiments/beverly-digest-<slug>/),
  *              the version James first line-edits. It already reflects his lineup and content
  *              notes from Friday curation, so it measures line editing, not story choice.
  *   published  the commit that put the issue at app/beverly/digest/<slug>/ on main.
  *   final      the issue as it stands on main today, after any post-publication fixes.
- *   gemini     P4 only (from issue 13): the first commit titled "Issue N Gemini pass: ...", the draft
+ *   gemini     P4 only (from issue 13): the first commit titled "Issue N Gemini pass: ..." (or, for
+ *              an edition, "Feb 1 edition Gemini pass: ..."), the draft
  *              after Gemini's rewrite and Claude's check, before James reads it. When present, diff.json
  *              and diff.md also split draft to published into the pass and James's editing.
  *
  * Writes editlog/<slug>/{draft,published,final}.json (story text, summary lines, headlines and
  * the recording second each paragraph links to), editlog/<slug>/diff.json (draft to published,
  * and published to final), editlog/<slug>/diff.md (the same, readable), and refreshes
- * editlog/summary.json and editlog/summary.md (one row per issue). Read-only on the site repo:
- * it runs `git log` and `git show`, nothing else.
+ * editlog/summary.json and editlog/summary.md (one row per issue). Read-only on the site repos:
+ * it fetches, then runs `git log`, `git ls-tree` and `git show`, nothing else.
  */
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { extractIssue, diffIssues, passCommit, passLines } from "./lib.mjs";
+import { editionAt } from "./edition.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SITE = process.env.SITE_REPO || join(ROOT, "..", "jameslaurentiweb");
+const NEW_SITE = process.env.NEW_SITE_REPO || join(ROOT, "..", "insidebeverly");
 const OUT = join(ROOT, "editlog");
 const MAIN = process.env.SITE_MAIN || "origin/main";
 
-const git = (...args) => execFileSync("git", args, { cwd: SITE, encoding: "utf8", maxBuffer: 1 << 28 }).trim();
+const run = (cwd) => (...args) => execFileSync("git", args, { cwd, encoding: "utf8", maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "pipe"] }).trim();
+const git = run(SITE);
+const newGit = run(NEW_SITE);
+const lines = (text) => text.split("\n").filter(Boolean);
 const firstCommit = (ref, path) => git("log", ref, "--reverse", "--format=%H %cI", "--", path).split("\n")[0] || null;
 
-export function versions(slug) {
+const isSlug = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s);
+const folders = (g, path) => { try { return lines(g("ls-tree", "--name-only", `${MAIN}:${path}`)).filter(isSlug); } catch { return []; } };
+/** Issues published on jameslaurenti.com, and the editions that only came out on insidebeverly.com. */
+export function onSites() {
+  const old = folders(git, "app/beverly/digest");
+  return { old, editions: folders(newGit, "content/issues").filter((s) => !old.includes(s)) };
+}
+
+/** An edition's versions. Main moves by merges, so its history is read one merge at a time. */
+async function editionVersions(slug) {
+  const pub = `content/issues/${slug}`;
+  const exp = `app/experiments/${slug}`;
+  const at = async (line, path) => {
+    if (!line) return null;
+    const [sha, date] = line.split(" ");
+    return { sha, date, path, issue: await editionAt(NEW_SITE, sha, path) };
+  };
+  const log = (ref, path, ...more) => lines(newGit("log", ref, ...more, "--format=%H %cI %s", "--", path));
+  // The commit that moves a draft out to publish it also touches the folder, so only ones that still have it count.
+  const has = (line) => { try { newGit("cat-file", "-e", `${line.split(" ")[0]}:${exp}/index.ts`); return true; } catch { return false; } };
+  const drafts = log("--all", exp, "--reverse", "--topo-order").filter(has);
+  const pass = passCommit(drafts);
+  const onMain = log(MAIN, pub, "--first-parent", "-m");
+  return {
+    draft: await at(drafts[0], exp),
+    gemini: pass && (await at(`${pass.sha} ${pass.date}`, exp)),
+    published: await at(onMain.at(-1), pub),
+    final: await at(onMain[0], pub),
+  };
+}
+
+export async function versions(slug) {
+  if (onSites().editions.includes(slug)) return editionVersions(slug);
   const pub = `app/beverly/digest/${slug}/page.tsx`;
   const exp = `app/experiments/beverly-digest-${slug}/page.tsx`;
   const at = (line, path) => {
     if (!line) return null;
     const [sha, date] = line.split(" ");
-    return { sha, date, path, src: git("show", `${sha}:${path}`) };
+    return { sha, date, path, issue: extractIssue(git("show", `${sha}:${path}`)) };
   };
   const draft = at(firstCommit("--all", exp), exp);
   const log = git("log", "--all", "--reverse", "--format=%H %cI %s", "--", exp).split("\n").filter(Boolean);
@@ -65,7 +106,7 @@ export const redact = (slug, text, list = redactions) =>
   list.filter((r) => r.slug === slug).reduce((t, r) => t.split(r.find).join(r.replace), text);
 
 const snap = (slug, v) =>
-  v && JSON.parse(redact(slug, JSON.stringify({ commit: v.sha, date: v.date, path: v.path, ...extractIssue(v.src) })));
+  v && JSON.parse(redact(slug, JSON.stringify({ commit: v.sha, date: v.date, path: v.path, ...v.issue })));
 
 function excerpt(t, n = 22) {
   const w = (t || "").split(" ");
@@ -73,7 +114,7 @@ function excerpt(t, n = 22) {
 }
 
 function diffMarkdown(slug, snaps, d1, d2, split = null) {
-  const L = [`# Edits to issue ${snaps.published?.number ?? "?"} (${slug})`, ""];
+  const L = [snaps.published?.path?.startsWith("content/") ? `# Edits to the ${slug} edition` : `# Edits to issue ${snaps.published?.number ?? "?"} (${slug})`, ""];
   const pct = (r) => (r == null ? "n/a" : `${(r * 100).toFixed(1)}%`);
   if (!d1) {
     L.push("No draft commit for this issue: it went into git at publish, so there is nothing to compare.", "");
@@ -100,7 +141,7 @@ function diffMarkdown(slug, snaps, d1, d2, split = null) {
         `## ${s.id}: ${pct(s.draftKept)} of the draft kept, ${pct(s.publishedNew)} new${s.moved ? ", moved" : ""}`,
         "",
         `${s.counts.kept} kept, ${s.counts.rewritten} rewritten, ${s.counts.cut} cut, ${s.counts.added} added, ${s.counts.moved} moved.` +
-          `${s.headlineChanged ? " Headline changed." : ""}${s.dekChanged ? " Summary line changed." : ""}`,
+          `${s.headlineChanged ? " Headline changed." : ""}${s.dekChanged ? " Summary line changed." : ""}${s.voteChanged ? " Vote line changed." : ""}`,
         "",
       );
       if (s.headlineChanged) L.push(`- Headline was: ${before.headline}`, `- Headline now: ${after.headline}`);
@@ -123,8 +164,8 @@ function diffMarkdown(slug, snaps, d1, d2, split = null) {
   return L.join("\n");
 }
 
-export function captureIssue(slug) {
-  const v = versions(slug);
+export async function captureIssue(slug) {
+  const v = await versions(slug);
   if (!v.published) throw new Error(`${slug}: not published on ${MAIN}`);
   const snaps = {
     draft: snap(slug, v.draft),
@@ -235,15 +276,18 @@ const isMain = process.argv[1] && import.meta.url === pathToFileURL(resolve(proc
 if (isMain) {
   const args = process.argv.slice(2);
   const slugs = args.includes("--all")
-    ? git("ls-tree", "--name-only", `${MAIN}:app/beverly/digest`).split("\n").filter((s) => /^\d{4}-\d{2}-\d{2}$/.test(s))
-    : args.filter((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
-  if (!slugs.length) {
+    ? null
+    : args.filter(isSlug);
+  if (slugs && !slugs.length) {
     console.error("usage: node tools/editlog/capture.mjs <YYYY-MM-DD> | --all");
     process.exit(2);
   }
-  try { git("fetch", "-q", "origin"); } catch { console.warn("(could not fetch the site repo; using what is local)"); }
-  for (const slug of slugs) {
-    const r = captureIssue(slug);
+  for (const [name, g] of [["old site", git], ["Inside Beverly", newGit]]) {
+    try { g("fetch", "-q", "origin"); } catch { console.warn(`(could not fetch the ${name} repo; using what is local)`); }
+  }
+  const all = onSites();
+  for (const slug of slugs ?? [...all.old, ...all.editions].sort()) {
+    const r = await captureIssue(slug);
     const d = r.d1;
     console.log(
       `issue ${Number.isFinite(r.number) ? r.number : "?"} ${slug}: ` +

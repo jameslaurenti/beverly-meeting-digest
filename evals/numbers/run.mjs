@@ -4,9 +4,11 @@
  *
  *   node evals/numbers/run.mjs                    every issue in editlog/ (draft and published)
  *   node evals/numbers/run.mjs 2026-11-23         one issue (logs the run, leaves the report alone)
- *   node evals/numbers/run.mjs --page <page.tsx> --slug 2026-11-30
+ *   node evals/numbers/run.mjs --page <draft> --slug 2027-02-01
  *                                                 an unpublished draft, straight from the site repo,
- *                                                 for the Monday pre-publish read (advisory)
+ *                                                 for the Monday pre-publish read (advisory): an
+ *                                                 edition's folder, app/experiments/<slug>, or a
+ *                                                 page.tsx on jameslaurenti.com
  *
  * Two checks per number (see evals/README.md):
  *   - traced: was it said in the recording near the moment its paragraph links to?
@@ -56,8 +58,8 @@ const pct = (x) => (x == null ? "" : `${(x * 100).toFixed(0)}%`);
 if (pageArg) {
   // Advisory pre-publish read of an unpublished page.
   const slug = argv.indexOf("--slug") >= 0 ? argv[argv.indexOf("--slug") + 1] : "draft";
-  const { extractIssue } = await import(pathToFileURL(join(ROOT, "tools", "editlog", "lib.mjs")).href);
-  const r = checkVersion(extractIssue(readFileSync(pageArg, "utf8")), transcripts, loadNotes(slug));
+  const { readIssue } = await import(pathToFileURL(join(ROOT, "tools", "editlog", "edition.mjs")).href);
+  const r = checkVersion(await readIssue(pageArg), transcripts, loadNotes(slug));
   const md = [`# Number check, pre-publish: ${slug}`, "", `Traced ${pct(r.traced)} of ${r.counts.checked} checked numbers. Advisory: nothing here blocks publishing.`, ""];
   reportIssue(md, slug, r);
   console.log(md.join("\n"));

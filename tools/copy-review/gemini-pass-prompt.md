@@ -13,7 +13,7 @@ against those breaks. The check after it is what makes the pass safe; never skip
    prompt below, and have it save the result as a new document. Tell Claude the new doc's link.
    Note how many minutes this took.
 4. Claude checks Gemini's version (below), applies what holds, and commits it as
-   `Issue N Gemini pass: plain-language rewrite, checked`. Then Claude rewrites the review doc from
+   `Issue N Gemini pass: plain-language rewrite, checked` (on Inside Beverly, `Feb 1 edition Gemini pass: ...`). Then Claude rewrites the review doc from
    the result, with a Start here list of what was reverted and why.
 5. James's rounds as usual.
 
@@ -23,6 +23,7 @@ You're editing a weekly digest of Beverly, Massachusetts city meetings, read by 
 
 Keep these exactly as they are:
 - Every number, date, time, dollar amount, percentage, vote count, name, title, street and place.
+- The marks == around a phrase, kept around the same words or their plainer version.
 - Every link and the text that marks it, such as (state data), (p. 57) or [▶ 35:57]. Don't add, remove, merge or move any of them, and keep each one with its sentence.
 - Every phrase that says who said something ("the chief assessor said", "Mayor Cahill said"), and every quotation, word for word.
 - Every phrase that marks the digest's own math: "the digest's arithmetic", "the digest's estimate", "These are the digest's estimates".
@@ -44,7 +45,7 @@ Return the full revised text as a new document, in the same order and with the s
 ## Claude's check after the pass
 
 Diff Gemini's doc against the draft paragraph by paragraph, then check every change against the
-sources and the house rules (`app/beverly/CLAUDE.md` in the site repo). Revert anything that:
+sources and the house rules (the design system's Writing section, linked from `CLAUDE.md` in the Inside Beverly repo). Revert anything that:
 
 - changes a number, date, name, vote or link, or moves a link off its sentence;
 - drops "the digest's arithmetic" or "estimate", or states an estimate as fact;
