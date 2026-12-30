@@ -1,0 +1,1483 @@
+{
+  "slug": "2026-12-07",
+  "draftToPublished": {
+    "ledeChanged": true,
+    "wordsBefore": 2219,
+    "wordsAfter": 1752,
+    "wordsChanged": 1500,
+    "changeRate": 0.676,
+    "draftKept": 0.461,
+    "publishedNew": 0.417,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [
+      "charter"
+    ],
+    "counts": {
+      "kept": 3,
+      "rewritten": 10,
+      "cut": 18,
+      "added": 13,
+      "moved": 1
+    },
+    "stories": [
+      {
+        "id": "phones",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 761,
+        "wordsAfter": 553,
+        "wordsChanged": 420,
+        "changeRate": 0.552,
+        "draftKept": 0.502,
+        "publishedNew": 0.309,
+        "counts": {
+          "kept": 2,
+          "rewritten": 3,
+          "cut": 10,
+          "added": 8,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.921,
+            "moved": false,
+            "wordsChanged": 6
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 5,
+            "after": 5,
+            "similarity": 0.909,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "kept",
+            "before": 8,
+            "after": 7,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 11,
+            "after": 10,
+            "similarity": 0.561,
+            "moved": false,
+            "wordsChanged": 29
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 94
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 47
+          },
+          {
+            "op": "cut",
+            "before": 4,
+            "words": 28
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 20
+          },
+          {
+            "op": "cut",
+            "before": 7,
+            "words": 32
+          },
+          {
+            "op": "cut",
+            "before": 9,
+            "words": 77
+          },
+          {
+            "op": "cut",
+            "before": 10,
+            "words": 69
+          },
+          {
+            "op": "cut",
+            "before": 12,
+            "words": 61
+          },
+          {
+            "op": "cut",
+            "before": 13,
+            "words": 45
+          },
+          {
+            "op": "cut",
+            "before": 14,
+            "words": 22
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 41
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 31
+          },
+          {
+            "op": "added",
+            "after": 4,
+            "words": 30
+          },
+          {
+            "op": "added",
+            "after": 6,
+            "words": 14
+          },
+          {
+            "op": "added",
+            "after": 8,
+            "words": 32
+          },
+          {
+            "op": "added",
+            "after": 9,
+            "words": 66
+          },
+          {
+            "op": "added",
+            "after": 11,
+            "words": 70
+          },
+          {
+            "op": "added",
+            "after": 12,
+            "words": 15
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 406,
+        "wordsAfter": 444,
+        "wordsChanged": 285,
+        "changeRate": 0.702,
+        "draftKept": 0.623,
+        "publishedNew": 0.43,
+        "counts": {
+          "kept": 0,
+          "rewritten": 4,
+          "cut": 1,
+          "added": 1,
+          "moved": 1
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.964,
+            "moved": false,
+            "wordsChanged": 2
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 4,
+            "similarity": 0.448,
+            "moved": true,
+            "wordsChanged": 64
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 1,
+            "similarity": 0.771,
+            "moved": false,
+            "wordsChanged": 8
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 2,
+            "similarity": 0.402,
+            "moved": false,
+            "wordsChanged": 49
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 36
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 93
+          }
+        ]
+      },
+      {
+        "id": "charter",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 545,
+        "wordsAfter": 271,
+        "wordsChanged": 336,
+        "changeRate": 0.617,
+        "draftKept": 0.413,
+        "publishedNew": 0.17,
+        "counts": {
+          "kept": 0,
+          "rewritten": 2,
+          "cut": 4,
+          "added": 1,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.692,
+            "moved": false,
+            "wordsChanged": 24
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 2,
+            "similarity": 0.506,
+            "moved": false,
+            "wordsChanged": 42
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 81
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 84
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 104
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 44
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 86
+          }
+        ],
+        "moved": true
+      },
+      {
+        "id": "standley",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 359,
+        "wordsAfter": 335,
+        "wordsChanged": 264,
+        "changeRate": 0.735,
+        "draftKept": 0.493,
+        "publishedNew": 0.472,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 3,
+          "added": 3,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 1,
+            "similarity": 0.569,
+            "moved": false,
+            "wordsChanged": 28
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 56
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 123
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 36
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 47
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 80
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 68,
+        "wordsAfter": 68,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  },
+  "publishedToFinal": {
+    "ledeChanged": false,
+    "wordsBefore": 1752,
+    "wordsAfter": 1752,
+    "wordsChanged": 0,
+    "changeRate": 0,
+    "draftKept": 1,
+    "publishedNew": 0,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 26,
+      "rewritten": 0,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "phones",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 553,
+        "wordsAfter": 553,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 13,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 7,
+            "after": 7,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 8,
+            "after": 8,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 9,
+            "after": 9,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 10,
+            "after": 10,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 11,
+            "after": 11,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 12,
+            "after": 12,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 444,
+        "wordsAfter": 444,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 5,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 4,
+            "after": 4,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 335,
+        "wordsAfter": 335,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 4,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 3,
+            "after": 3,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "charter",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 271,
+        "wordsAfter": 271,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 3,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 1,
+            "after": 1,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 68,
+        "wordsAfter": 68,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  },
+  "draftToGemini": {
+    "ledeChanged": true,
+    "wordsBefore": 2219,
+    "wordsAfter": 2341,
+    "wordsChanged": 258,
+    "changeRate": 0.116,
+    "draftKept": 0.95,
+    "publishedNew": 0.1,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [],
+    "counts": {
+      "kept": 3,
+      "rewritten": 28,
+      "cut": 0,
+      "added": 0,
+      "moved": 0
+    },
+    "stories": [
+      {
+        "id": "phones",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 761,
+        "wordsAfter": 798,
+        "wordsChanged": 89,
+        "changeRate": 0.117,
+        "draftKept": 0.946,
+        "publishedNew": 0.098,
+        "counts": {
+          "kept": 2,
+          "rewritten": 13,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.972,
+            "moved": false,
+            "wordsChanged": 2
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.875,
+            "moved": false,
+            "wordsChanged": 12
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 3,
+            "similarity": 0.94,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.73,
+            "moved": false,
+            "wordsChanged": 10
+          },
+          {
+            "op": "rewritten",
+            "before": 5,
+            "after": 5,
+            "similarity": 0.909,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "kept",
+            "before": 6,
+            "after": 6,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 7,
+            "after": 7,
+            "similarity": 0.778,
+            "moved": false,
+            "wordsChanged": 8
+          },
+          {
+            "op": "rewritten",
+            "before": 8,
+            "after": 8,
+            "similarity": 0.8,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "rewritten",
+            "before": 9,
+            "after": 9,
+            "similarity": 0.863,
+            "moved": false,
+            "wordsChanged": 11
+          },
+          {
+            "op": "rewritten",
+            "before": 10,
+            "after": 10,
+            "similarity": 0.725,
+            "moved": false,
+            "wordsChanged": 22
+          },
+          {
+            "op": "rewritten",
+            "before": 11,
+            "after": 11,
+            "similarity": 0.924,
+            "moved": false,
+            "wordsChanged": 5
+          },
+          {
+            "op": "rewritten",
+            "before": 12,
+            "after": 12,
+            "similarity": 0.951,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "rewritten",
+            "before": 13,
+            "after": 13,
+            "similarity": 0.956,
+            "moved": false,
+            "wordsChanged": 2
+          },
+          {
+            "op": "rewritten",
+            "before": 14,
+            "after": 14,
+            "similarity": 0.87,
+            "moved": false,
+            "wordsChanged": 3
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 406,
+        "wordsAfter": 444,
+        "wordsChanged": 53,
+        "changeRate": 0.131,
+        "draftKept": 0.966,
+        "publishedNew": 0.117,
+        "counts": {
+          "kept": 0,
+          "rewritten": 5,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.964,
+            "moved": false,
+            "wordsChanged": 2
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.857,
+            "moved": false,
+            "wordsChanged": 19
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 2,
+            "similarity": 0.886,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 3,
+            "similarity": 0.921,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.837,
+            "moved": false,
+            "wordsChanged": 14
+          }
+        ]
+      },
+      {
+        "id": "charter",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 545,
+        "wordsAfter": 563,
+        "wordsChanged": 59,
+        "changeRate": 0.108,
+        "draftKept": 0.936,
+        "publishedNew": 0.094,
+        "counts": {
+          "kept": 0,
+          "rewritten": 6,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.926,
+            "moved": false,
+            "wordsChanged": 6
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.915,
+            "moved": false,
+            "wordsChanged": 7
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 2,
+            "similarity": 0.849,
+            "moved": false,
+            "wordsChanged": 13
+          },
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 3,
+            "similarity": 0.9,
+            "moved": false,
+            "wordsChanged": 11
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.898,
+            "moved": false,
+            "wordsChanged": 9
+          },
+          {
+            "op": "rewritten",
+            "before": 5,
+            "after": 5,
+            "similarity": 0.933,
+            "moved": false,
+            "wordsChanged": 3
+          }
+        ]
+      },
+      {
+        "id": "standley",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 359,
+        "wordsAfter": 387,
+        "wordsChanged": 48,
+        "changeRate": 0.134,
+        "draftKept": 0.953,
+        "publishedNew": 0.116,
+        "counts": {
+          "kept": 0,
+          "rewritten": 4,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.789,
+            "moved": false,
+            "wordsChanged": 16
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.932,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 2,
+            "similarity": 0.898,
+            "moved": false,
+            "wordsChanged": 13
+          },
+          {
+            "op": "rewritten",
+            "before": 3,
+            "after": 3,
+            "similarity": 0.825,
+            "moved": false,
+            "wordsChanged": 7
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 68,
+        "wordsAfter": 68,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  },
+  "geminiToPublished": {
+    "ledeChanged": true,
+    "wordsBefore": 2341,
+    "wordsAfter": 1752,
+    "wordsChanged": 1530,
+    "changeRate": 0.654,
+    "draftKept": 0.473,
+    "publishedNew": 0.368,
+    "storiesCut": [],
+    "storiesAdded": [],
+    "storiesMoved": [
+      "charter"
+    ],
+    "counts": {
+      "kept": 4,
+      "rewritten": 11,
+      "cut": 16,
+      "added": 11,
+      "moved": 1
+    },
+    "stories": [
+      {
+        "id": "phones",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 798,
+        "wordsAfter": 553,
+        "wordsChanged": 424,
+        "changeRate": 0.531,
+        "draftKept": 0.51,
+        "publishedNew": 0.264,
+        "counts": {
+          "kept": 2,
+          "rewritten": 5,
+          "cut": 8,
+          "added": 6,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.947,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 1,
+            "similarity": 0.417,
+            "moved": false,
+            "wordsChanged": 56
+          },
+          {
+            "op": "kept",
+            "before": 2,
+            "after": 2,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 4,
+            "similarity": 0.514,
+            "moved": false,
+            "wordsChanged": 18
+          },
+          {
+            "op": "kept",
+            "before": 5,
+            "after": 5,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 8,
+            "after": 7,
+            "similarity": 0.8,
+            "moved": false,
+            "wordsChanged": 3
+          },
+          {
+            "op": "rewritten",
+            "before": 11,
+            "after": 10,
+            "similarity": 0.561,
+            "moved": false,
+            "wordsChanged": 29
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 50
+          },
+          {
+            "op": "cut",
+            "before": 6,
+            "words": 20
+          },
+          {
+            "op": "cut",
+            "before": 7,
+            "words": 36
+          },
+          {
+            "op": "cut",
+            "before": 9,
+            "words": 80
+          },
+          {
+            "op": "cut",
+            "before": 10,
+            "words": 80
+          },
+          {
+            "op": "cut",
+            "before": 12,
+            "words": 61
+          },
+          {
+            "op": "cut",
+            "before": 13,
+            "words": 44
+          },
+          {
+            "op": "cut",
+            "before": 14,
+            "words": 23
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 31
+          },
+          {
+            "op": "added",
+            "after": 6,
+            "words": 14
+          },
+          {
+            "op": "added",
+            "after": 8,
+            "words": 32
+          },
+          {
+            "op": "added",
+            "after": 9,
+            "words": 66
+          },
+          {
+            "op": "added",
+            "after": 11,
+            "words": 70
+          },
+          {
+            "op": "added",
+            "after": 12,
+            "words": 15
+          }
+        ]
+      },
+      {
+        "id": "council",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": true,
+        "wordsBefore": 444,
+        "wordsAfter": 444,
+        "wordsChanged": 285,
+        "changeRate": 0.642,
+        "draftKept": 0.635,
+        "publishedNew": 0.365,
+        "counts": {
+          "kept": 1,
+          "rewritten": 3,
+          "cut": 1,
+          "added": 1,
+          "moved": 1
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          },
+          {
+            "op": "rewritten",
+            "before": 1,
+            "after": 4,
+            "similarity": 0.602,
+            "moved": true,
+            "wordsChanged": 53
+          },
+          {
+            "op": "rewritten",
+            "before": 2,
+            "after": 1,
+            "similarity": 0.882,
+            "moved": false,
+            "wordsChanged": 4
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 2,
+            "similarity": 0.465,
+            "moved": false,
+            "wordsChanged": 46
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 38
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 93
+          }
+        ]
+      },
+      {
+        "id": "charter",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 563,
+        "wordsAfter": 271,
+        "wordsChanged": 331,
+        "changeRate": 0.588,
+        "draftKept": 0.432,
+        "publishedNew": 0.103,
+        "counts": {
+          "kept": 0,
+          "rewritten": 2,
+          "cut": 4,
+          "added": 1,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 0,
+            "similarity": 0.716,
+            "moved": false,
+            "wordsChanged": 23
+          },
+          {
+            "op": "rewritten",
+            "before": 4,
+            "after": 2,
+            "similarity": 0.534,
+            "moved": false,
+            "wordsChanged": 41
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 82
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 86
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 110
+          },
+          {
+            "op": "cut",
+            "before": 5,
+            "words": 45
+          },
+          {
+            "op": "added",
+            "after": 1,
+            "words": 86
+          }
+        ],
+        "moved": true
+      },
+      {
+        "id": "standley",
+        "op": "edited",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 387,
+        "wordsAfter": 335,
+        "wordsChanged": 259,
+        "changeRate": 0.669,
+        "draftKept": 0.519,
+        "publishedNew": 0.4,
+        "counts": {
+          "kept": 0,
+          "rewritten": 1,
+          "cut": 3,
+          "added": 3,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "rewritten",
+            "before": 0,
+            "after": 1,
+            "similarity": 0.842,
+            "moved": false,
+            "wordsChanged": 12
+          },
+          {
+            "op": "cut",
+            "before": 1,
+            "words": 59
+          },
+          {
+            "op": "cut",
+            "before": 2,
+            "words": 128
+          },
+          {
+            "op": "cut",
+            "before": 3,
+            "words": 40
+          },
+          {
+            "op": "added",
+            "after": 0,
+            "words": 59
+          },
+          {
+            "op": "added",
+            "after": 2,
+            "words": 47
+          },
+          {
+            "op": "added",
+            "after": 3,
+            "words": 80
+          }
+        ]
+      },
+      {
+        "id": "ahead",
+        "op": "kept",
+        "headlineChanged": false,
+        "dekChanged": false,
+        "wordsBefore": 68,
+        "wordsAfter": 68,
+        "wordsChanged": 0,
+        "changeRate": 0,
+        "draftKept": 1,
+        "publishedNew": 0,
+        "counts": {
+          "kept": 1,
+          "rewritten": 0,
+          "cut": 0,
+          "added": 0,
+          "moved": 0
+        },
+        "blocks": [
+          {
+            "op": "kept",
+            "before": 0,
+            "after": 0,
+            "similarity": 1,
+            "moved": false,
+            "wordsChanged": 0
+          }
+        ]
+      }
+    ]
+  }
+}

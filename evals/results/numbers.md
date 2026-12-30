@@ -25,10 +25,14 @@ not checked. Draft is the first committed draft (see editlog/PROCESS.md for how 
 | 2026-11-09 | published | 26 | 0 | 0 |  |  | 0 | 4 | 1 |
 | 2026-11-16 | draft | 12 | 0 | 7 | 71% | 71% |  |  |  |
 | 2026-11-16 | published | 18 | 0 | 9 | 67% | 67% | 0 | 2 | 3 |
-| 2026-11-23 | draft | 50 | 3 | 39 | 82% | 82% |  |  |  |
-| 2026-11-23 | published | 51 | 3 | 40 | 83% | 83% | 0 | 2 | 9 |
+| 2026-11-23 | draft | 50 | 3 | 14 | 79% | 79% |  |  |  |
+| 2026-11-23 | published | 51 | 3 | 15 | 80% | 80% | 0 | 2 | 5 |
 | 2026-11-30 | draft | 16 | 0 | 16 | 25% | 19% |  |  |  |
 | 2026-11-30 | published | 35 | 15 | 9 | 11% | 0% | 0 | 15 | 10 |
+| 2026-12-07 | draft | 29 | 0 | 7 | 14% | 14% |  |  |  |
+| 2026-12-07 | published | 16 | 0 | 2 | 50% | 50% | 0 | 2 | 2 |
+| 2026-12-14 | draft | 14 | 0 | 12 | 100% | 92% |  |  |  |
+| 2026-12-14 | published | 20 | 2 | 15 | 93% | 87% | 1 | 1 | 3 |
 
 Needs James and Claude to fix are counted for published issues only: that's what the pre-publish read is for.
 
@@ -279,7 +283,7 @@ FYI: 3 (heard elsewhere in the recording, unit unsaid, or from a cited document;
 - $2.18 million (deficit): math checks, obvious.
 - $860,000 (deficit): math checks, not obvious, disclosed.
 
-FYI: 9 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).
+FYI: 5 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).
 
 ### 2026-11-30
 
@@ -334,3 +338,39 @@ FYI: 9 (heard elsewhere in the recording, unit unsaid, or from a cited document;
 - $12.1 million (taxbill): stale note.
 
 FYI: 10 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).
+
+### 2026-12-07
+
+**Needs James: 0** (weekly budget 5)
+
+- Nothing.
+
+**Claude to fix: 2**
+
+- about a sixth (standley): derivation note no longer matches the copy.
+- 504 (phones, paragraph 5): paragraph has no recording link and no document: cite a source or add a derivation note.
+
+**Declared math: 2**
+
+- about a third (standley): math checks, not obvious, disclosed.
+- about a sixth (standley): stale note.
+
+FYI: 2 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).
+
+### 2026-12-14
+
+**Needs James: 1** (weekly budget 5)
+
+- **14** (phones): in the summary line but not in the story's body.
+
+**Claude to fix: 1**
+
+- $10.79 (taxes): derivation note no longer matches the copy.
+
+**Declared math: 3**
+
+- $10.79 (taxes): stale note.
+- $10,184 (taxes): math checks, not obvious, disclosed.
+- $989 (taxes): math checks, obvious, disclosed.
+
+FYI: 3 (heard elsewhere in the recording, unit unsaid, or from a cited document; see numbers.json).

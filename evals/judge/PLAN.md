@@ -35,7 +35,10 @@ something a claim can drop, since James flagged that in round 1.
    match v1's as closely as v1's two runs match each other (38 of 40), so it is the default, provisionally.
    FINDINGS-v3.md.
 6. **Round 3**, drawn only from issues published after Nov 25, 2026, once there are a few. Score v1 and v3
-   on it, **two runs each**.
+   on it, **two runs each**. From issue 14 those issues have also been through the quote-context check
+   (`evals/quotes/`), which asks a similar question before publishing. Report agreement separately for
+   claims in paragraphs it flagged (`quotes/runs/<slug>.jsonl`), so model-screened copy doesn't inflate the
+   judge's numbers.
 7. **Only then** route the new signals into triage (Needs James, Claude to fix) and add the drafting rule for
    future actions.
 

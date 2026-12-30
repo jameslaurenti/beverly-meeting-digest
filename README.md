@@ -58,7 +58,7 @@ Methods, numbers and limits are in `EVALS.md`. How the project came about and wh
 | `evals/judge/` | The model judge: prompts, labeling rounds, controls, runs and findings |
 | `evals/weekly/` | One run report per issue: what each check found that week, what it changed, what it cost |
 | `tools/smoke.mjs`, `tools/check_secrets.mjs` | The pre-change smoke check and the secret scan (also a pre-commit hook) |
-| `tools/copy-review/` | The review-doc builder, the issue copy extractor and the Gemini plain-language prompt |
+| `tools/copy-review/` | The review-doc builder, the copy extractors (one per site) and the Gemini plain-language prompt |
 | `CLAUDE.md` | The working rules every Claude Code session on this repo follows |
 
 ## Running it

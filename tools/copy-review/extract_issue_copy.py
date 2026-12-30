@@ -109,12 +109,43 @@ tabs = []
 
 # Header tab: standfirst
 header = [h for h in root.find_all(lambda n: n.tag == "header") if h.find_all(lambda x: x.tag == "h1")][0]
-paras = header.find_all(lambda n: n.tag == "p")
+# The summary starts at the large paragraph under the masthead (text-xl); older issues have
+# only that one. From issue 14 a short list of the other stories may follow it.
+blocks = header.find_all(lambda n: n.tag in ("p", "li"))
+start = next((i for i, n in enumerate(blocks) if n.tag == "p" and "text-xl" in (n.attrs.get("class") or "")),
+             max(i for i, n in enumerate(blocks) if n.tag == "p"))
+summary = []
+for n in blocks[start:]:
+    if n.tag == "li":
+        summary.append(para("BULLET", runs_of(n)))
+    else:
+        summary.append(para("NORMAL", runs_of(n)))
+# From issue 14 the contents box carries a topic and one line per story; show those lines too.
+# Older issues' contents boxes list headlines only (no text after the link) and are skipped.
+nav = [n for n in root.find_all(lambda n: n.tag == "nav" and n.attrs.get("aria-label") == "In this issue")]
+toc = []
+for li in (nav[0].find_all(lambda x: x.tag == "li") if nav else []):
+    runs = [r for r in runs_of(li) if not re.fullmatch(r"\s*\d\d\s*", r["text"])]
+    if len(runs) > 1:
+        toc.append(para("BULLET", runs))
+if toc:
+    summary += [plain("NORMAL", "In this issue (the contents box):")] + toc
+# Issue 14 round 8 on: the lead links to its story, and an "Also in this issue" block under it
+# lists the other stories, each a topic link and a line in its own <p>.
+also = [n for n in root.find_all(lambda n: n.tag == "nav" and n.attrs.get("aria-label") == "Also in this issue")]
+items = []
+for li in (also[0].find_all(lambda x: x.tag == "li") if also else []):
+    topic = next((k for k in li.kids if isinstance(k, Node) and k.tag == "a"), None)
+    line = next((k for k in li.kids if isinstance(k, Node) and k.tag == "p"), None)
+    if topic is None or line is None:
+        continue
+    items.append(para("BULLET", [{"text": topic.text().strip() + ": ", "bold": True}] + runs_of(line)))
+if items:
+    summary += [plain("NORMAL", "Also in this issue (the list under the summary):")] + items
 tabs.append({"title": "Top summary", "paras": [
     plain("HEADING_1", "Top summary"),
-    plain("NOTE", "The paragraph under the masthead, shown first on the page."),
-    para("NORMAL", runs_of(paras[-1])),
-]})
+    plain("NOTE", "The summary under the masthead, shown first on the page."),
+] + summary})
 
 # Story tabs. Titles come from argv[3] (JSON, section id -> tab title) or default to the
 # section's position and id. Any <section> with a data-dek is a story.
@@ -155,6 +186,11 @@ def span_join(n, sep):
 
 def figure_block(fig, out):
     cap = fig.find_all(lambda x: x.tag == "figcaption")
+    if cap and "text-ink-faint" in cap[0].attrs.get("class", "") and "font-semibold" not in cap[0].attrs.get("class", ""):
+        # a note under the figure, not its title: handled after the body, with its links
+        tail, cap = cap[0], []
+    else:
+        tail = None
     if cap:
         sub = [k for k in cap[0].kids if isinstance(k, Node) and k.tag == "span"]
         main = "".join(k for k in cap[0].kids if isinstance(k, str)).strip()
@@ -162,26 +198,49 @@ def figure_block(fig, out):
         for sp in sub:
             out.append({"style": "NORMAL", "runs": [{"text": "Figure subtitle: ", "bold": True},
                         {"text": re.sub(r"\s+", " ", sp.text()).strip()}]})
-    table = fig.find_all(lambda x: x.tag == "table")
-    if table:
-        out.append(plain("NOTE", "Table (the figures are the state's; edit the labels if you like):"))
-        for tr in table[0].find_all(lambda x: x.tag == "tr"):
+    # a figure can hold more than one table (issue 13's parts and costs tables): take each
+    for table in fig.find_all(lambda x: x.tag == "table"):
+        out.append(plain("NOTE", "Table (edit any cell you like):"))
+        for tr in table.find_all(lambda x: x.tag == "tr"):
             cells = [span_join(c, " ") for c in tr.find_all(lambda x: x.tag in ("th", "td"))]
             out.append(plain("NORMAL", " | ".join(cells)))
     for i, li in enumerate(fig.find_all(lambda x: x.tag == "li"), 1):
+        if li.parent is not None and li.parent.tag == "ul":
+            # a card of labeled points, not steps: keep each item whole, bold label and all
+            r = para("BULLET", runs_of(li))
+            if r["runs"]:
+                out.append(r)
+            continue
         ps = li.find_all(lambda x: x.tag == "p")
+        if not ps:
+            # a step list whose items are bare spans (marker, then what and when)
+            shown = [sp for sp in li.kids if isinstance(sp, Node) and "aria-hidden" not in sp.attrs]
+            words = " · ".join(span_join(sp, " · ") for sp in shown)
+            out.append(plain("NORMAL", f"Step {i}. {words}"))
+            continue
         head = [re.sub(r"\s+", " ", sp.text()).strip() for sp in ps[0].find_all(lambda x: x.tag == "span")] if ps else []
         what, when = (head + ["", ""])[:2]
         out.append({"style": "NORMAL", "runs": [{"text": f"Step {i}. {what} ({when}): ", "bold": True}]
                     + clean(runs_of(ps[-1]))})
-    for n in fig.find_all(lambda x: x.tag == "p"):
+    for n in fig.find_all(lambda x: x.tag in ("p", "dl")):
         if has_ancestor(n, "li", fig) or has_ancestor(n, "figcaption", fig):
+            continue
+        if n.tag == "dl":
+            # a card's labeled rows: label, then text
+            for dt in n.find_all(lambda x: x.tag == "dt"):
+                dd = [k for k in dt.parent.kids if isinstance(k, Node) and k.tag == "dd"]
+                out.append({"style": "BULLET", "runs": [{"text": re.sub(r"\s+", " ", dt.text()).strip() + ": ", "bold": True}]
+                            + (clean(runs_of(dd[0])) if dd else [])})
             continue
         kids = [k for k in n.kids if not (isinstance(k, str) and not k.strip())]
         if kids and all(isinstance(k, Node) and k.tag == "span" for k in kids):
             out.append(plain("NORMAL", span_join(n, " · ")))
             continue
         r = para("NORMAL", runs_of(n))
+        if r["runs"]:
+            out.append(r)
+    if tail is not None:
+        r = para("NORMAL", runs_of(tail))
         if r["runs"]:
             out.append(r)
 
@@ -203,6 +262,12 @@ def walk(node, out):
                         + (clean(runs_of(summ[0])) if summ else [])})
             for n in k.find_all(lambda x: x.tag == "p"):
                 out.append(para("NORMAL", runs_of(n)))
+        elif k.tag == "aside":
+            # A side note set in smaller type beside the story; its text sits directly in the aside.
+            r = para("NORMAL", runs_of(k))
+            if r["runs"]:
+                r["runs"] = [{"text": "Side note, in smaller type: ", "italic": True}] + r["runs"]
+                out.append(r)
         elif k.tag in ("ul", "ol"):
             for li in k.find_all(lambda x: x.tag == "li"):
                 out.append(para("BULLET", runs_of(li)))
@@ -256,8 +321,9 @@ for li in ahead.find_all(lambda n: n.tag == "li"):
     spans = li.find_all(lambda x: x.tag == "span")
     date = spans[0].text().strip()
     what = spans[2].text().strip()
-    detail = re.sub(r"\s+", " ", spans[3].text()).strip()
-    also.append({"style": "BULLET", "runs": [{"text": f"{date}: {what}. ", "bold": True}, {"text": detail}]})
+    # the detail keeps its links (a page cite, Patch, a calendar), as story paragraphs do
+    detail = clean(runs_of(spans[3]))
+    also.append({"style": "BULLET", "runs": [{"text": f"{date}: {what}. ", "bold": True}] + detail})
 srcp = [n for n in ahead.find_all(lambda n: n.tag == "p")][-1]
 rs = [r for r in clean(runs_of(srcp)) if r.get("url")]
 joined = [{"text": "Notices: ", "bold": True}]

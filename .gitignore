@@ -32,3 +32,6 @@ Thumbs.db
 # Judge labeling sheets hold transcript text (residents at public comment): local only
 evals/judge/labeling/
 evals/judge/runs/*/traces/
+
+# Quote-context check: blind reads paraphrase the recording (residents can speak there): local only
+.quotes/

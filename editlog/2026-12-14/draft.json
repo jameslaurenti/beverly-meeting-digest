@@ -1,0 +1,184 @@
+{
+  "commit": "cf1db2b1f12ff6712865b5ba976d8a66c9bdbedb",
+  "date": "2026-12-11T08:45:35-05:00",
+  "path": "app/experiments/beverly-digest-2026-12-14/page.tsx",
+  "number": 14,
+  "lede": "In November, the City Council asked the Mayor for $20,000 for the volunteer Human Rights Committee. On December 7, it voted 6-2 against his request for $20,000 for the city's DEIB and other work in his office. Here is how the request got there and where each councilor who spoke stood. Also: the average single-family tax bill goes up $361 this year, and Waring School has asked to put off its 38 Standley St hearing until March.",
+  "videos": {
+    "CC1207": "rcKzLAdHpzw",
+    "COD1210": "zCMbK9PZpHA"
+  },
+  "stories": [
+    {
+      "id": "humanrights",
+      "eyebrow": "01 · City Council",
+      "headline": "The Council turns down the $20,000 DEIB request, 6-2",
+      "dek": "The City Council voted 6-2 on December 7 against the Mayor's request for $20,000 \"in support of the City's DEIB and other initiatives within the Executive office,\" after its Finance and Property committee recommended it. The Council had asked the Mayor in November for $20,000 for the volunteer Human Rights Committee, after a move to restore the $62,621 cut in June for the city's part-time DEIB director failed 4-4.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On Monday, December 7, the City Council voted 6-2 against the Mayor's request for $20,000 “in support of the City's DEIB and other initiatives within the Executive office” this budget year (Order #315). DEIB stands for diversity, equity, inclusion and belonging. The Council's Finance and Property committee had recommended it earlier that night. Councilor Matt St. Hilaire was absent. The vote wasn't a roll call, so the record gives the count but not how each councilor voted.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What the Mayor said. Mayor Michael Cahill said the Council had asked him for the money to support the Human Rights Committee. He added “other initiatives” because the budget year is half over and he wasn't sure the committee would find $20,000 worth of spending. His “first, second, and third thoughts,” he said, were that all of it would go to the committee. If not, he said it could go to disability or climate work, or go back unspent at the end of June.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 5659
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Where councilors stood. Five councilors spoke on the request. Councilors Crowley, Rotondo and Spang didn't speak on it.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Houseman, who filed the November request (Order #213), said volunteer boards such as the Planning Board and the Community Preservation Committee make larger decisions, so the Human Rights Committee “can certainly be relied upon” to spend up to $20,000. He moved the committee's approval and said he hoped it wouldn't be seen as “an either-or” with other DEIB work.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 5736
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Feldman said the request is “not what we had before” and “not full,” but “I'd like to support the work in some form by the end of this fiscal year.”",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7724
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Sonia said he felt “pretty torn.” He called the June cut “a profound mistake” and wants the position back, but said leaving $20,000 on the table when it could fund something meaningful for vulnerable communities was something he would struggle with. A yes vote, he said, wouldn't mean “story's over.”",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7075
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Flowers, the Council President, also said she was torn and didn't yet know her vote. She called the June cut “a regrettable decision” and said the tension she felt was that “we're asking a group of volunteers to take on work that the city rightly owns.” She worried it could cut short a fuller discussion of bringing the work back to city staff.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 7634
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "li",
+          "text": "Mullady asked to raise the amount to fully fund the director's position; Flowers said it couldn't change because the hearing had been advertised at $20,000. Before the vote, he said the former director wasn't contacted before the June vote, which to him showed the position is needed. He said he would vote no because the $20,000 is “a copout” for the position.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 8082
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Public comment. Eight people spoke during public comment and the hearing. Some asked the Council to bring back the director's position. One urged a no vote until the Human Rights Committee's empty seats are filled, one spoke strongly for the $20,000, and one asked councilors to help fill the committee's seats before the money is spent. The committee's chair said the Mayor's letter doesn't mention the committee.",
+          "moments": [],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "What's next. Nothing more on the money is scheduled. The Human Rights Committee's December 10 agenda listed an update on the request (p. 1).",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "taxes",
+      "eyebrow": "02 · Taxes",
+      "headline": "Tax bills are set: the average single-family bill goes up $361",
+      "dek": "The City Council again voted to put as much of the property tax on businesses as state law allows. The chief assessor said the average single-family tax bill rises from $8,833 to $9,195 this year, and warned that new growth, the tax from new construction and improvements, will fall next year as utility line upgrades end.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "On December 7, the City Council again voted 8-0 to put as much of the property tax on businesses as state law allows. Business property holds 11.47 percent of the city's taxable value and will pay 20.07 percent of the tax, “about $12 million in taxes” that would otherwise fall on homes, chief assessor Frank Golden said. The Council adopted none of the optional exemptions, which the assessors recommended against.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 1866
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "The median home's bill goes from $7,521 to $7,859. Golden said homes in the middle of the market gained more value than higher-priced ones, which sell less often.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 2314
+            }
+          ],
+          "documents": 0
+        },
+        {
+          "kind": "p",
+          "text": "Less new growth ahead. New growth is the extra tax the city can collect from new construction and improvements, on top of the usual 2½ percent increase. Golden, who started as chief assessor that day, said the upgrades to gas and electric lines that drove it in recent years are ending. He expects $1 million to $1.2 million next year and said the city will “lose some ground” in the budget year that starts in July 2027.",
+          "moments": [
+            {
+              "src": "CC1207",
+              "s": 1738
+            }
+          ],
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "id": "standley",
+      "eyebrow": "03 · Development",
+      "headline": "38 Standley St: Waring asks to put off its hearing until March",
+      "dek": "Waring School has asked the Planning Board to continue its hearing on 38 Standley St until the board's March 2027 meeting, according to the agenda for the board's December 15 meeting. The board takes up the request at that meeting.",
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Waring School has asked the Planning Board to continue its hearing on 38 Standley St, in Ward 6, until the board's March 2027 meeting, according to the agenda for Tuesday, December 15 (p. 2). Waring wants to replace the property's empty house, whose oldest part dates to the early 1700s, with four new homes. The board takes up the request at the meeting.",
+          "moments": [],
+          "documents": 1
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "eyebrow": null,
+      "headline": "Coming up through December 21",
+      "dek": null,
+      "from": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Airport Commission agenda, Dec 14 (p. 1) Planning Board agenda, Dec 15 (p. 1) The city's 37 Enon St page Clean Energy Advisory Committee agenda, Dec 16 (p. 1) Community Preservation Committee agenda, Dec 17 (p. 1) Holiday and leaf pickup calendar Agendas",
+          "moments": [],
+          "documents": 7
+        }
+      ]
+    }
+  ]
+}

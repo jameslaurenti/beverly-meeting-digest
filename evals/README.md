@@ -88,7 +88,7 @@ Every result lands in one of three lists:
   - A number repeated from a sourced paragraph of the same story is not listed.
 - **FYI.** Heard elsewhere in the recording, matched with the unit unsaid, from a cited document, or a hedged number in a summary line. The first run showed those are a speaker's own attributed estimate.
 
-**Advisory, not a gate** (James, Nov 24): run it on the hidden draft before publishing with `node evals/numbers/run.mjs --page <path to page.tsx> --slug <date>`. Nothing blocks publishing. A gate for crisp failures (math wrong, a misquoted number) can come once it has proven reliable for a few weeks.
+**Advisory, not a gate** (James, Nov 24): run it on the hidden draft before publishing with `node evals/numbers/run.mjs --page <draft> --slug <date>`, where the draft is an edition's folder in the Inside Beverly repo (`app/experiments/<date>`) or a `page.tsx` on jameslaurenti.com. Nothing blocks publishing. A gate for crisp failures (math wrong, a misquoted number) can come once it has proven reliable for a few weeks.
 
 ## Planted errors (`numbers/seed.mjs`)
 
@@ -186,3 +186,86 @@ public.
 
 **Not in CI:** it needs the vault and a signed-in Claude Code or an API key. The tests in
 `judge/lib.test.mjs` (claim extraction, prompt assembly, schema checks, agreement math) run in CI.
+
+## Quote-context check (`quotes/`)
+
+**Question:** when the digest says what someone said or thinks, would a reader come away with the
+position that person actually took? A quote can be word for word and still mislead: a pointed line
+can stand in for a narrower argument, or an aside can read as the main point.
+
+**Why (James, Dec 6, 2026):** issue 13's draft said the superintendent "opposes" the phone bill and
+would rather ban social media under 16. Both came from his own words. But his argument was that
+schools would enforce the rule with no new money, and he hedged the under-16 idea himself. The
+number check and the faithfulness judge both pass a paragraph like that. The record shows similar
+fixes in most issues since issue 9, all caught by James or by a hand fact check, none by a check.
+
+**How:** `node evals/quotes/run.mjs --page <draft> --slug <date>` picks every paragraph with a
+recording link that quotes someone or uses a speech or stance verb ("said", "argued", "opposes",
+"wants"). Each gets two calls to Claude Code on James's plan, run the same way as the judge (no
+tools, no project instructions, an empty folder):
+1. **Blind read** (`prompts/blind-read.v1.md`). The model sees only the captions, from 90 seconds
+   before to 4 minutes after each link, and never the digest's wording. It writes down the speaker's
+   main point, stance, reasons, caveats and asides. Reading first, without the paragraph, keeps the
+   reference from being anchored on how the digest framed it.
+2. **Compare** (`prompts/compare.v1.md`). A second call gets the paragraph, the blind read and the
+   captions. It answers:
+   - whether the paragraph carries the speaker's main point;
+   - whether its stance words fit, overstate or understate;
+   - whether it drops a caveat or presents an aside as the position;
+   - whether the quotation matches the captions.
+   It gives a verdict (fair, reword, ask James) and, for a reword, replacement wording.
+
+**Who has to act**, as with the number check:
+- **Needs James:** "ask James" verdicts (whether a stated position or the reason behind it should
+  lead is an editorial call), and quotations the captions don't bear out.
+- **Claude to fix:** rewords, and "fair" verdicts with a red flag beside them. Claude checks each
+  suggestion against the recording before changing the copy; the suggestion is a lead, not copy.
+- **Check by hand:** paragraphs that quote a letter or article with no recording link. The model
+  can't read those sources, so Claude opens each one.
+
+**Controls** (`controls/known.json`) run with every issue unless `--no-controls`. These are
+paragraphs whose right answer James has settled; the first is issue 13's round 4 paragraph, which
+must not come back fair. A case without a settled answer stays on record but isn't scored.
+
+**First run (Dec 6, 2026), on the two issue 13 paragraphs:**
+- **Round 4** came back "reword", as expected. Its reason differed from James's: it flagged the
+  dropped "I don't know if that's successful," not the Australia aside crowding out the argument.
+- **Round 5**, the version James approved, also came back "reword". The check found the paragraph
+  understates him: on the recording he said he would write a letter "stating my direct opposition,"
+  and the paragraph calls it a "concern." That is a fair point, and James has not ruled on it yet,
+  so the case is open.
+- **On issue 13's hidden draft** it also checked three paragraphs. The council report paragraph came
+  back fair. The phone paragraph matched the round 5 control. The charter paragraph went to James:
+  it quotes the superintendent's letter (p. 21), and the reasons he gave aloud that night differ
+  from it. That run marked the letter's quotation "not found" in the captions. So, before anything
+  was committed, `compare.v1` gained one rule: a quotation with a page or document marker comes from
+  that document. Runs from before the rule carry the earlier hash, `ca8692f5b7fd`.
+- **Round 6** (James's ruling: say "direct opposition," but leave no opening to read it as support for
+  phones in schools, and don't over-explain). The same paragraph came back fair as a control and
+  "reword" as part of the page run minutes later. The reword wanted "a half measure" and the
+  Australia idea back, so the copy couldn't read as objecting to phone limits. James had ruled out
+  the Australia line; the parents line covers the same risk. **So one run is not a verdict.** As
+  with the judge, a flag that matters gets a second run, and the editor decides.
+- **The lesson:** the check pushes both ways. It can catch copy that sounds harsher than the
+  speaker, and copy that softens what they said.
+
+**Limits:**
+- **Not every statement is read.** Statements inside data-driven components (table rows, card
+  notes built from arrays) aren't extracted, the same limit as the edit log's extractor.
+- **No speaker names in the captions.** The blind reader works out who is talking from context.
+- **Verdicts aren't measured yet.** Until James has labeled a sample, the verdicts say what to
+  reread, not how often the copy is wrong.
+- **It overlaps the faithfulness judge's question.** Round 3 of the judge draws from issues
+  published after Nov 25, and those issues will now have been through this check. A paragraph it
+  fixed is a model-screened claim, so the judge's round 3 agreement could look better than it is.
+  The committed labels in `quotes/runs/` say which paragraphs it touched, so the round 3 draw can
+  report them apart (`judge/PLAN.md`).
+
+**Privacy:** the blind reads paraphrase the recording, and a speaker can turn out to be a resident.
+The report and traces stay in `.quotes/` on James's computer. `quotes/runs/<slug>.jsonl` (committed)
+holds labels only: verdict, flags, stance, seconds, model and prompt hashes. Each run adds a line to
+`runs.jsonl`.
+
+**Tests:** `node --test evals/quotes/lib.test.mjs` covers statement picking, windows, prompt
+assembly (the blind turn must never contain the digest's paragraph), answer parsing and triage.
+These run in CI; the real run needs the vault and a signed-in Claude Code.

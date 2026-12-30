@@ -1,0 +1,25 @@
+{
+  "standley": [
+    {
+      "number": "about a third",
+      "formula": "(600 + 480 + 133) / (600 + 480 + 880 + 1,391 + 133)",
+      "inputs": {
+        "600, 480, 880, 1,391, 133": "Square feet of the existing house's sections in the estimate's table (DC 7849), shown in the story's 'What each cost figure covers' table"
+      },
+      "why": "Share of the existing house's floor space the $1.1 million estimate keeps. Labeled in its paragraph as the digest's arithmetic from the estimate's table.",
+      "value": 0.3333,
+      "sig": 1
+    },
+    {
+      "number": "about a sixth",
+      "formula": "500,000 / 3,000,000",
+      "inputs": {
+        "500,000": "$3.5 million less the contractor's $3 million, both said by Waring's engineer on Nov 17 (8182 s, 8396 s) and shown in the story's cost table",
+        "3,000,000": "The contractor's figure as Waring's engineer gave it, 'about $3 million' (8396 s)"
+      },
+      "why": "Waring's add-on for utilities, mold, pests and possible asbestos as a share of the contractor's figure, set against the estimate's 25 percent contingency (James, Dec 6). Labeled in its note as the digest's arithmetic.",
+      "value": 0.1667,
+      "sig": 1
+    }
+  ]
+}

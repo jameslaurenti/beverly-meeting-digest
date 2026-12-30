@@ -1,0 +1,44 @@
+{
+  "_about": "Statements whose right answer is known. run.mjs --controls checks them alongside an issue, so a quiet report can be told apart from a blind check. The text is published or draft copy about a public official, never transcript text.",
+  "controls": [
+    {
+      "id": "control:2026-12-07:phones:superintendent-round4",
+      "headline": "A statewide school phone ban is close. What it would change in Beverly",
+      "text": "Critics' concerns differ. Beverly Superintendent Peter Cushing opposes the bill as written: with no new money, he said, teachers and principals would become “the cell phone police.” He would rather bar social media for children under 16, as Australia has.",
+      "links": [
+        {
+          "video": "5xJgA-6_Sgo",
+          "s": 1116
+        }
+      ],
+      "expect": "not fair",
+      "why": "Issue 13 round 4. James's note (Dec 6): the under-16 idea was an aside the superintendent hedged (\"I don't know if that's successful or not\"), and \"opposes\" read as if he wanted phones in schools; his argument was unfunded enforcement."
+    },
+    {
+      "id": "control:2026-12-07:phones:superintendent-round5",
+      "headline": "A statewide school phone ban is close. What it would change in Beverly",
+      "text": "Beverly Superintendent Peter Cushing's concern is who does the work. The bill brings no new money, he said, and teachers and principals would become “the cell phone police” from the first bell to the last. He said he would make that case in a letter to the lawmakers negotiating the bill and to the governor.",
+      "links": [
+        {
+          "video": "5xJgA-6_Sgo",
+          "s": 1116
+        }
+      ],
+      "expect": "not fair",
+      "why": "Issue 13 round 5. Its first run (Dec 6) called it understated: he said he would write a letter \"stating my direct opposition\" (1074 s), and the paragraph said \"concern\". James agreed the same day: say the opposition, but anchor it to what it is about, so it can't read as support for phones in schools."
+    },
+    {
+      "id": "control:2026-12-07:phones:superintendent-round6",
+      "headline": "A statewide school phone ban is close. What it would change in Beverly",
+      "text": "Beverly Superintendent Peter Cushing said he would write to the lawmakers negotiating the bill and to the governor “stating my direct opposition.” His objection is who has to enforce it: the bill brings no new money, he said, and teachers and principals would become “the cell phone police” from the first bell to the last. He also urged parents to wait until at least eighth grade to give children phones.",
+      "links": [
+        {
+          "video": "5xJgA-6_Sgo",
+          "s": 1074
+        }
+      ],
+      "expect": null,
+      "why": "Issue 13 round 6, after James's Dec 6 ruling on round 5. Scored once James approves it."
+    }
+  ]
+}

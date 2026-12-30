@@ -199,6 +199,14 @@ reads three versions from the site repo's git history (draft, published, final) 
 `editlog/<slug>/` (story text per version, `diff.json`, a readable `diff.md`) plus
 `editlog/summary.md`, one row per issue. It only reads the site repo. `--all` redoes every issue.
 
+**Two site repos.** An issue published on jameslaurenti.com is read from `jameslaurentiweb`, also
+after its copy moved to insidebeverly.com. Every other edition is read from `insidebeverly`, where a
+draft is the folder `app/experiments/<slug>/` and publishing moves it to `content/issues/<slug>/`.
+Both sit next to this repo (`SITE_REPO` and `NEW_SITE_REPO` point elsewhere). Editions there are read
+by `tools/editlog/edition.mjs`, with the MDX parser from that repo's `node_modules`, so run
+`npm install` there first. It stops at a component it doesn't know: add how it reads as words to
+`PARTS` in that file.
+
 **Redactions.** A draft can hold something the editor cut that shouldn't be republished here, like
 a private person's name or a sensitive detail. Add it to `research/editlog-redactions.json`
 (`[{ "slug", "find", "replace" }]`) and re-run the capture; the list is applied to every version,
@@ -209,15 +217,22 @@ changing while James works out how to make the digest (P1 to P4 in `editlog/PROC
 rules, from issue 12:
 - **Commit the hidden draft the moment it is written, before James reads it and before any review
   doc or edit file is built from it**, in its own site-repo commit titled `Issue N draft: hidden
-  review copy under /experiments`. The capture treats that first commit as the draft. The site
-  repo is public, so the draft gets a privacy pass before that commit: no private person named,
-  nothing from a private source.
+  review copy under /experiments`. The capture treats that first commit as the draft. The capture
+  copies the draft's text into this repo, which is public, so the draft gets a privacy pass before
+  that commit: no private person named, nothing from a private source.
+- **On Inside Beverly, editions go by date**, so the titles start `Feb 1 edition` in place of
+  `Issue N`: `Feb 1 edition draft: ...`, `Feb 1 edition Gemini pass: ...`. The capture finds the
+  Gemini pass by that title.
 - **Commit each round of James's edits once applied**, titled `Issue N round K: <what changed>`.
 - **From issue 13 (P4 trial), the Gemini pass comes before James reads anything.** After the draft
   commit and the review doc, James runs Gemini on the doc with
   `tools/copy-review/gemini-pass-prompt.md`; Claude checks every change against the sources and
   house rules, then commits `Issue N Gemini pass: plain-language rewrite, checked`. The file has
   the steps and the check.
+- **Build the review doc's text** with `node tools/copy-review/extract_edition_copy.mjs <site
+  repo>/app/experiments/<slug> <tabs.json>`, straight from the edition's files. (A draft on
+  jameslaurenti.com still goes through `extract_issue_copy.py` and its rendered page.)
+  `build_doc_requests.py` takes either one's output.
 - **Save the review material** (copy-review README, baseline, any generated edit file) in
   `research/copy-review/` under the issue's date.
 - **A new technique gets a new process label in `editlog/PROCESS.md` before the issue it is first
@@ -241,10 +256,32 @@ e.g. "The net is the digest's arithmetic from Perry's totals."
   `evals/numbers/derivations/<slug>.json`: the number as written, the formula, and a source for any
   input the story doesn't show. See `evals/README.md`.
 - **Before publishing, run the number check on the hidden draft** (advisory, nothing blocks
-  publishing): `node evals/numbers/run.mjs --page <site repo>/app/experiments/beverly-digest-<slug>/page.tsx --slug <slug>`.
+  publishing): `node evals/numbers/run.mjs --page <site repo>/app/experiments/<slug> --slug <slug>`
+  (for a draft on jameslaurenti.com, `.../beverly-digest-<slug>/page.tsx`).
   Fix the "Claude to fix" list yourself; show James only the "Needs James" list (budget: 5).
 - **After publishing**, with the edit capture: `node evals/numbers/run.mjs` and, now and then,
   `node evals/numbers/seed.mjs` to recheck recall.
+
+## What people said: the quote-context check
+
+A quote can be word for word and still mislead: a pointed line can stand in for a narrower argument,
+or an aside can read as the speaker's position. James has caught this in most issues since issue 9,
+including issue 13's superintendent paragraph. From issue 14 the check runs each week:
+- **After the draft commit, before the review doc:**
+  `node evals/quotes/run.mjs --page <site repo>/app/experiments/<slug> --slug <slug>`
+  (for a draft on jameslaurenti.com, `.../beverly-digest-<slug>/page.tsx`).
+  A blind reader sees only the captions and writes down what the speaker argued; a second call
+  compares that with the paragraph. See `evals/README.md`.
+- **Claude to fix:** check each suggestion against the recording yourself before changing the copy,
+  then commit the fixes in the site repo as `Issue N quote check: <what changed>`. **Needs James:**
+  show him those, with the blind read, and change nothing until he decides. **Check by hand:** open
+  the letter or article for each listed quote.
+- **Run it again before publishing**, next to the number check, since the Gemini pass and edit
+  rounds can reframe a quote. Advisory: nothing blocks publishing.
+- The check pushes both ways: it flags copy that softens a speaker as well as copy that sharpens
+  them. Neither direction is the safe one. Its verdicts are leads until James has labeled a sample.
+- Record what it flagged and what changed in the weekly run report. The report and traces stay in
+  `.quotes/` (they paraphrase the recording); only labels are committed.
 
 ## Weekly run report
 
@@ -254,8 +291,9 @@ what changed in the copy because of it, what broke, and James's minutes. It is t
 the checks earn their time, so a week where a check found nothing is still written down. It is
 public, so it names no private people and carries nothing from `research/` beyond a file name.
 - Start it alongside the candidates file, from the previous week's headings.
-- Fill each row at its checkpoint: draft commit, derivations, pre-publish number check, each edit
-  round, publish, Monday capture, post-publish number check, corrections.
+- Fill each row at its checkpoint: draft commit, quote-context check, derivations, pre-publish
+  number and quote checks, each edit round, publish, Monday capture, post-publish number check,
+  corrections.
 - Ask James for his minutes; never estimate them. Write the verdict once the issue is out.
 - Commit it on Monday with the week's other changes.
 - **Don't run the judge on an issue until round 3 is drawn and labeled.** Issues published after
